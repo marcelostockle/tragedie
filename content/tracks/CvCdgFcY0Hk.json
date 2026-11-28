@@ -15,7 +15,8 @@
     "saxophone.winds",
     "extended-chords.harmony",
     "truck-driver-modulation.harmony",
-    "live-recording.production"
+    "live-recording.production",
+    "piano-trio.instrumentation"
   ],
   "ratings": {
     "cadence": 4,
@@ -25,5 +26,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-11-28T15:46:16.168Z"
+  "lastUpdated": "2026-11-28T16:49:47.811Z"
 }
