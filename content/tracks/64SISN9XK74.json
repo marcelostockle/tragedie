@@ -6,8 +6,27 @@
   ],
   "album": "lost in your waves",
   "link": "https://www.youtube.com/watch?v=64SISN9XK74",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "synth-bass.bass",
+    "female-vocals.vocals",
+    "soft-vocals.vocals",
+    "reverb-heavy.production",
+    "808.percussion",
+    "pluck.synth",
+    "echo.production",
+    "pad.synth",
+    "dance.mood",
+    "dark.mood",
+    "morose.mood",
+    "electronic.genre"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 2,
+    "bass": 4,
+    "mix": 4,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-18T03:49:10.016Z"
+  "lastUpdated": "2026-11-29T03:27:38.044Z"
 }

@@ -1,0 +1,23 @@
+{
+  "id": "pitch-drift.production",
+  "facet": "production",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "supersaw.synth"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "lo-fi.production"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "dissonance.harmony"
+    },
+    {
+      "type": "often-with",
+      "target": "pad.synth"
+    }
+  ]
+}
