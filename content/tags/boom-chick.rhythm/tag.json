@@ -1,0 +1,19 @@
+{
+  "id": "boom-chick.rhythm",
+  "facet": "rhythm",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "oom-pah.rhythm"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "swing.rhythm"
+    },
+    {
+      "type": "often-with",
+      "target": "acoustic-guitar.strings"
+    }
+  ]
+}
