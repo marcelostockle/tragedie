@@ -6,7 +6,17 @@
   ],
   "album": "Halos & Lassos",
   "link": "https://www.youtube.com/watch?v=NCwEb-OUugM",
-  "tags": [],
+  "tags": [
+    "acoustic-guitar.strings",
+    "tambourine.percussion",
+    "melodica.keys",
+    "dry.production",
+    "male-vocals.vocals",
+    "backing-vocals.vocals",
+    "fm-synth.synth",
+    "piano.keys",
+    "uplifting.mood"
+  ],
   "ratings": {
     "feeling": 2,
     "mix": 3,
@@ -15,5 +25,5 @@
     "cadence": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-05T01:38:48.170Z"
+  "lastUpdated": "2026-11-29T15:55:04.808Z"
 }

@@ -10,12 +10,14 @@
     tags,
     facets,
     onSave,
+    onDelete,
   }: {
     track: Track;
     dimensions: Dimension[];
     tags: LoadedTag[];
     facets: Facet[];
     onSave: (t: Track) => Promise<void>;
+    onDelete: (t: Track) => Promise<void>;
   } = $props();
 
   const splitArtists = (s: string) => s.split(";").map((a) => a.trim()).filter(Boolean);
@@ -36,7 +38,8 @@
 
   const tagById = $derived(new Map(tags.map((t) => [t.file.id, t])));
   const chosenByFacet = $derived(
-    facets
+    [...facets]
+      .sort((a, b) => a.name.en.localeCompare(b.name.en))
       .map((f) => ({
         facet: f,
         tags: draft.tags.map((id) => tagById.get(id)).filter((t): t is LoadedTag => !!t && t.file.facet === f.id),
@@ -64,6 +67,18 @@
     if (raw === "") delete next[id];
     else next[id] = Number(raw);
     draft.ratings = next;
+  }
+
+  async function remove() {
+    if (!confirm(`Delete "${track.title}"?\n\nIts file is removed from content/. Git can restore it.`)) return;
+    saving = true;
+    message = "";
+    try {
+      await onDelete(track);
+    } catch (e) {
+      message = (e as Error).message;
+      saving = false;
+    }
   }
 
   async function save() {
@@ -112,16 +127,19 @@
 
   <fieldset>
     <legend>Tags</legend>
-    {#each chosenByFacet as g (g.facet.id)}
-      <div class="chips">
-        <span class="facet" title={g.facet.definition.en}>{g.facet.name.en}</span>
-        {#each g.tags as t (t.file.id)}
-          <button type="button" class="chip" title={tagTitle(t)} onclick={() => removeTag(t.file.id)}>{tagName(t)} ×</button>
-        {/each}
-      </div>
-    {/each}
+    <!-- Own container, so the striping counts facet rows and nothing else in the fieldset. -->
+    <div class="groups">
+      {#each chosenByFacet as g (g.facet.id)}
+        <div class="chips">
+          <span class="facet" title={g.facet.definition.en}>{g.facet.name.en}</span>
+          {#each g.tags as t (t.file.id)}
+            <button type="button" class="pill on" title={tagTitle(t)} onclick={() => removeTag(t.file.id)}>{tagName(t)} ×</button>
+          {/each}
+        </div>
+      {/each}
+    </div>
     {#each unknownTags as id (id)}
-      <button type="button" class="chip bad" title="Unknown tag" onclick={() => removeTag(id)}>{id} ×</button>
+      <button type="button" class="pill bad" title="Unknown tag" onclick={() => removeTag(id)}>{id} ×</button>
     {/each}
     {#if draft.tags.length === 0}<span class="hint">No tags.</span>{/if}
     <div class="row">
@@ -149,6 +167,7 @@
 
   <div class="row">
     <button type="submit" disabled={!dirty || saving}>{saving ? "Saving…" : "Save"}</button>
+    <button type="button" class="danger" onclick={remove} disabled={saving}>Delete track…</button>
     {#if message}<span class="message">{message}</span>{/if}
   </div>
 </form>
@@ -166,10 +185,18 @@
   fieldset { display: grid; gap: 0.4rem; }
   .hint { opacity: 0.6; margin: 0; }
   .message { white-space: pre-wrap; }
-  .chips { display: flex; flex-wrap: wrap; gap: 0.3rem; align-items: center; }
-  .facet { opacity: 0.6; font-size: 0.85em; min-width: 7rem; }
-  .chip { border-radius: 1rem; padding: 0.1rem 0.6rem; cursor: pointer; }
-  .chip.bad { color: crimson; }
+  .danger { margin-left: auto; color: crimson; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.35rem 0.4rem; align-items: center; padding: 0.4rem 0.6rem; }
+  .chips:nth-child(even) { background: color-mix(in srgb, currentColor 7%, transparent); }
+  .facet {
+    font-size: 0.8em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    opacity: 0.7;
+    padding-right: 0.4rem;
+  }
+  .pill.bad { color: crimson; border-color: crimson; background: Canvas; }
   .matches { list-style: none; margin: 0; padding: 0; border: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
   .matches button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 0.3rem 0.5rem; cursor: pointer; }
   .matches button:hover { background: color-mix(in srgb, currentColor 10%, transparent); }

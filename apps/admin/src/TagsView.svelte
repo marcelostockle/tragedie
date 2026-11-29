@@ -65,16 +65,14 @@
     <div class="list">
       {#each groups as g (g.facet.id)}
         <h3 title={g.facet.definition.en}>{g.facet.name.en} <small>{g.tags.length}</small></h3>
-        <ul>
+        <div class="pills">
           {#each g.tags as t (t.file.id)}
-            <li>
-              <button class:active={t.file.id === selected} title={tagTitle(t)} onclick={() => select(t.file.id)}>
-                {tagName(t)}
-                {#if t.file.sameWord}<small class="same">≈ {t.file.sameWord}</small>{/if}
-              </button>
-            </li>
+            <button class="pill" class:on={t.file.id === selected} aria-pressed={t.file.id === selected} title={tagTitle(t)} onclick={() => select(t.file.id)}>
+              {tagName(t)}
+              {#if t.file.sameWord}<small>≈ {t.file.sameWord}</small>{/if}
+            </button>
           {/each}
-        </ul>
+        </div>
       {/each}
       {#if data.tags.length === 0}<p class="hint">No tags yet.</p>{/if}
     </div>
@@ -101,11 +99,7 @@
   .controls { display: grid; gap: 0.4rem; padding: 0.6rem; }
   .list { overflow-y: auto; flex: 1; }
   h3 { margin: 0.6rem 0.7rem 0.2rem; font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.7; }
-  ul { list-style: none; margin: 0; padding: 0; }
-  li button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 0.3rem 0.7rem; cursor: pointer; }
-  li button:hover { background: color-mix(in srgb, currentColor 8%, transparent); }
-  li button.active { background: color-mix(in srgb, currentColor 16%, transparent); }
-  .same { opacity: 0.6; margin-left: 0.4rem; }
+  .pills { display: flex; flex-wrap: wrap; gap: 0.35rem 0.4rem; padding: 0.2rem 0.7rem 0.4rem; }
   main { padding: 1rem 1.5rem; overflow-y: auto; }
   .notice { margin: 0 0 0.6rem; }
   .hint { opacity: 0.6; padding: 0 0.7rem; }

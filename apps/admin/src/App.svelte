@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Track } from "@tragedie/schema/browser";
-  import { loadAll, saveTrack, type Loaded } from "./api";
+  import { deleteTrack, loadAll, saveTrack, type Loaded } from "./api";
   import AddTrack from "./AddTrack.svelte";
   import TagsView from "./TagsView.svelte";
   import TrackEditor from "./TrackEditor.svelte";
@@ -66,6 +66,12 @@
   async function onSave(t: Track) {
     const saved = await saveTrack(t);
     data!.tracks = data!.tracks.map((x) => (x.id === saved.id ? saved : x));
+  }
+
+  async function onDelete(t: Track) {
+    await deleteTrack(t.id);
+    data!.tracks = data!.tracks.filter((x) => x.id !== t.id);
+    selectedId = null;
   }
 
   function onCreated(t: Track) {
@@ -136,7 +142,7 @@
         <AddTrack {onCreated} />
       {:else if selected}
         {#key selected.id}
-          <TrackEditor track={selected} dimensions={dims} tags={data.tags} facets={data.facets} {onSave} />
+          <TrackEditor track={selected} dimensions={dims} tags={data.tags} facets={data.facets} {onSave} {onDelete} />
         {/key}
       {:else}
         <p class="hint">Select a track.</p>

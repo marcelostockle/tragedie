@@ -6,3 +6,22 @@
 body { margin: 0; }
 #app { height: 100vh; display: flex; flex-direction: column; }
 button, input, select { font: inherit; }
+
+/* Tag pills, shared by the tag browser dialog and the tag list. Explicit colours: the default
+   button colours blend into striped or tinted backgrounds. */
+.pill {
+  border-radius: 1rem;
+  padding: 0.1rem 0.7rem;
+  cursor: pointer;
+  color: CanvasText;
+  background: Canvas;
+  border: 1px solid color-mix(in srgb, CanvasText 40%, transparent);
+}
+.pill:hover { border-color: CanvasText; }
+.pill.on {
+  font-weight: 600;
+  color: AccentColorText;
+  background: AccentColor;
+  border-color: AccentColor;
+}
+.pill small { opacity: 0.7; font-weight: 400; }
