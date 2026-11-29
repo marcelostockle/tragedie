@@ -10,12 +10,14 @@
     tags,
     facets,
     onSave,
+    onDelete,
   }: {
     track: Track;
     dimensions: Dimension[];
     tags: LoadedTag[];
     facets: Facet[];
     onSave: (t: Track) => Promise<void>;
+    onDelete: (t: Track) => Promise<void>;
   } = $props();
 
   const splitArtists = (s: string) => s.split(";").map((a) => a.trim()).filter(Boolean);
@@ -64,6 +66,18 @@
     if (raw === "") delete next[id];
     else next[id] = Number(raw);
     draft.ratings = next;
+  }
+
+  async function remove() {
+    if (!confirm(`Delete "${track.title}"?\n\nIts file is removed from content/. Git can restore it.`)) return;
+    saving = true;
+    message = "";
+    try {
+      await onDelete(track);
+    } catch (e) {
+      message = (e as Error).message;
+      saving = false;
+    }
   }
 
   async function save() {
@@ -149,6 +163,7 @@
 
   <div class="row">
     <button type="submit" disabled={!dirty || saving}>{saving ? "Saving…" : "Save"}</button>
+    <button type="button" class="danger" onclick={remove} disabled={saving}>Delete track…</button>
     {#if message}<span class="message">{message}</span>{/if}
   </div>
 </form>
@@ -166,6 +181,7 @@
   fieldset { display: grid; gap: 0.4rem; }
   .hint { opacity: 0.6; margin: 0; }
   .message { white-space: pre-wrap; }
+  .danger { margin-left: auto; color: crimson; }
   .chips { display: flex; flex-wrap: wrap; gap: 0.3rem; align-items: center; }
   .facet { opacity: 0.6; font-size: 0.85em; min-width: 7rem; }
   .chip { border-radius: 1rem; padding: 0.1rem 0.6rem; cursor: pointer; }

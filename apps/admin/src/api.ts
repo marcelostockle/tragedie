@@ -25,6 +25,9 @@ export async function loadAll(): Promise<Loaded> {
 export const saveTrack = (track: Track) =>
   send<Track>("PUT", `/api/tracks/${track.id.slice(3)}`, track);
 
+/** Rejects with the server's reason, for example when a tag still uses the track as an example. */
+export const deleteTrack = (id: string) => send<{ id: string }>("DELETE", `/api/tracks/${id.slice(3)}`, undefined);
+
 export interface Lookup {
   source: "youtube" | "spotify";
   videoId?: string;

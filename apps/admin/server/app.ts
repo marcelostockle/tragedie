@@ -7,6 +7,7 @@ import {
   checkContent,
   type Content,
   extractVideoId,
+  isVideoId,
   loadContent,
   LOCALES,
   localized,
@@ -114,6 +115,26 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
     writeAtomic(join(contentRoot, file), serializeTrack(track));
     cache = next;
     return c.json(track);
+  });
+
+  app.delete("/api/tracks/:videoId", (c) => {
+    const videoId = c.req.param("videoId");
+    // The id becomes a file name, so refuse anything that is not a plain video id.
+    if (!isVideoId(videoId)) return c.json({ errors: ["not a video id"] }, 400);
+    const id = trackIdFromVideoId(videoId);
+
+    const content = current();
+    if (!content.tracks.some((t) => t.id === id)) return c.json({ errors: ["track does not exist"] }, 404);
+
+    // A tag example pointing at a deleted track would leave the content invalid.
+    const usedBy = content.tags.filter((t) => t.file.examples.some((e) => e.trackId === id)).map((t) => t.file.id);
+    if (usedBy.length) {
+      return c.json({ errors: [`track is an example of ${usedBy.join(", ")}: remove it there first`] }, 409);
+    }
+
+    rmSync(join(contentRoot, "tracks", `${videoId}.json`), { force: true });
+    cache = { ...content, tracks: content.tracks.filter((t) => t.id !== id) };
+    return c.json({ id });
   });
 
   const saveTag = async (c: Context, mode: "create" | "update") => {
