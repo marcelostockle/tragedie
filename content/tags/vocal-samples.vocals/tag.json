@@ -6,6 +6,10 @@
     {
       "type": "often-with",
       "target": "electronic.genre"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "sampling.production"
     }
   ]
 }
