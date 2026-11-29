@@ -1,0 +1,23 @@
+{
+  "id": "jam.form",
+  "facet": "form",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "solo.form"
+    },
+    {
+      "type": "contrasts",
+      "target": "through-composed.form"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "loop-based.form"
+    },
+    {
+      "type": "often-with",
+      "target": "live-recording.production"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "tremolo.production",
+  "facet": "production",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "vibrato.production"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "pitch-drift.production"
+    }
+  ]
+}
