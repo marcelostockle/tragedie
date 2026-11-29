@@ -20,6 +20,8 @@
   } = $props();
 
   let dialog: HTMLDialogElement;
+  /** Facets whose tags are hidden. Kept only while the dialog is open. */
+  let collapsed = $state<Record<string, boolean>>({});
   onMount(() => dialog.showModal());
 
   const groups = $derived(
@@ -47,7 +49,20 @@
   <div class="flow">
     {#each groups as g (g.facet.id)}
       <div class="group">
-      <span class="facet" title={g.facet.definition.en}>{g.facet.name.en}</span>
+      <button
+        type="button"
+        class="facet"
+        title={g.facet.definition.en}
+        aria-expanded={!collapsed[g.facet.id]}
+        onclick={() => (collapsed[g.facet.id] = !collapsed[g.facet.id])}
+      >
+        <span class="arrow" aria-hidden="true">{collapsed[g.facet.id] ? "▸" : "▾"}</span>
+        {g.facet.name.en}
+        {#if collapsed[g.facet.id]}
+          <small>{g.tags.filter((t) => selected.includes(t.file.id)).length}/{g.tags.length}</small>
+        {/if}
+      </button>
+      {#if !collapsed[g.facet.id]}
       {#each g.tags as t (t.file.id)}
         <button
           type="button"
@@ -58,6 +73,7 @@
           onclick={() => onToggle(t.file.id)}
         >{tagName(t)}</button>
       {/each}
+      {/if}
       </div>
     {/each}
   </div>
@@ -98,6 +114,8 @@
   }
   .group:nth-child(even) { background: color-mix(in srgb, currentColor 7%, transparent); }
   .facet {
+    all: unset;
+    cursor: pointer;
     font-size: 0.8em;
     font-weight: 600;
     text-transform: uppercase;
@@ -105,4 +123,8 @@
     opacity: 0.7;
     padding-right: 0.4rem;
   }
+  .facet:hover { opacity: 1; }
+  .facet:focus-visible { outline: 2px solid AccentColor; border-radius: 0.3rem; }
+  .facet .arrow { display: inline-block; width: 1em; }
+  .facet small { font-weight: 400; text-transform: none; letter-spacing: 0; margin-left: 0.3rem; }
 </style>
