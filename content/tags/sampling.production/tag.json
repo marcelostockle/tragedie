@@ -1,0 +1,23 @@
+{
+  "id": "sampling.production",
+  "facet": "production",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "vocal-samples.vocals"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "soundfont.synth"
+    },
+    {
+      "type": "often-with",
+      "target": "loop-based.form"
+    },
+    {
+      "type": "often-with",
+      "target": "hip-hop.genre"
+    }
+  ]
+}

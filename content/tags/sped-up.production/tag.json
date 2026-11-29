@@ -1,0 +1,11 @@
+{
+  "id": "sped-up.production",
+  "facet": "production",
+  "examples": [],
+  "related": [
+    {
+      "type": "contrasts",
+      "target": "slowed-down.production"
+    }
+  ]
+}

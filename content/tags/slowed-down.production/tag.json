@@ -1,0 +1,15 @@
+{
+  "id": "slowed-down.production",
+  "facet": "production",
+  "examples": [],
+  "related": [
+    {
+      "type": "contrasts",
+      "target": "sped-up.production"
+    },
+    {
+      "type": "often-with",
+      "target": "reverb-heavy.production"
+    }
+  ]
+}

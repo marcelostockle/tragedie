@@ -1,0 +1,19 @@
+{
+  "id": "muffled.production",
+  "facet": "production",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "lo-fi.production"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "filter-sweep.production"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "muted-brass.winds"
+    }
+  ]
+}
