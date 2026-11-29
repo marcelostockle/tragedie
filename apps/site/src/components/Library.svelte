@@ -7,6 +7,7 @@
     PublicTrack,
   } from "@tragedie/schema/browser";
   import type { Strings } from "../i18n/strings";
+  import { markdownList } from "../lib/list";
   import RatingPolygon from "./RatingPolygon.svelte";
 
   let { locale, ui }: { locale: Locale; ui: Strings["library"] } = $props();
@@ -99,6 +100,20 @@
       ? selectedTags.filter((x) => x !== id)
       : [...selectedTags, id];
   };
+  /** Copies whatever the current search and tag filter show, in the order shown. */
+  let copyNote = $state("");
+  let copyTimer: ReturnType<typeof setTimeout> | undefined;
+  async function copyList() {
+    try {
+      await navigator.clipboard.writeText(markdownList(shown));
+      copyNote = fmt(ui.copied, { n: shown.length });
+    } catch {
+      copyNote = ui.copyFailed;
+    }
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => (copyNote = ""), 2500);
+  }
+
   const toggleLock = (id: string) => (lockedId = lockedId === id ? null : id);
 
   function groupedTags(track: PublicTrack) {
@@ -166,7 +181,11 @@
         </div>
       {/if}
 
-      <p class="muted count">{fmt(ui.showing, { shown: shown.length, total: tracks.length })}</p>
+      <p class="muted count">
+        {fmt(ui.showing, { shown: shown.length, total: tracks.length })}
+        <button type="button" class="link" onclick={copyList} disabled={shown.length === 0}>{ui.copyList}</button>
+        <span role="status">{copyNote}</span>
+      </p>
 
       {#if shown.length === 0}
         <p class="muted">{ui.noResults}</p>
