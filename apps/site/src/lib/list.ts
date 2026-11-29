@@ -5,5 +5,12 @@ const escapeText = (s: string) => s.replace(/([\\[\]])/g, "\\$1");
 
 /** One `- [artists - title](url)` line per track, in the order given, with no trailing newline. */
 export function markdownList(tracks: Pick<PublicTrack, "artists" | "title" | "link">[]): string {
-  return tracks.map((t) => `- [${escapeText(t.artists.join(" & "))} - ${escapeText(t.title)}](${t.link})`).join("\n");
+  return tracks
+    .map((t) => {
+      const artists = t.artists.join(" & ");
+      // A track with no artist listed is just its title, not " - Title".
+      const text = artists ? `${artists} - ${t.title}` : t.title;
+      return `- [${escapeText(text)}](${t.link})`;
+    })
+    .join("\n");
 }
