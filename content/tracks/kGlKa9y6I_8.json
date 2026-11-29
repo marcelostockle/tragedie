@@ -8,7 +8,16 @@
   ],
   "album": "Genshin Impact - The Shimmering Voyage (Original Game Soundtrack)",
   "link": "https://www.youtube.com/watch?v=kGlKa9y6I_8",
-  "tags": [],
+  "tags": [
+    "acoustic-guitar.strings",
+    "piano.keys",
+    "peaceful.mood",
+    "wonder.mood",
+    "string-section.strings",
+    "orchestra.instrumentation",
+    "fingerpicking.strings",
+    "compound-meter.rhythm"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 4,
@@ -17,5 +26,5 @@
     "richness": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-08-27T17:52:23.703Z"
+  "lastUpdated": "2026-11-29T03:27:38.044Z"
 }

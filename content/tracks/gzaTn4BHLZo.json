@@ -6,7 +6,22 @@
   ],
   "album": "ưng quá chừng",
   "link": "https://www.youtube.com/watch?v=gzaTn4BHLZo",
-  "tags": [],
+  "tags": [
+    "electric-piano.keys",
+    "female-vocals.vocals",
+    "drum-machine.percussion",
+    "synth-brass.synth",
+    "four-on-the-floor.rhythm",
+    "vocal-samples.vocals",
+    "echo.production",
+    "playful.mood",
+    "laid-back.mood",
+    "electronic.genre",
+    "celesta.keys",
+    "pop.genre",
+    "pizzicato.strings",
+    "pitch-drift.production"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 4,
@@ -15,5 +30,5 @@
     "feeling": 2
   },
   "pinned": true,
-  "lastUpdated": "2026-09-09T14:46:42.371Z"
+  "lastUpdated": "2026-11-29T03:37:21.723Z"
 }
