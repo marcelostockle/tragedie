@@ -6,14 +6,25 @@
   ],
   "album": "完全に不完全",
   "link": "https://www.youtube.com/watch?v=BwEpb2jGJs0",
-  "tags": [],
+  "tags": [
+    "melodic-bass.bass",
+    "synth-bass.bass",
+    "scat.vocals",
+    "synthesized-voice.vocals",
+    "counterpoint.harmony",
+    "fm-synth.synth",
+    "groovy.mood",
+    "cynical.mood",
+    "electronic.genre",
+    "drum-machine.percussion"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 4,
     "feeling": 1,
-    "richness": 3,
-    "cadence": 3
+    "richness": 4,
+    "cadence": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-04T00:53:08.729Z"
+  "lastUpdated": "2026-11-29T23:26:32.425Z"
 }

@@ -24,6 +24,8 @@
   let selectedId = $state<string | null>(null);
   let tagQuery = $state("");
   let browsing = $state(false);
+  /** Facets hidden in the browse panel; kept until the page reloads. */
+  let collapsed = $state<Record<string, boolean>>({});
 
   onMount(async () => {
     try {
@@ -282,10 +284,23 @@
             <div class="browse">
               {#each tagsByFacet as g (g.facet.id)}
                 <div class="chips">
-                  <span class="facet" title={g.facet.definition}>{g.facet.name}</span>
-                  {#each g.tags as t (t.id)}
-                    <button class="chip" class:on={current.tags.includes(t.id)} title={t.definition} onclick={() => toggleTag(t.id)}>{t.name}</button>
-                  {/each}
+                  <button
+                    class="facet toggle"
+                    title={g.facet.definition}
+                    aria-expanded={!collapsed[g.facet.id]}
+                    onclick={() => (collapsed[g.facet.id] = !collapsed[g.facet.id])}
+                  >
+                    <span class="arrow" aria-hidden="true">{collapsed[g.facet.id] ? "▸" : "▾"}</span>
+                    {g.facet.name}
+                    {#if collapsed[g.facet.id]}
+                      <small>{g.tags.filter((t) => current.tags.includes(t.id)).length}/{g.tags.length}</small>
+                    {/if}
+                  </button>
+                  {#if !collapsed[g.facet.id]}
+                    {#each g.tags as t (t.id)}
+                      <button class="chip" class:on={current.tags.includes(t.id)} title={t.definition} onclick={() => toggleTag(t.id)}>{t.name}</button>
+                    {/each}
+                  {/if}
                 </div>
               {/each}
             </div>
@@ -329,6 +344,11 @@
   .dim { width: 6.5rem; }
   .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; margin: 0.3rem 0; }
   .facet { min-width: 8rem; color: var(--muted); font-size: 0.85rem; }
+  .toggle { all: unset; cursor: pointer; }
+  .toggle:hover { color: var(--fg); }
+  .toggle:focus-visible { outline: 2px solid var(--accent); border-radius: 0.3rem; }
+  .toggle .arrow { display: inline-block; width: 1em; }
+  .toggle small { margin-left: 0.3rem; }
   .add { display: flex; gap: 0.5rem; margin-top: 0.8rem; }
   .add input { flex: 1; min-width: 0; }
   .matches { list-style: none; margin: 0.3rem 0; padding: 0; border: 1px solid var(--line); }
@@ -357,6 +377,7 @@
     .chips { gap: 0.5rem; }
     .chips .chip { min-height: 2.5rem; padding: 0 0.9rem; display: inline-flex; align-items: center; }
     .facet { width: 100%; }
+    .toggle { min-height: 2.5rem; display: flex; align-items: center; }
     .add button { min-height: 2.75rem; }
     .matches button { padding: 0.8rem 0.7rem; }
     .pin { min-height: 2.75rem; font-size: 1.05rem; }
