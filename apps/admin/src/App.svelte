@@ -12,7 +12,7 @@
   let selectedId = $state<string | null>(null);
 
   let query = $state("");
-  let show = $state<"all" | "untagged" | "unrated" | "pinned">("all");
+  let show = $state<"all" | "tagged" | "untagged" | "unrated" | "pinned">("all");
   let sortBy = $state<string>("title");
   let groupByArtist = $state(false);
   let adding = $state(false);
@@ -30,6 +30,7 @@
     const q = query.trim().toLowerCase();
     let list = data.tracks.filter((t) => {
       if (q && !`${t.title} ${t.artists.join(" ")} ${t.album ?? ""}`.toLowerCase().includes(q)) return false;
+      if (show === "tagged") return t.tags.length > 0;
       if (show === "untagged") return t.tags.length === 0;
       if (show === "unrated") return dims.some((d) => t.ratings[d.id] === undefined);
       if (show === "pinned") return t.pinned;
@@ -95,6 +96,7 @@
         <input type="search" placeholder="Search title, artist, album" bind:value={query} />
         <select bind:value={show}>
           <option value="all">All</option>
+          <option value="tagged">Tagged</option>
           <option value="untagged">Untagged</option>
           <option value="unrated">Unrated</option>
           <option value="pinned">Pinned</option>
