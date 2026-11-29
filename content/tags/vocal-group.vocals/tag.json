@@ -1,0 +1,31 @@
+{
+  "id": "vocal-group.vocals",
+  "facet": "vocals",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "duet.vocals"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "choir.vocals"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "backing-vocals.vocals"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "vocal-harmonies.vocals"
+    },
+    {
+      "type": "often-with",
+      "target": "male-vocals.vocals"
+    },
+    {
+      "type": "often-with",
+      "target": "female-vocals.vocals"
+    }
+  ]
+}
