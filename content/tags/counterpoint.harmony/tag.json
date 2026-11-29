@@ -1,0 +1,27 @@
+{
+  "id": "counterpoint.harmony",
+  "facet": "harmony",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "dissonance.harmony"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "vocal-harmonies.vocals"
+    },
+    {
+      "type": "often-with",
+      "target": "classical.genre"
+    },
+    {
+      "type": "often-with",
+      "target": "jazz.genre"
+    },
+    {
+      "type": "often-with",
+      "target": "string-quartet.instrumentation"
+    }
+  ]
+}
