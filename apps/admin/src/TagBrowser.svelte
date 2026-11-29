@@ -51,7 +51,7 @@
       {#each g.tags as t (t.file.id)}
         <button
           type="button"
-          class="chip"
+          class="pill"
           class:on={selected.includes(t.file.id)}
           aria-pressed={selected.includes(t.file.id)}
           title={tagTitle(t)}
@@ -104,21 +104,5 @@
     letter-spacing: 0.04em;
     opacity: 0.7;
     padding-right: 0.4rem;
-  }
-  /* Explicit colours: the default button colours blend into the striped rows. */
-  .chip {
-    border-radius: 1rem;
-    padding: 0.1rem 0.7rem;
-    cursor: pointer;
-    color: CanvasText;
-    background: Canvas;
-    border: 1px solid color-mix(in srgb, CanvasText 40%, transparent);
-  }
-  .chip:hover { border-color: CanvasText; }
-  .chip.on {
-    font-weight: 600;
-    color: AccentColorText;
-    background: AccentColor;
-    border-color: AccentColor;
   }
 </style>
