@@ -1,0 +1,19 @@
+{
+  "id": "vibrato.production",
+  "facet": "production",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "pitch-drift.production"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "operatic.vocals"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "tremolo.production"
+    }
+  ]
+}
