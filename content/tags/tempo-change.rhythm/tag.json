@@ -1,0 +1,10 @@
+{
+  "id": "tempo-change.rhythm",
+  "facet": "rhythm",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "free-time.rhythm" },
+    { "type": "not-to-be-confused-with", "target": "changing-meter.rhythm" },
+    { "type": "often-with", "target": "key-change.harmony" }
+  ]
+}
