@@ -1,0 +1,11 @@
+{
+  "id": "dramatic.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "passionate.mood" },
+    { "type": "not-to-be-confused-with", "target": "epic.mood" },
+    { "type": "often-with", "target": "belting.vocals" },
+    { "type": "often-with", "target": "operatic.vocals" }
+  ]
+}
