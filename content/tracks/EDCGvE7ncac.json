@@ -6,7 +6,21 @@
   ],
   "album": "Forgotten Arcade",
   "link": "https://www.youtube.com/watch?v=EDCGvE7ncac",
-  "tags": [],
+  "tags": [
+    "synth-bass.bass",
+    "four-on-the-floor.rhythm",
+    "electronic.genre",
+    "synth-brass.synth",
+    "vocal-samples.vocals",
+    "articulation-contrast.rhythm",
+    "synth-stab.synth",
+    "lead-synth.synth",
+    "soundfont.synth",
+    "groovy.mood",
+    "handclaps.percussion",
+    "cross-stick.percussion",
+    "drum-machine.percussion"
+  ],
   "ratings": {
     "richness": 3,
     "bass": 5,
@@ -15,5 +29,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-10-07T03:06:33.542Z"
+  "lastUpdated": "2026-11-30T19:55:56.815Z"
 }
