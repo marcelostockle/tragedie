@@ -1,0 +1,31 @@
+{
+  "id": "rolling-bass.bass",
+  "facet": "bass",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "walking-bass.bass"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "sub-bass.bass"
+    },
+    {
+      "type": "often-with",
+      "target": "synth-bass.bass"
+    },
+    {
+      "type": "often-with",
+      "target": "sidechain-compression.production"
+    },
+    {
+      "type": "often-with",
+      "target": "four-on-the-floor.rhythm"
+    },
+    {
+      "type": "often-with",
+      "target": "electronic.genre"
+    }
+  ]
+}
