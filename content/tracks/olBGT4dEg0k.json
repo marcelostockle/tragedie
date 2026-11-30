@@ -6,7 +6,17 @@
   ],
   "album": "The Invisible Band",
   "link": "https://www.youtube.com/watch?v=olBGT4dEg0k",
-  "tags": [],
+  "tags": [
+    "rock.genre",
+    "rock-band.instrumentation",
+    "introspective.mood",
+    "tambourine.percussion",
+    "reverb-heavy.production",
+    "acoustic-guitar.strings",
+    "electric-guitar.strings",
+    "male-vocals.vocals",
+    "backing-vocals.vocals"
+  ],
   "ratings": {
     "richness": 1,
     "cadence": 1,
@@ -15,5 +25,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-10-09T18:22:37.546Z"
+  "lastUpdated": "2026-11-30T01:19:09.585Z"
 }
