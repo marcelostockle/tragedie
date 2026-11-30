@@ -6,6 +6,10 @@
     {
       "type": "not-to-be-confused-with",
       "target": "playful.mood"
+    },
+    {
+      "type": "contrasts",
+      "target": "heartfelt.mood"
     }
   ]
 }

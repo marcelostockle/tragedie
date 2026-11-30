@@ -1,0 +1,27 @@
+{
+  "id": "heartfelt.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    {
+      "type": "contrasts",
+      "target": "cynical.mood"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "passionate.mood"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "romantic.mood"
+    },
+    {
+      "type": "often-with",
+      "target": "singer-songwriter.genre"
+    },
+    {
+      "type": "often-with",
+      "target": "voice-and-guitar.instrumentation"
+    }
+  ]
+}
