@@ -1,0 +1,27 @@
+{
+  "id": "passionate.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "romantic.mood"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "sensual.mood"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "aggressive.mood"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "energetic.mood"
+    },
+    {
+      "type": "often-with",
+      "target": "belting.vocals"
+    }
+  ]
+}
