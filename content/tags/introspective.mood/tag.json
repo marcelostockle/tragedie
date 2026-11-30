@@ -1,0 +1,23 @@
+{
+  "id": "introspective.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "morose.mood"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "dreamy.mood"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "peaceful.mood"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "melancholic.mood"
+    }
+  ]
+}
