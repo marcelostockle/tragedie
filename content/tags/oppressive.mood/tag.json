@@ -1,0 +1,11 @@
+{
+  "id": "oppressive.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "dark.mood" },
+    { "type": "not-to-be-confused-with", "target": "aggressive.mood" },
+    { "type": "not-to-be-confused-with", "target": "tense.mood" },
+    { "type": "contrasts", "target": "peaceful.mood" }
+  ]
+}
