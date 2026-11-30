@@ -1,0 +1,35 @@
+{
+  "id": "swagger.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "aggressive.mood"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "playful.mood"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "cynical.mood"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "groovy.mood"
+    },
+    {
+      "type": "often-with",
+      "target": "funk.genre"
+    },
+    {
+      "type": "often-with",
+      "target": "rock.genre"
+    },
+    {
+      "type": "often-with",
+      "target": "hip-hop.genre"
+    }
+  ]
+}
