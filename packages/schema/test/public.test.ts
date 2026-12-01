@@ -6,8 +6,8 @@ const content: Content = {
   facets: [{ id: "mood", name: { en: "Mood", es: "Ánimo" }, definition: { en: "Feel." } }],
   dimensions: [{ id: "bass", name: { en: "Bass" }, definition: { en: "Low end." } }],
   tracks: [
-    { id: "yt:bbbbbbbbbbb", title: "B", artists: ["X"], link: "l", tags: ["warm.mood"], ratings: { bass: 3 }, pinned: false },
-    { id: "yt:aaaaaaaaaaa", title: "A", artists: ["Y"], album: "Alb", link: "l", tags: ["warm.mood", "calm.mood"], ratings: {}, pinned: true },
+    { id: "yt:bbbbbbbbbbb", title: "B", artists: ["X"], link: "l", tags: ["warm.mood"], ratings: { bass: 3 }, pinned: false, archived: false },
+    { id: "yt:aaaaaaaaaaa", title: "A", artists: ["Y"], album: "Alb", link: "l", tags: ["warm.mood", "calm.mood"], ratings: {}, pinned: true, archived: false },
   ],
   tags: [
     {
@@ -33,6 +33,16 @@ describe("buildPublicData", () => {
     expect(data.tracks.map((t) => t.id)).toEqual(["yt:aaaaaaaaaaa", "yt:bbbbbbbbbbb"]);
     expect(data.tracks[0]).toMatchObject({ album: "Alb", pinned: true });
     expect(data.tracks[1]).not.toHaveProperty("album");
+  });
+
+  it("leaves archived tracks out, along with their tag counts", () => {
+    const archived: Content = {
+      ...content,
+      tracks: [...content.tracks, { ...content.tracks[0]!, id: "yt:ccccccccccc", archived: true }],
+    };
+    const data = buildPublicData(archived);
+    expect(data.tracks.map((t) => t.id)).toEqual(["yt:aaaaaaaaaaa", "yt:bbbbbbbbbbb"]);
+    expect(data.dictionaries.en.tags.find((t) => t.id === "warm.mood")!.count).toBe(2);
   });
 
   it("keeps unrated dimensions absent", () => {

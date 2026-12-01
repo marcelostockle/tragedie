@@ -110,6 +110,9 @@
     </span>
   </label>
   <label class="check"><input type="checkbox" bind:checked={draft.pinned} /> Pinned</label>
+  <label class="check" title="Stays in content/ and in this admin, but is left out of the public site">
+    <input type="checkbox" bind:checked={draft.archived} /> Archived <small>(hidden from the public site)</small>
+  </label>
 
   <fieldset>
     <legend>Ratings (1–5, blank = unrated)</legend>

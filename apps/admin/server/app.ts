@@ -30,6 +30,10 @@ const TagPayload = z.object({ file: TagFile, prose: localized(TagProse) });
 export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) {
   const app = new Hono();
 
+  /** Tags that use a track as an example: they stop it being deleted or archived. */
+  const exampleOf = (content: Content, trackId: string) =>
+    content.tags.filter((t) => t.file.examples.some((e) => e.trackId === trackId)).map((t) => t.file.id);
+
   // Reading ~1.3k files takes about a second, so keep the last load in memory. A page load
   // (GET /api/content) always re-reads from disk, picking up edits made outside the admin;
   // our own writes update the cache.
@@ -105,6 +109,11 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
     if (!content.tracks.some((t) => t.id === track.id)) {
       return c.json({ errors: ["track does not exist"] }, 404);
     }
+    // The tag, not the track, carries this validation issue, so it must be caught here.
+    const usedBy = track.archived ? exampleOf(content, track.id) : [];
+    if (usedBy.length) {
+      return c.json({ errors: [`track is an example of ${usedBy.join(", ")}: remove it there before archiving`] }, 409);
+    }
     const next = { ...content, tracks: content.tracks.map((t) => (t.id === track.id ? track : t)) };
     const file = `tracks/${videoId}.json`;
     const errors = checkContent(next)
@@ -127,7 +136,7 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
     if (!content.tracks.some((t) => t.id === id)) return c.json({ errors: ["track does not exist"] }, 404);
 
     // A tag example pointing at a deleted track would leave the content invalid.
-    const usedBy = content.tags.filter((t) => t.file.examples.some((e) => e.trackId === id)).map((t) => t.file.id);
+    const usedBy = exampleOf(content, id);
     if (usedBy.length) {
       return c.json({ errors: [`track is an example of ${usedBy.join(", ")}: remove it there first`] }, 409);
     }

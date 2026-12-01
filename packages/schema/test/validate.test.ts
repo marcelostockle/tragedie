@@ -74,4 +74,10 @@ describe("validateContentDir", () => {
   it("rejects examples pointing at missing tracks", () => {
     expect(msgs(fixture({ example: "yt:AAAAAAAAAAA" })).join()).toContain("example track not found");
   });
+  it("rejects examples pointing at archived tracks, since the public site hides them", () => {
+    expect(msgs(fixture({ track: { archived: true } })).join()).toContain("example track is archived");
+  });
+  it("treats a missing archived flag as not archived", () => {
+    expect(msgs(fixture())).toEqual([]);
+  });
 });

@@ -28,6 +28,8 @@ export function toTrack(t: PublicTrack, d: Draft, now: Date): Track {
     tags: d.tags,
     ratings: d.ratings,
     pinned: d.pinned,
+    // Archived tracks are not in the public data, so nothing here is ever archived.
+    archived: false,
     lastUpdated: now.toISOString(),
   };
 }

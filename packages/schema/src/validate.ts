@@ -18,6 +18,7 @@ export function checkContent(c: Content): Issue[] {
   const dimIds = new Set(c.dimensions.map((d) => d.id));
   const tagIds = new Set(c.tags.map((t) => t.file.id));
   const trackIds = new Set(c.tracks.map((t) => t.id));
+  const archivedIds = new Set(c.tracks.filter((t) => t.archived).map((t) => t.id));
 
   for (const id of dupes(c.facets, (f) => f.id)) add("facets.json", `duplicate facet id: ${id}`);
   for (const id of dupes(c.dimensions, (d) => d.id))
@@ -48,6 +49,7 @@ export function checkContent(c: Content): Issue[] {
     }
     for (const ex of t.file.examples)
       if (!trackIds.has(ex.trackId)) add(`${f}/tag.json`, `example track not found: ${ex.trackId}`);
+      else if (archivedIds.has(ex.trackId)) add(`${f}/tag.json`, `example track is archived: ${ex.trackId}`);
     for (const r of t.file.related) {
       if (!tagIds.has(r.target)) add(`${f}/tag.json`, `related tag not found: ${r.target}`);
       if (r.target === t.file.id) add(`${f}/tag.json`, "tag relates to itself");

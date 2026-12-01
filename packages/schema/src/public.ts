@@ -62,7 +62,9 @@ export interface PublicData {
 }
 
 export function buildPublicData(content: Content): PublicData {
-  const tracks: PublicTrack[] = [...content.tracks]
+  // Archived tracks stay in content but never reach the public site.
+  const live = content.tracks.filter((t) => !t.archived);
+  const tracks: PublicTrack[] = live
     .sort((a, b) => a.id.localeCompare(b.id))
     .map((t) => ({
       id: t.id,
@@ -76,7 +78,7 @@ export function buildPublicData(content: Content): PublicData {
     }));
 
   const counts = new Map<string, number>();
-  for (const t of content.tracks) for (const id of t.tags) counts.set(id, (counts.get(id) ?? 0) + 1);
+  for (const t of live) for (const id of t.tags) counts.set(id, (counts.get(id) ?? 0) + 1);
 
   const dictionaries = Object.fromEntries(
     LOCALES.map((locale) => {

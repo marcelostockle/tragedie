@@ -16,6 +16,8 @@ export const Track = z
     tags: z.array(TagId).default([]),
     ratings: z.record(DimensionId, Rating).default({}),
     pinned: z.boolean().default(false),
+    /** Kept in content but hidden from the public site. Only written to the file when true. */
+    archived: z.boolean().default(false),
     /** Absent on a few migrated tracks that never had one. */
     lastUpdated: z.iso.datetime().optional(),
   })
@@ -41,7 +43,7 @@ export type Track = z.infer<typeof Track>;
  * the public tagger) produces the same bytes and git diffs stay limited to real changes.
  */
 export function serializeTrack(track: Track): string {
-  const ordered: Track = {
+  const ordered: Record<string, unknown> = {
     id: track.id,
     title: track.title,
     artists: track.artists,
@@ -50,6 +52,7 @@ export function serializeTrack(track: Track): string {
     tags: track.tags,
     ratings: track.ratings,
     pinned: track.pinned,
+    ...(track.archived ? { archived: true } : {}),
     ...(track.lastUpdated !== undefined ? { lastUpdated: track.lastUpdated } : {}),
   };
   return JSON.stringify(ordered, null, 2) + "\n";
