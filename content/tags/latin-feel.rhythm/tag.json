@@ -1,0 +1,13 @@
+{
+  "id": "latin-feel.rhythm",
+  "facet": "rhythm",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "clave.rhythm" },
+    { "type": "not-to-be-confused-with", "target": "swing.rhythm" },
+    { "type": "not-to-be-confused-with", "target": "shuffle.rhythm" },
+    { "type": "contrasts", "target": "swing.rhythm" },
+    { "type": "often-with", "target": "jazz.genre" },
+    { "type": "often-with", "target": "congas-and-bongos.percussion" }
+  ]
+}

@@ -6,7 +6,21 @@
   ],
   "album": "para-raio",
   "link": "https://www.youtube.com/watch?v=KLSMN6O41aU",
-  "tags": [],
+  "tags": [
+    "tremolo.production",
+    "female-vocals.vocals",
+    "soft-vocals.vocals",
+    "laid-back.mood",
+    "wah-guitar.strings",
+    "electric-guitar.strings",
+    "reverb-heavy.production",
+    "pitch-drift.production",
+    "electric-piano.keys",
+    "fm-synth.synth",
+    "romantic.mood",
+    "pop.genre",
+    "envelope-filter.bass"
+  ],
   "ratings": {
     "mix": 5,
     "bass": 4,
@@ -15,5 +29,5 @@
     "feeling": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-10-19T01:00:09.898Z"
+  "lastUpdated": "2026-12-01T12:37:43.231Z"
 }

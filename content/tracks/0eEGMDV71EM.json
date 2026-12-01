@@ -6,7 +6,18 @@
   ],
   "album": "มอง",
   "link": "https://www.youtube.com/watch?v=0eEGMDV71EM",
-  "tags": [],
+  "tags": [
+    "acoustic-guitar.strings",
+    "electric-guitar.strings",
+    "rock-band.instrumentation",
+    "singer-songwriter.genre",
+    "male-vocals.vocals",
+    "backing-vocals.vocals",
+    "soft-vocals.vocals",
+    "laid-back.mood",
+    "peaceful.mood",
+    "romantic.mood"
+  ],
   "ratings": {
     "cadence": 3,
     "richness": 2,
@@ -15,5 +26,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-10-07T18:14:42.231Z"
+  "lastUpdated": "2026-12-01T11:20:26.726Z"
 }

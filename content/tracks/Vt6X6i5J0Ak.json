@@ -6,7 +6,35 @@
   ],
   "album": "Tooth and Tail",
   "link": "https://www.youtube.com/watch?v=Vt6X6i5J0Ak",
-  "tags": [],
-  "ratings": {},
-  "pinned": true
+  "tags": [
+    "orchestra.instrumentation",
+    "mandolin.strings",
+    "trumpet.winds",
+    "triangle.percussion",
+    "tambourine.percussion",
+    "french-horn.winds",
+    "string-section.strings",
+    "upright-bass.bass",
+    "multi-part.form",
+    "acoustic-guitar.strings",
+    "compound-meter.rhythm",
+    "flute.winds",
+    "harpsichord.keys",
+    "bowed-strings.strings",
+    "world-percussion.percussion",
+    "trombone.winds",
+    "tuba.winds",
+    "epic.mood",
+    "morose.mood",
+    "brushes.percussion"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 4,
+    "mix": 3,
+    "bass": 5,
+    "feeling": 3
+  },
+  "pinned": true,
+  "lastUpdated": "2026-12-01T12:10:18.057Z"
 }

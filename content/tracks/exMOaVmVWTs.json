@@ -8,7 +8,24 @@
   ],
   "album": "Bizet: Les pêcheurs de perles",
   "link": "https://www.youtube.com/watch?v=exMOaVmVWTs",
-  "tags": [],
+  "tags": [
+    "male-vocals.vocals",
+    "operatic.vocals",
+    "orchestra.instrumentation",
+    "upright-bass.bass",
+    "string-section.strings",
+    "french-horn.winds",
+    "hurtful.mood",
+    "female-vocals.vocals",
+    "passionate.mood",
+    "flute.winds",
+    "classical.genre",
+    "tempestuous.mood",
+    "tense.mood",
+    "pizzicato.strings",
+    "through-composed.form",
+    "epic.mood"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 4,
@@ -17,5 +34,5 @@
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-09-10T20:09:46.005Z"
+  "lastUpdated": "2026-12-01T13:15:35.373Z"
 }

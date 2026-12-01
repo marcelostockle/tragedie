@@ -6,8 +6,31 @@
   ],
   "album": "passionfruit",
   "link": "https://www.youtube.com/watch?v=JfbNgI2NBN4",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "fm-synth.synth",
+    "synth-stab.synth",
+    "drum-machine.percussion",
+    "female-vocals.vocals",
+    "soft-vocals.vocals",
+    "vocal-samples.vocals",
+    "extended-chords.harmony",
+    "electric-piano.keys",
+    "pluck.synth",
+    "backing-vocals.vocals",
+    "reverb-heavy.production",
+    "dreamy.mood",
+    "laid-back.mood",
+    "male-vocals.vocals",
+    "electronic.genre",
+    "pop.genre"
+  ],
+  "ratings": {
+    "richness": 5,
+    "bass": 3,
+    "mix": 5,
+    "feeling": 3,
+    "cadence": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-13T17:03:22.854Z"
+  "lastUpdated": "2026-12-01T14:19:25.928Z"
 }

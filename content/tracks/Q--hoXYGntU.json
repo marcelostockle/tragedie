@@ -8,7 +8,30 @@
   ],
   "album": "bootleg wonderland",
   "link": "https://www.youtube.com/watch?v=Q--hoXYGntU",
-  "tags": [],
+  "tags": [
+    "glitch.production",
+    "electric-guitar.strings",
+    "saxophone.winds",
+    "pitch-drift.production",
+    "breakbeat.rhythm",
+    "drum-machine.percussion",
+    "female-vocals.vocals",
+    "vocoder.vocals",
+    "fm-synth.synth",
+    "energetic.mood",
+    "slap-bass.bass",
+    "sub-bass.bass",
+    "synth-bass.bass",
+    "sidechain-compression.production",
+    "acid-bass.bass",
+    "chiptune.synth",
+    "electronic.genre",
+    "vocal-samples.vocals",
+    "pluck.synth",
+    "soundfont.synth",
+    "cynical.mood",
+    "frantic.mood"
+  ],
   "ratings": {
     "mix": 5,
     "bass": 5,
@@ -17,5 +40,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-09-29T17:11:26.483Z"
+  "lastUpdated": "2026-12-01T13:41:23.524Z"
 }
