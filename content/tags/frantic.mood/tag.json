@@ -1,0 +1,11 @@
+{
+  "id": "frantic.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "energetic.mood" },
+    { "type": "not-to-be-confused-with", "target": "tense.mood" },
+    { "type": "not-to-be-confused-with", "target": "tempestuous.mood" },
+    { "type": "contrasts", "target": "laid-back.mood" }
+  ]
+}
