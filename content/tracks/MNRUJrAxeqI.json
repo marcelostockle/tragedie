@@ -6,8 +6,25 @@
   ],
   "album": "Hydranism",
   "link": "https://www.youtube.com/watch?v=MNRUJrAxeqI",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "electric-guitar.strings",
+    "tremolo.production",
+    "cross-stick.percussion",
+    "peaceful.mood",
+    "soft-vocals.vocals",
+    "male-vocals.vocals",
+    "rock-band.instrumentation",
+    "piano.keys",
+    "backing-vocals.vocals",
+    "reverb-heavy.production"
+  ],
+  "ratings": {
+    "bass": 3,
+    "mix": 3,
+    "feeling": 3,
+    "richness": 4,
+    "cadence": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-23T02:59:53.856Z"
+  "lastUpdated": "2026-12-01T12:10:18.057Z"
 }

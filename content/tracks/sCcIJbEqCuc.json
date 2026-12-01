@@ -6,7 +6,19 @@
   ],
   "album": "Pleasure Palette",
   "link": "https://www.youtube.com/watch?v=sCcIJbEqCuc",
-  "tags": [],
+  "tags": [
+    "synth-strings.synth",
+    "electric-piano.keys",
+    "articulation-contrast.rhythm",
+    "extended-chords.harmony",
+    "electric-guitar.strings",
+    "hammond-organ.keys",
+    "hip-hop.genre",
+    "drum-machine.percussion",
+    "finger-snaps.percussion",
+    "fm-synth.synth",
+    "laid-back.mood"
+  ],
   "ratings": {
     "mix": 5,
     "feeling": 3,
@@ -15,5 +27,5 @@
     "cadence": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-09-15T18:20:12.283Z"
+  "lastUpdated": "2026-12-01T13:09:02.793Z"
 }
