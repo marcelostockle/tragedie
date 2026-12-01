@@ -1,0 +1,10 @@
+{
+  "id": "smooth.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "laid-back.mood" },
+    { "type": "not-to-be-confused-with", "target": "warm.mood" },
+    { "type": "contrasts", "target": "aggressive.mood" }
+  ]
+}
