@@ -6,7 +6,21 @@
   ],
   "album": "CrossCode (Original Game Soundtrack)",
   "link": "https://www.youtube.com/watch?v=kG04dZVo-t0",
-  "tags": [],
+  "tags": [
+    "harpsichord.keys",
+    "soundfont.synth",
+    "piano.keys",
+    "shaker.percussion",
+    "clarinet.winds",
+    "synth-stab.synth",
+    "tambourine.percussion",
+    "moving-pan.production",
+    "triangle.percussion",
+    "reverb-heavy.production",
+    "synth-strings.synth",
+    "fade-out.form",
+    "pizzicato.strings"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 3,
@@ -15,5 +29,5 @@
     "mix": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-09T16:56:54.562Z"
+  "lastUpdated": "2026-12-01T14:48:55.755Z"
 }
