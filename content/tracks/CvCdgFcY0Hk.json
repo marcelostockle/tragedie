@@ -16,7 +16,8 @@
     "extended-chords.harmony",
     "truck-driver-modulation.harmony",
     "live-recording.production",
-    "piano-trio.instrumentation"
+    "piano-trio.instrumentation",
+    "latin-feel.rhythm"
   ],
   "ratings": {
     "cadence": 4,
@@ -26,5 +27,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-11-28T16:49:47.811Z"
+  "lastUpdated": "2026-12-01T14:12:54.422Z"
 }

@@ -17,7 +17,8 @@
     "drum-machine.percussion",
     "finger-snaps.percussion",
     "fm-synth.synth",
-    "laid-back.mood"
+    "laid-back.mood",
+    "smooth.mood"
   ],
   "ratings": {
     "mix": 5,
@@ -27,5 +28,5 @@
     "cadence": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-12-01T13:09:02.793Z"
+  "lastUpdated": "2026-12-01T14:05:59.676Z"
 }
