@@ -1,0 +1,12 @@
+{
+  "id": "tempestuous.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "aggressive.mood" },
+    { "type": "not-to-be-confused-with", "target": "dramatic.mood" },
+    { "type": "not-to-be-confused-with", "target": "epic.mood" },
+    { "type": "contrasts", "target": "peaceful.mood" },
+    { "type": "often-with", "target": "classical.genre" }
+  ]
+}
