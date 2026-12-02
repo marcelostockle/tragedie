@@ -288,7 +288,7 @@
           {#if browsing}
             <div class="browse">
               {#each tagsByFacet as g (g.facet.id)}
-                <div class="chips">
+                <div class="chips" class:untagged={!g.tags.some((t) => current.tags.includes(t.id))}>
                   <button
                     class="facet toggle"
                     title={g.facet.definition}
@@ -359,6 +359,10 @@
   .matches { list-style: none; margin: 0.3rem 0; padding: 0; border: 1px solid var(--line); }
   .matches button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 0.3rem 0.6rem; cursor: pointer; }
   .matches button:hover { background: var(--band); }
+  /* A facet with nothing chosen yet: an accent bar on the left, so it is hard to skip. */
+  .browse .chips { padding-left: 0.6rem; }
+  .browse .chips.untagged { box-shadow: inset 0.3rem 0 0 var(--accent); }
+  .browse .chips.untagged .facet { color: var(--fg); }
   .browse { margin-top: 0.8rem; padding: 0.6rem; border: 1px solid var(--line); }
   .error { color: crimson; }
 
