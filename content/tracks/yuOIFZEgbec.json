@@ -6,8 +6,30 @@
   ],
   "album": "Animaru",
   "link": "https://www.youtube.com/watch?v=yuOIFZEgbec",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "bossa-nova.genre",
+    "bowed-strings.strings",
+    "acoustic-guitar.strings",
+    "congas-and-bongos.percussion",
+    "cross-stick.percussion",
+    "female-vocals.vocals",
+    "soft-vocals.vocals",
+    "warm.mood",
+    "melancholic.mood",
+    "triangle.percussion",
+    "breakdown.form",
+    "upright-bass.bass",
+    "fingerpicking.strings",
+    "dry.production",
+    "scat.vocals"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 5,
+    "mix": 3,
+    "bass": 2,
+    "feeling": 5
+  },
   "pinned": true,
-  "lastUpdated": "2026-08-24T03:45:35.643Z"
+  "lastUpdated": "2026-12-02T14:16:35.370Z"
 }

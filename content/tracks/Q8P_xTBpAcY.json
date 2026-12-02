@@ -6,8 +6,31 @@
   ],
   "album": "Wichita Lineman",
   "link": "https://www.youtube.com/watch?v=Q8P_xTBpAcY",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "acoustic-guitar.strings",
+    "fm-synth.synth",
+    "tremolo.production",
+    "string-section.strings",
+    "male-vocals.vocals",
+    "picked-bass.bass",
+    "brushes.percussion",
+    "wonder.mood",
+    "warm.mood",
+    "horn-section.winds",
+    "french-horn.winds",
+    "electric-guitar.strings",
+    "descending-bass-line.harmony",
+    "country.genre",
+    "fade-out.form",
+    "orchestra.instrumentation"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 5,
+    "bass": 4,
+    "mix": 3,
+    "feeling": 5
+  },
   "pinned": true,
-  "lastUpdated": "2026-08-12T18:25:19.401Z"
+  "lastUpdated": "2026-12-02T14:35:45.533Z"
 }

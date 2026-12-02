@@ -16,7 +16,8 @@
     "string-section.strings",
     "orchestra.instrumentation",
     "fingerpicking.strings",
-    "compound-meter.rhythm"
+    "compound-meter.rhythm",
+    "roomy.production"
   ],
   "ratings": {
     "bass": 5,
@@ -26,5 +27,5 @@
     "richness": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-11-29T03:27:38.044Z"
+  "lastUpdated": "2026-12-02T12:58:08.502Z"
 }

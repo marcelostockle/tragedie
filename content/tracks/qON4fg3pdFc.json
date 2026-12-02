@@ -9,7 +9,25 @@
   ],
   "album": "good night baby",
   "link": "https://www.youtube.com/watch?v=qON4fg3pdFc",
-  "tags": [],
+  "tags": [
+    "pop.genre",
+    "bubbly.mood",
+    "dance.mood",
+    "uplifting.mood",
+    "piano.keys",
+    "synth-stab.synth",
+    "handclaps.percussion",
+    "articulation-contrast.rhythm",
+    "synth-bass.bass",
+    "electric-piano.keys",
+    "cowbell.percussion",
+    "electric-guitar.strings",
+    "female-vocals.vocals",
+    "backing-vocals.vocals",
+    "drum-machine.percussion",
+    "riser-buildup.form",
+    "electronic.genre"
+  ],
   "ratings": {
     "bass": 5,
     "richness": 4,
@@ -18,5 +36,5 @@
     "feeling": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-09-09T16:57:51.597Z"
+  "lastUpdated": "2026-12-02T13:48:15.731Z"
 }

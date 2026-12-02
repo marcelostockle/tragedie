@@ -6,7 +6,21 @@
   ],
   "album": "Rhythm of Soul",
   "link": "https://www.youtube.com/watch?v=u1sqz-sMkvk",
-  "tags": [],
+  "tags": [
+    "electric-piano.keys",
+    "extended-chords.harmony",
+    "articulation-contrast.rhythm",
+    "blues.genre",
+    "jazz.genre",
+    "piano-trio.instrumentation",
+    "heartfelt.mood",
+    "upright-bass.bass",
+    "smooth.mood",
+    "warm.mood",
+    "roomy.production",
+    "soprano-sax.winds",
+    "reverb-heavy.production"
+  ],
   "ratings": {
     "cadence": 5,
     "bass": 5,
@@ -15,5 +29,5 @@
     "richness": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-09-29T20:30:16.212Z"
+  "lastUpdated": "2026-12-02T17:36:04.041Z"
 }
