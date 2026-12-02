@@ -6,7 +6,37 @@
   ],
   "album": "Dear Matias",
   "link": "https://www.youtube.com/watch?v=EOhwW3Lb4pY",
-  "tags": [],
+  "tags": [
+    "lo-fi.production",
+    "trumpet.winds",
+    "piano.keys",
+    "smoky.mood",
+    "jazz.genre",
+    "pop.genre",
+    "electric-piano.keys",
+    "extended-chords.harmony",
+    "reverb-heavy.production",
+    "female-vocals.vocals",
+    "backing-vocals.vocals",
+    "horn-section.winds",
+    "electric-guitar.strings",
+    "sub-bass.bass",
+    "vocal-samples.vocals",
+    "slap-bass.bass",
+    "muffled.production",
+    "environmental-sounds.production",
+    "synth-strings.synth",
+    "whimsy.mood",
+    "flute.winds",
+    "soundfont.synth",
+    "oom-pah.rhythm",
+    "laid-back.mood",
+    "filter-sweep.production",
+    "fade-out.form",
+    "breakdown.form",
+    "growl-bass.bass",
+    "vibraphone.keys"
+  ],
   "ratings": {
     "mix": 5,
     "feeling": 5,
@@ -15,5 +45,5 @@
     "bass": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-09-30T13:36:46.737Z"
+  "lastUpdated": "2026-12-02T18:00:22.520Z"
 }
