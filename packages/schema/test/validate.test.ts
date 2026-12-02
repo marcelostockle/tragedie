@@ -53,7 +53,7 @@ describe("validateContentDir", () => {
     expect(validateContentDir(fixture()).issues).toEqual([]);
   });
   it("rejects non-cleaned links", () => {
-    expect(msgs(fixture({ track: { link: `https://youtu.be/${ID}` } })).join()).toContain("cleaned form");
+    expect(msgs(fixture({ track: { link: `https://youtu.be/${ID}` } })).join()).toContain("cleaned web link");
   });
   it("allows a link that points at a different video than the id", () => {
     const link = "https://www.youtube.com/watch?v=Ay4AulRg2tY";
@@ -73,5 +73,11 @@ describe("validateContentDir", () => {
   });
   it("rejects examples pointing at missing tracks", () => {
     expect(msgs(fixture({ example: "yt:AAAAAAAAAAA" })).join()).toContain("example track not found");
+  });
+  it("rejects examples pointing at archived tracks, since the public site hides them", () => {
+    expect(msgs(fixture({ track: { archived: true } })).join()).toContain("example track is archived");
+  });
+  it("treats a missing archived flag as not archived", () => {
+    expect(msgs(fixture())).toEqual([]);
   });
 });

@@ -30,7 +30,8 @@
     "pluck.synth",
     "soundfont.synth",
     "cynical.mood",
-    "frantic.mood"
+    "frantic.mood",
+    "bleeps.synth"
   ],
   "ratings": {
     "mix": 5,
@@ -40,5 +41,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-12-01T13:41:23.524Z"
+  "lastUpdated": "2026-12-01T20:33:18.211Z"
 }

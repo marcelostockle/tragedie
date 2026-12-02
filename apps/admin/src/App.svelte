@@ -12,7 +12,7 @@
   let selectedId = $state<string | null>(null);
 
   let query = $state("");
-  let show = $state<"all" | "tagged" | "untagged" | "unrated" | "pinned">("all");
+  let show = $state<"all" | "tagged" | "untagged" | "unrated" | "pinned" | "archived">("all");
   let sortBy = $state<string>("title");
   let groupByArtist = $state(false);
   let adding = $state(false);
@@ -31,9 +31,11 @@
     let list = data.tracks.filter((t) => {
       if (q && !`${t.title} ${t.artists.join(" ")} ${t.album ?? ""}`.toLowerCase().includes(q)) return false;
       if (show === "tagged") return t.tags.length > 0;
-      if (show === "untagged") return t.tags.length === 0;
-      if (show === "unrated") return dims.some((d) => t.ratings[d.id] === undefined);
+      // Archived tracks are not work to do, so the queues leave them out.
+      if (show === "untagged") return !t.archived && t.tags.length === 0;
+      if (show === "unrated") return !t.archived && dims.some((d) => t.ratings[d.id] === undefined);
       if (show === "pinned") return t.pinned;
+      if (show === "archived") return t.archived;
       return true;
     });
     const dim = sortBy;
@@ -106,6 +108,7 @@
           <option value="untagged">Untagged</option>
           <option value="unrated">Unrated</option>
           <option value="pinned">Pinned</option>
+          <option value="archived">Archived</option>
         </select>
         <select bind:value={sortBy}>
           <option value="title">Sort: title</option>
@@ -127,8 +130,9 @@
           {:else}
             {@const t = item.track}
             <li>
-              <button class:active={t.id === selectedId} onclick={() => { selectedId = t.id; adding = false; }}>
+              <button class:active={t.id === selectedId} class:archived={t.archived} onclick={() => { selectedId = t.id; adding = false; }}>
                 {#if t.pinned}<span title="pinned">★</span>{/if}
+                {#if t.archived}<span title="archived: hidden from the public site">▣</span>{/if}
                 <strong>{t.title}</strong>
                 <span class="artist">{t.artists.join(", ")}</span>
               </button>
@@ -163,6 +167,9 @@
   li button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 0.4rem 0.7rem; cursor: pointer; }
   li button:hover { background: color-mix(in srgb, currentColor 8%, transparent); }
   li button.active { background: color-mix(in srgb, currentColor 16%, transparent); }
+  /* Archived: muted and greyed, still readable. */
+  li button.archived { opacity: 0.5; color: GrayText; font-style: italic; }
+  li button.archived.active, li button.archived:hover { opacity: 0.8; }
   .artist { display: block; opacity: 0.65; font-size: 0.9em; }
   main { padding: 1rem 1.5rem; overflow-y: auto; }
   .group { position: sticky; top: 0; padding: 0.3rem 0.7rem; font-weight: 600; background: Canvas; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }

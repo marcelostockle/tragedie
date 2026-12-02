@@ -13,7 +13,8 @@ export interface PublicTrack {
   title: string;
   artists: string[];
   album?: string;
-  link: string;
+  /** Absent for tracks that are not listed anywhere. */
+  link?: string;
   /** Only the dimensions that were rated. A missing key means unrated, never 0. */
   ratings: Record<string, number>;
   tags: string[];
@@ -62,21 +63,23 @@ export interface PublicData {
 }
 
 export function buildPublicData(content: Content): PublicData {
-  const tracks: PublicTrack[] = [...content.tracks]
+  // Archived tracks stay in content but never reach the public site.
+  const live = content.tracks.filter((t) => !t.archived);
+  const tracks: PublicTrack[] = live
     .sort((a, b) => a.id.localeCompare(b.id))
     .map((t) => ({
       id: t.id,
       title: t.title,
       artists: t.artists,
       ...(t.album ? { album: t.album } : {}),
-      link: t.link,
+      ...(t.link ? { link: t.link } : {}),
       ratings: t.ratings,
       tags: t.tags,
       pinned: t.pinned,
     }));
 
   const counts = new Map<string, number>();
-  for (const t of content.tracks) for (const id of t.tags) counts.set(id, (counts.get(id) ?? 0) + 1);
+  for (const t of live) for (const id of t.tags) counts.set(id, (counts.get(id) ?? 0) + 1);
 
   const dictionaries = Object.fromEntries(
     LOCALES.map((locale) => {

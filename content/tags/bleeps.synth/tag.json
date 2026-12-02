@@ -1,0 +1,10 @@
+{
+  "id": "bleeps.synth",
+  "facet": "synth",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "pluck.synth" },
+    { "type": "not-to-be-confused-with", "target": "arpeggio.synth" },
+    { "type": "not-to-be-confused-with", "target": "chiptune.synth" }
+  ]
+}

@@ -63,6 +63,7 @@ describe("lookup", () => {
     expect(await lookup("https://youtu.be/1UjLFMg18cY", f)).toEqual({
       source: "youtube",
       videoId: "1UjLFMg18cY",
+      link: "https://www.youtube.com/watch?v=1UjLFMg18cY",
       title: "Don't Stop Me Now",
       artists: ["Queen"],
     });
@@ -79,8 +80,27 @@ describe("lookup", () => {
     expect(r.videoId).toBeUndefined();
   });
 
-  it("rejects other links and unknown videos", async () => {
-    await expect(lookup("https://example.com/x", f)).rejects.toThrow(/Not a YouTube/);
+  it("reads SoundCloud's oEmbed and keeps the cleaned link", async () => {
+    const sc = fakeFetch({
+      "https://soundcloud.com/oembed": JSON.stringify({ title: "Flickermood by Forss", author_name: "Forss" }),
+    });
+    expect(await lookup("https://soundcloud.com/forss/flickermood?si=abc", sc)).toEqual({
+      source: "soundcloud",
+      link: "https://soundcloud.com/forss/flickermood",
+      title: "Flickermood",
+      artists: ["Forss"],
+    });
+  });
+
+  it("keeps the link and says so when a site cannot be read", async () => {
+    const bc = await lookup("https://tycho.bandcamp.com/track/awake?utm_source=x", fakeFetch({}));
+    expect(bc).toMatchObject({ source: "bandcamp", link: "https://tycho.bandcamp.com/track/awake", artists: [] });
+    expect(bc.note).toMatch(/by hand/);
+    expect(await lookup("https://example.org/x", fakeFetch({}))).toMatchObject({ source: "other", link: "https://example.org/x" });
+  });
+
+  it("rejects non-links and unknown videos", async () => {
+    await expect(lookup("not a link", f)).rejects.toThrow(/Not a web link/);
     await expect(lookup("https://youtu.be/1UjLFMg18cY", fakeFetch({}))).rejects.toThrow(/did not return/);
   });
 });
@@ -122,14 +142,64 @@ describe("POST /api/tracks", () => {
     expect(saved.lastUpdated).toBeTruthy();
   });
 
-  it("refuses duplicates, non-YouTube links and blank titles", async () => {
+  it("refuses a repeated video, a bad link and a blank title", async () => {
     const app = createApp(root);
     const body = { link: "https://youtu.be/1UjLFMg18cY", title: "T", artists: [] };
     expect((await post(app, "/api/tracks", body)).status).toBe(201);
     expect((await post(app, "/api/tracks", body)).status).toBe(409);
-    expect((await post(app, "/api/tracks", { ...body, link: "https://open.spotify.com/track/x" })).status).toBe(400);
+    expect((await post(app, "/api/tracks", { ...body, title: "Other", link: "not a link" })).status).toBe(400);
     expect((await post(app, "/api/tracks", { ...body, link: "https://youtu.be/AAAAAAAAAAA", title: "" })).status).toBe(400);
     expect(existsSync(join(root, "tracks/AAAAAAAAAAA.json"))).toBe(false);
+  });
+
+  it("adds a track from another site, or with no link, under a minted id", async () => {
+    const app = createApp(root);
+    const bc = await (
+      await post(app, "/api/tracks", {
+        link: "https://tycho.bandcamp.com/track/awake?utm_source=x",
+        title: "Awake",
+        artists: ["Tycho"],
+      })
+    ).json();
+    expect(bc.id).toMatch(/^x:[a-z0-9]{10}$/);
+    expect(bc.link).toBe("https://tycho.bandcamp.com/track/awake");
+    const bare = await (await post(app, "/api/tracks", { title: "Unlisted", artists: ["Nobody"] })).json();
+    expect(bare.id).toMatch(/^x:[a-z0-9]{10}$/);
+    expect(bare).not.toHaveProperty("link");
+
+    // Files are named after the id, and the content still validates and reloads whole.
+    for (const t of [bc, bare]) expect(existsSync(join(root, `tracks/x-${t.id.slice(2)}.json`))).toBe(true);
+    const content = await (await app.request("/api/content")).json();
+    expect(content.issues).toEqual([]);
+    expect(content.tracks).toHaveLength(2);
+  });
+
+  it("warns about a track that looks like one it already has, unless told to go ahead", async () => {
+    const app = createApp(root);
+    const first = { link: "https://tycho.bandcamp.com/track/awake", title: "Awake", artists: ["Tycho"] };
+    expect((await post(app, "/api/tracks", first)).status).toBe(201);
+
+    const again = await post(app, "/api/tracks", { ...first, title: "AWAKE!", artists: ["tycho"] });
+    expect(again.status).toBe(409);
+    expect((await again.json()).duplicates).toHaveLength(1);
+    expect((await post(app, "/api/tracks", { ...first, title: "Different", artists: ["Else"] })).status).toBe(409);
+
+    expect((await post(app, "/api/tracks", { ...first, allowDuplicate: true })).status).toBe(201);
+  });
+
+  it("edits and deletes a minted-id track through its file name", async () => {
+    const app = createApp(root);
+    const t = await (await post(app, "/api/tracks", { title: "Unlisted", artists: ["N"] })).json();
+    const stem = `x-${t.id.slice(2)}`;
+    const put = await app.request(`/api/tracks/${stem}`, {
+      method: "PUT",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ ...t, link: "https://example.org/found-it" }),
+    });
+    expect(put.status).toBe(200);
+    expect((await put.json()).link).toBe("https://example.org/found-it");
+    expect((await app.request(`/api/tracks/${stem}`, { method: "DELETE" })).status).toBe(200);
+    expect(existsSync(join(root, `tracks/${stem}.json`))).toBe(false);
   });
 
   it("serves lookups through the injected fetch", async () => {

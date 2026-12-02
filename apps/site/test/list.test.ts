@@ -24,6 +24,10 @@ describe("markdownList", () => {
     expect(markdownList([track("A [live] \\ cut", ["X [Y]"])])).toBe("- [X \\[Y\\] - A \\[live\\] \\\\ cut](u)");
   });
 
+  it("keeps the same line, minus the address, for a track with no link", () => {
+    expect(markdownList([{ title: "Unlisted", artists: ["Nobody"] }])).toBe("- [Nobody - Unlisted]");
+  });
+
   it("is empty for no tracks", () => {
     expect(markdownList([])).toBe("");
   });

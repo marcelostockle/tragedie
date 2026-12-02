@@ -49,7 +49,7 @@ packages/schema   zod schemas, locale config, YouTube URL cleaning, content load
 apps/admin        local-only admin: Hono API (server/) and Svelte 5 UI (src/)
 apps/site         public static site: Astro, with Svelte islands for interactive parts
 content/          the data, plain files in git
-  tracks/<videoId>.json        one file per track
+  tracks/<id>.json             one file per track (<videoId>.json, or x-<key>.json)
   tags/<tag-id>/tag.json       facet, relations, examples
   tags/<tag-id>/<locale>.md    name, definition and notes per locale
   facets.json                  facet registry

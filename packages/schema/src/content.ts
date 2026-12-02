@@ -6,6 +6,7 @@ import { FacetsFile, type Facet } from "./facet.js";
 import { LOCALES, type Locale } from "./locale.js";
 import { TagFile, TagProse } from "./tag.js";
 import { Track } from "./track.js";
+import { trackStem } from "./url.js";
 
 export interface Issue {
   /** Path relative to the content root. */
@@ -98,8 +99,8 @@ export function loadContent(root: string): { content: Content; issues: Issue[] }
   for (const f of files(join(root, "tracks"), ".json")) {
     const track = readJson(root, `tracks/${f}`, Track, issues);
     if (!track) continue;
-    // Filename is the bare video id: yt:<id> -> <id>.json
-    if (`${track.id.slice(3)}.json` !== f) {
+    // yt:<id> -> <id>.json, x:<key> -> x-<key>.json
+    if (`${trackStem(track.id)}.json` !== f) {
       issues.push({ file: `tracks/${f}`, message: `filename must match id (${track.id})` });
     }
     content.tracks.push(track);
