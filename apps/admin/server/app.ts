@@ -3,11 +3,10 @@ import { join } from "node:path";
 import { Hono, type Context } from "hono";
 import { z } from "zod";
 import {
-  canonicalLink,
   checkContent,
+  cleanLink,
   type Content,
   extractVideoId,
-  isVideoId,
   loadContent,
   LOCALES,
   localized,
@@ -15,10 +14,13 @@ import {
   serializeTrack,
   TagFile,
   TagProse,
+  newTrackId,
   Track,
+  trackIdFromStem,
   trackIdFromVideoId,
-  videoIdFromTrackId,
+  trackStem,
 } from "@tragedie/schema";
+import { findDuplicates } from "./duplicates.js";
 import { lookup, LookupError } from "./lookup.js";
 
 const TagPayload = z.object({ file: TagFile, prose: localized(TagProse) });
@@ -59,14 +61,22 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
 
   app.post("/api/tracks", async (c) => {
     const body = (await c.req.json().catch(() => null)) as Record<string, unknown> | null;
-    const videoId = typeof body?.link === "string" ? extractVideoId(body.link) : null;
-    if (!videoId) return c.json({ errors: ["link: not a YouTube video link"] }, 400);
+    const raw = typeof body?.link === "string" ? body.link.trim() : "";
+    const link = raw ? cleanLink(raw) : null;
+    if (raw && !link) return c.json({ errors: ["link: not a web link"] }, 400);
+
+    const content = current();
+    // A YouTube link gives the track its `yt:` id. Anything else (or no link) gets a minted one.
+    const videoId = link ? extractVideoId(link) : null;
+    let id = videoId ? trackIdFromVideoId(videoId) : newTrackId();
+    while (!videoId && content.tracks.some((t) => t.id === id)) id = newTrackId();
+
     const parsed = Track.safeParse({
+      id,
       title: body?.title,
       artists: body?.artists,
       ...(body?.album ? { album: body.album } : {}),
-      id: trackIdFromVideoId(videoId),
-      link: canonicalLink(videoId),
+      ...(link ? { link } : {}),
       tags: [],
       ratings: {},
       pinned: false,
@@ -77,12 +87,18 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
     }
     const track = parsed.data;
 
-    const content = current();
     if (content.tracks.some((t) => t.id === track.id)) {
       return c.json({ errors: [`track already exists: ${track.id}`], id: track.id }, 409);
     }
+    // Looks like something already in the library: say so once, and let the person insist.
+    const similar = body?.allowDuplicate === true ? [] : findDuplicates(content.tracks, track);
+    if (similar.length) {
+      const names = similar.map((t) => `${t.artists.join(", ")} - ${t.title} (${t.id})`);
+      return c.json({ errors: [`looks like a track you already have: ${names.join("; ")}`], duplicates: similar.map((t) => t.id) }, 409);
+    }
+
     const next = { ...content, tracks: [...content.tracks, track] };
-    const file = `tracks/${videoId}.json`;
+    const file = `tracks/${trackStem(track.id)}.json`;
     const errors = checkContent(next)
       .filter((i) => i.file === file)
       .map((i) => i.message);
@@ -93,15 +109,16 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
     return c.json(track, 201);
   });
 
-  app.put("/api/tracks/:videoId", async (c) => {
-    const videoId = c.req.param("videoId");
+  // The `:stem` is the track's file name without `.json`: the bare video id, or `x-<key>`.
+  app.put("/api/tracks/:stem", async (c) => {
+    const stem = c.req.param("stem");
     const body = (await c.req.json().catch(() => null)) as unknown;
     const parsed = Track.safeParse(body);
     if (!parsed.success) {
       return c.json({ errors: parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`) }, 400);
     }
     const track = { ...parsed.data, lastUpdated: new Date().toISOString() };
-    if (videoIdFromTrackId(track.id) !== videoId) {
+    if (trackStem(track.id) !== stem) {
       return c.json({ errors: ["track id does not match URL"] }, 400);
     }
 
@@ -115,7 +132,7 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
       return c.json({ errors: [`track is an example of ${usedBy.join(", ")}: remove it there before archiving`] }, 409);
     }
     const next = { ...content, tracks: content.tracks.map((t) => (t.id === track.id ? track : t)) };
-    const file = `tracks/${videoId}.json`;
+    const file = `tracks/${stem}.json`;
     const errors = checkContent(next)
       .filter((i) => i.file === file)
       .map((i) => i.message);
@@ -126,11 +143,11 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
     return c.json(track);
   });
 
-  app.delete("/api/tracks/:videoId", (c) => {
-    const videoId = c.req.param("videoId");
-    // The id becomes a file name, so refuse anything that is not a plain video id.
-    if (!isVideoId(videoId)) return c.json({ errors: ["not a video id"] }, 400);
-    const id = trackIdFromVideoId(videoId);
+  app.delete("/api/tracks/:stem", (c) => {
+    const stem = c.req.param("stem");
+    // The stem becomes a file name, so refuse anything that is not exactly one of the two forms.
+    const id = trackIdFromStem(stem);
+    if (!id) return c.json({ errors: ["not a track id"] }, 400);
 
     const content = current();
     if (!content.tracks.some((t) => t.id === id)) return c.json({ errors: ["track does not exist"] }, 404);
@@ -141,7 +158,7 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
       return c.json({ errors: [`track is an example of ${usedBy.join(", ")}: remove it there first`] }, 409);
     }
 
-    rmSync(join(contentRoot, "tracks", `${videoId}.json`), { force: true });
+    rmSync(join(contentRoot, "tracks", `${stem}.json`), { force: true });
     cache = { ...content, tracks: content.tracks.filter((t) => t.id !== id) };
     return c.json({ id });
   });

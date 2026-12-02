@@ -105,8 +105,12 @@
   <label>
     Link
     <span class="row">
-      <input bind:value={draft.link} />
-      <a href={draft.link} target="_blank" rel="noreferrer noopener">open</a>
+      <input
+        value={draft.link ?? ""}
+        placeholder="none"
+        oninput={(e) => (draft.link = e.currentTarget.value.trim() || undefined)}
+      />
+      {#if draft.link}<a href={draft.link} target="_blank" rel="noreferrer noopener">open</a>{/if}
     </span>
   </label>
   <label class="check"><input type="checkbox" bind:checked={draft.pinned} /> Pinned</label>

@@ -40,6 +40,14 @@ describe("drafts", () => {
     expect(trackFile(track.id)).toBe("tracks/aaaaaaaaaaa.json");
   });
 
+  it("handles tracks that have no link, or a minted id", () => {
+    const { link: _link, ...bare } = track;
+    const out = toTrack({ ...bare, id: "x:abcde12345" }, baseline(track), now);
+    expect(out).not.toHaveProperty("link");
+    expect(Track.parse(out)).toEqual(out);
+    expect(trackFile("x:abcde12345")).toBe("tracks/x-abcde12345.json");
+  });
+
   it("drops unknown tags, unknown dimensions and bad ratings from stored drafts", () => {
     const tags = new Set(["warm.mood"]);
     const dims = new Set(["bass"]);

@@ -1,10 +1,14 @@
-import { extractVideoId } from "@tragedie/schema";
+import { canonicalLink, cleanLink, extractVideoId, linkSite } from "@tragedie/schema";
 
 /** What we could learn about a track from a link. Every field but `artists` may be missing. */
 export interface Lookup {
-  source: "youtube" | "spotify";
-  /** YouTube links only: the track's identity. Spotify links cannot give one. */
+  source: "youtube" | "spotify" | "soundcloud" | "bandcamp" | "other";
+  /** YouTube links only: gives the track its `yt:` id. Every other source gets a minted id. */
   videoId?: string;
+  /** The cleaned link to keep, when the source is somewhere you can link to (not Spotify). */
+  link?: string;
+  /** Something the person should know about this lookup. */
+  note?: string;
   title?: string;
   artists: string[];
   album?: string;
@@ -64,6 +68,14 @@ export function fromOembed(json: { title?: string; author_name?: string }): Pick
   return { ...(json.title ? { title: json.title } : {}), artists: author ? [author] : [] };
 }
 
+/** SoundCloud oEmbed: the title reads "<Track> by <Uploader>", and the uploader is the author. */
+export function fromSoundcloud(json: { title?: string; author_name?: string }): Pick<Lookup, "title" | "artists"> {
+  const author = json.author_name?.trim();
+  let title = json.title?.trim();
+  if (title && author && title.endsWith(` by ${author}`)) title = title.slice(0, -` by ${author}`.length);
+  return { ...(title ? { title } : {}), artists: author ? [author] : [] };
+}
+
 /** Spotify: og:description is "Artist · Album · Song · Year"; musician tags list every artist. */
 export function fromSpotify(html: string): Omit<Lookup, "source"> {
   const meta = parseMeta(html);
@@ -98,7 +110,7 @@ export async function lookup(input: string, f: typeof fetch = fetch): Promise<Lo
     if (!music.title && !embed.title) throw new LookupError("YouTube did not return anything for that video");
     const title = music.title ?? embed.title;
     const artists = music.artists.length ? music.artists : embed.artists;
-    return { source: "youtube", videoId, ...(title ? { title } : {}), artists };
+    return { source: "youtube", videoId, link: canonicalLink(videoId), ...(title ? { title } : {}), artists };
   }
 
   const id = spotifyTrackId(input);
@@ -108,5 +120,24 @@ export async function lookup(input: string, f: typeof fetch = fetch): Promise<Lo
     return { source: "spotify", ...fromSpotify(page) };
   }
 
-  throw new LookupError("Not a YouTube, YouTube Music or Spotify track link");
+  const link = cleanLink(input);
+  if (!link) throw new LookupError("Not a web link");
+
+  const site = linkSite(link);
+  if (site === "SoundCloud") {
+    const json = await text(f, `https://soundcloud.com/oembed?format=json&url=${encodeURIComponent(link)}`);
+    if (json) return { source: "soundcloud", link, ...fromSoundcloud(JSON.parse(json)) };
+    return { source: "soundcloud", link, artists: [], note: "SoundCloud did not return that track: fill it in by hand." };
+  }
+  // Bandcamp answers automated requests with a 403, so there is nothing to read. Any other
+  // site has no format we know. Either way the link is kept and the rest is filled in by hand.
+  const bandcamp = site === "Bandcamp";
+  return {
+    source: bandcamp ? "bandcamp" : "other",
+    link,
+    artists: [],
+    note: bandcamp
+      ? "Bandcamp does not allow automated lookups: fill in the title and artist by hand."
+      : `No lookup for ${site}: fill in the title and artist by hand.`,
+  };
 }

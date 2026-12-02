@@ -13,7 +13,8 @@ export interface PublicTrack {
   title: string;
   artists: string[];
   album?: string;
-  link: string;
+  /** Absent for tracks that are not listed anywhere. */
+  link?: string;
   /** Only the dimensions that were rated. A missing key means unrated, never 0. */
   ratings: Record<string, number>;
   tags: string[];
@@ -71,7 +72,7 @@ export function buildPublicData(content: Content): PublicData {
       title: t.title,
       artists: t.artists,
       ...(t.album ? { album: t.album } : {}),
-      link: t.link,
+      ...(t.link ? { link: t.link } : {}),
       ratings: t.ratings,
       tags: t.tags,
       pinned: t.pinned,
