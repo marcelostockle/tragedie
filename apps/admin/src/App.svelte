@@ -44,7 +44,11 @@
         ? a.title.localeCompare(b.title)
         : dim === "artist"
           ? primaryArtist(a).localeCompare(primaryArtist(b)) || a.title.localeCompare(b.title)
-          : (b.ratings[dim] ?? -1) - (a.ratings[dim] ?? -1),
+          : dim === "updated"
+            ? // Newest first. Timestamps are ISO strings, so they sort as text; tracks that never
+              // had one go last.
+              (b.lastUpdated ?? "").localeCompare(a.lastUpdated ?? "") || a.title.localeCompare(b.title)
+            : (b.ratings[dim] ?? -1) - (a.ratings[dim] ?? -1),
     );
     return list;
   });
@@ -113,6 +117,7 @@
         <select bind:value={sortBy}>
           <option value="title">Sort: title</option>
           <option value="artist">Sort: artist</option>
+          <option value="updated">Sort: last updated</option>
           {#each dims as d}
             <option value={d.id}>Sort: {d.name.en}</option>
           {/each}
