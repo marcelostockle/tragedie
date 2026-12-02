@@ -10,7 +10,8 @@ export function markdownList(tracks: Pick<PublicTrack, "artists" | "title" | "li
       const artists = t.artists.join(" & ");
       // A track with no artist listed is just its title, not " - Title".
       const text = artists ? `${artists} - ${t.title}` : t.title;
-      return `- [${escapeText(text)}](${t.link})`;
+      // A track with no link keeps the same line, minus the address.
+      return t.link ? `- [${escapeText(text)}](${t.link})` : `- [${escapeText(text)}]`;
     })
     .join("\n");
 }

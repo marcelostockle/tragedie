@@ -1,6 +1,6 @@
 import { loadContent, type Content, type Issue } from "./content.js";
 import { SOURCE_LOCALE } from "./locale.js";
-import { videoIdFromTrackId } from "./url.js";
+import { trackStem } from "./url.js";
 
 const dupes = <T>(items: T[], key: (t: T) => string) => {
   const seen = new Set<string>();
@@ -26,7 +26,7 @@ export function checkContent(c: Content): Issue[] {
   for (const id of dupes(c.tracks, (t) => t.id)) add("tracks", `duplicate track id: ${id}`);
 
   for (const t of c.tracks) {
-    const f = `tracks/${videoIdFromTrackId(t.id)}.json`;
+    const f = `tracks/${trackStem(t.id)}.json`;
     for (const tag of t.tags) if (!tagIds.has(tag)) add(f, `unknown tag: ${tag}`);
     for (const dim of Object.keys(t.ratings))
       if (!dimIds.has(dim)) add(f, `rating on unknown dimension: ${dim}`);

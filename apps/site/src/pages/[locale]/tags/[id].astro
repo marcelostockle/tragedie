@@ -1,6 +1,7 @@
 ---
 import { marked } from "marked";
 import { LOCALES, RELATION_TYPES, type Locale } from "@tragedie/schema/browser";
+import { isYoutubeLink } from "@tragedie/schema/url";
 import Layout from "../../../layouts/Layout.astro";
 import { fmt, strings } from "../../../i18n/strings";
 import { localePath } from "../../../i18n/paths";
@@ -47,7 +48,7 @@ const examples = tag.examples.flatMap((e) => {
 
 /** Link to the example at its start time. The stored link stays clean; `t` is added only here. */
 const exampleHref = (link: string, start?: number) =>
-  start === undefined ? link : `${link}&t=${Math.floor(start)}s`;
+  start === undefined || !isYoutubeLink(link) ? link : `${link}&t=${Math.floor(start)}s`;
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
 const MAX_TRACKS = 30;
@@ -121,9 +122,13 @@ const carriers = publicData.tracks
         <ul class="plain">
           {examples.map((e) => (
             <li>
-              <a href={exampleHref(e.track.link, e.start)} rel="noreferrer noopener" target="_blank">
-                {e.track.title}
-              </a>
+              {e.track.link ? (
+                <a href={exampleHref(e.track.link, e.start)} rel="noreferrer noopener" target="_blank">
+                  {e.track.title}
+                </a>
+              ) : (
+                e.track.title
+              )}
               <span class="muted"> {e.track.artists.join(", ")}</span>
               {e.start !== undefined && (
                 <span class="muted"> · {clock(e.start)}{e.end !== undefined ? `–${clock(e.end)}` : ""}</span>

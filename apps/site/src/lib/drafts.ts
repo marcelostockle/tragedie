@@ -1,3 +1,4 @@
+import { trackStem } from "@tragedie/schema/url";
 import { RATING_MAX, type PublicTrack, type Track } from "@tragedie/schema/browser";
 
 /** What the tagger lets you change on a track. Everything else stays as published. */
@@ -24,7 +25,7 @@ export function toTrack(t: PublicTrack, d: Draft, now: Date): Track {
     title: t.title,
     artists: t.artists,
     ...(t.album ? { album: t.album } : {}),
-    link: t.link,
+    ...(t.link ? { link: t.link } : {}),
     tags: d.tags,
     ratings: d.ratings,
     pinned: d.pinned,
@@ -34,8 +35,8 @@ export function toTrack(t: PublicTrack, d: Draft, now: Date): Track {
   };
 }
 
-/** `yt:<videoId>` -> the file's name under content/tracks. */
-export const trackFile = (id: string) => `tracks/${id.slice(3)}.json`;
+/** A track id -> the path of its file under content/. */
+export const trackFile = (id: string) => `tracks/${trackStem(id)}.json`;
 
 /**
  * Read a draft back from storage. Anything unrecognised is dropped rather than trusted, so a

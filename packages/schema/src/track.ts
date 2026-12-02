@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { DimensionId, TagId, TrackId } from "./ids.js";
-import { cleanYoutubeUrl } from "./url.js";
+import { cleanLink } from "./url.js";
 
 /** Ratings are a discrete 1–5 scale. */
 export const RATING_MAX = 5;
@@ -12,7 +12,8 @@ export const Track = z
     title: z.string().min(1),
     artists: z.array(z.string().min(1)),
     album: z.string().optional(),
-    link: z.string(),
+    /** Where to find the track, from any source. Absent for tracks that are not listed anywhere. */
+    link: z.string().optional(),
     tags: z.array(TagId).default([]),
     ratings: z.record(DimensionId, Rating).default({}),
     pinned: z.boolean().default(false),
@@ -23,13 +24,13 @@ export const Track = z
   })
   .strict()
   .superRefine((t, ctx) => {
-    // The id is the stable identity. The link may point at a different video, because
-    // uploads get taken down and re-uploaded. It only has to be in cleaned form.
-    if (t.link !== cleanYoutubeUrl(t.link)) {
+    // The id is the stable identity. The link may point somewhere else than the id suggests,
+    // because uploads get taken down and re-uploaded. It only has to be in cleaned form.
+    if (t.link !== undefined && t.link !== cleanLink(t.link)) {
       ctx.addIssue({
         code: "custom",
         path: ["link"],
-        message: "link must be the cleaned form https://www.youtube.com/watch?v=<id>",
+        message: "link must be a cleaned web link (YouTube: https://www.youtube.com/watch?v=<id>)",
       });
     }
     if (new Set(t.tags).size !== t.tags.length) {
@@ -48,7 +49,7 @@ export function serializeTrack(track: Track): string {
     title: track.title,
     artists: track.artists,
     ...(track.album !== undefined ? { album: track.album } : {}),
-    link: track.link,
+    ...(track.link !== undefined ? { link: track.link } : {}),
     tags: track.tags,
     ratings: track.ratings,
     pinned: track.pinned,

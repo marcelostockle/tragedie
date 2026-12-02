@@ -53,7 +53,7 @@ describe("validateContentDir", () => {
     expect(validateContentDir(fixture()).issues).toEqual([]);
   });
   it("rejects non-cleaned links", () => {
-    expect(msgs(fixture({ track: { link: `https://youtu.be/${ID}` } })).join()).toContain("cleaned form");
+    expect(msgs(fixture({ track: { link: `https://youtu.be/${ID}` } })).join()).toContain("cleaned web link");
   });
   it("allows a link that points at a different video than the id", () => {
     const link = "https://www.youtube.com/watch?v=Ay4AulRg2tY";

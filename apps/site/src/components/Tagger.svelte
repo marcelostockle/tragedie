@@ -7,6 +7,7 @@
     type PublicTag,
     type PublicTrack,
   } from "@tragedie/schema/browser";
+  import { linkSite } from "@tragedie/schema/url";
   import { baseline, sameDraft, sanitize, toTrack, trackFile, type Draft } from "../lib/drafts";
   import { zip } from "../lib/zip";
 
@@ -235,7 +236,11 @@
           <h2>{selected.title}</h2>
           <p class="muted">
             {selected.artists.join(", ")}{selected.album ? ` · ${selected.album}` : ""} ·
-            <a href={selected.link} target="_blank" rel="noreferrer noopener">open on YouTube</a>
+            {#if selected.link}
+              <a href={selected.link} target="_blank" rel="noreferrer noopener">open on {linkSite(selected.link)}</a>
+            {:else}
+              no link
+            {/if}
           </p>
 
           <label class="pin">

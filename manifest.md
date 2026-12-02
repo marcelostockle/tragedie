@@ -82,7 +82,12 @@ Observed in the old data (`track-tags.json`: 165 tags across 8 categories;
      header aliases.
    - Single-track add: oEmbed lookup (`youtube.com/oembed`). "- Topic" channels become the
      artist. Result is `{id: "yt:<videoId>", title, artists, album, link}`.
-   - Track identity = `yt:<videoId>`. Keep it. Merge by id, never duplicate.
+   - Track identity: `yt:<videoId>` for tracks that came from YouTube. Merge by id, never
+     duplicate. **Update (2026-12):** tracks that are not on YouTube (Bandcamp, SoundCloud,
+     unlisted anywhere) get a minted opaque id `x:<10 chars>`, created once and never changed,
+     and their `link` may be any cleaned web link or absent. The id is the identity; the link is
+     only where to find it. File names: `<videoId>.json` and `x-<key>.json`. The add flow warns
+     (does not block) when a new track matches an existing link or title and artists.
    - **Base requirement: everything is TypeScript.** Port the importer; no Python in the new repo.
 2. **Multi-pronged rating.** Five dimensions, each an integer 1–5 (migrated from the old 1–10 scale, see §10), stored as
    `ratings: {cadence, richness, bass, mix, feeling}`. Dimension keys are stable ids, and
@@ -112,7 +117,7 @@ zod schemas and `npm run validate` are the authority. This section describes int
 
 ```
 content/
-  tracks/<videoId>.json          # one file per track (clean diffs, no 640 KB blob)
+  tracks/<id>.json               # one file per track (clean diffs, no 640 KB blob); <videoId>.json or x-<key>.json
   tags/<tag-id>/tag.json         # structure: facet, relations, examples
   tags/<tag-id>/<locale>.md      # prose: name + definition per locale
   facets.json                    # facet registry (+ localized names/definitions)

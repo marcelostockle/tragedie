@@ -7,6 +7,7 @@
     PublicTrack,
   } from "@tragedie/schema/browser";
   import type { Strings } from "../i18n/strings";
+  import { linkSite } from "@tragedie/schema/url";
   import { markdownList } from "../lib/list";
   import RatingPolygon from "./RatingPolygon.svelte";
 
@@ -228,7 +229,9 @@
         <p class="muted meta">
           {active.artists.join(", ")}{active.album ? ` · ${active.album}` : ""}
         </p>
-        <p><a href={active.link} target="_blank" rel="noreferrer noopener">{ui.openOnYoutube} ↗</a></p>
+        {#if active.link}
+          <p><a href={active.link} target="_blank" rel="noreferrer noopener">{fmt(ui.openOn, { site: linkSite(active.link) })} ↗</a></p>
+        {/if}
 
         <h3>{ui.tags}</h3>
         {#each groupedTags(active) as g (g.facet)}
