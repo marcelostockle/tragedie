@@ -22,6 +22,8 @@
 
   let query = $state("");
   let show = $state<"all" | "untagged" | "unrated" | "changed">("all");
+  let sortBy = $state<"title" | "artist" | "updated">("title");
+  let groupByArtist = $state(false);
   let selectedId = $state<string | null>(null);
   let tagQuery = $state("");
   let browsing = $state(false);
@@ -88,9 +90,13 @@
   const effective = (t: PublicTrack): Draft => drafts[t.id] ?? baseline(t);
   const changedCount = $derived(Object.keys(drafts).length);
 
+  const NO_ARTIST = "(no artist)";
+  /** Tracks group and sort under their first-listed artist. */
+  const primaryArtist = (t: PublicTrack) => t.artists[0] ?? NO_ARTIST;
+
   const rows = $derived.by(() => {
     const q = query.trim().toLowerCase();
-    return tracks.filter((t) => {
+    const list = tracks.filter((t) => {
       if (q && !`${t.title} ${t.artists.join(" ")} ${t.album ?? ""}`.toLowerCase().includes(q)) return false;
       const d = effective(t);
       if (show === "untagged") return d.tags.length === 0;
@@ -98,7 +104,31 @@
       if (show === "changed") return t.id in drafts;
       return true;
     });
+    return list.sort((a, b) =>
+      sortBy === "artist"
+        ? primaryArtist(a).localeCompare(primaryArtist(b)) || a.title.localeCompare(b.title)
+        : sortBy === "updated"
+          ? // Newest first; timestamps are ISO text, and tracks without one go last.
+            (b.lastUpdated ?? "").localeCompare(a.lastUpdated ?? "") || a.title.localeCompare(b.title)
+          : a.title.localeCompare(b.title),
+    );
   });
+
+  /** The list as shown: tracks, with a header before each artist when grouping. */
+  type Item = { kind: "group"; artist: string; count: number } | { kind: "track"; track: PublicTrack };
+  const items = $derived.by((): Item[] => {
+    if (!groupByArtist) return rows.map((track) => ({ kind: "track", track }));
+    const groups = new Map<string, PublicTrack[]>();
+    for (const t of rows) groups.set(primaryArtist(t), [...(groups.get(primaryArtist(t)) ?? []), t]);
+    return [...groups]
+      .sort(([a], [b]) => (a === NO_ARTIST ? 1 : b === NO_ARTIST ? -1 : a.localeCompare(b)))
+      .flatMap(([artist, list]): Item[] => [
+        { kind: "group", artist, count: list.length },
+        ...list.map((track): Item => ({ kind: "track", track })),
+      ]);
+  });
+  /** Tracks in the order they appear, so Previous and Next follow what is on screen. */
+  const visible = $derived(items.flatMap((i) => (i.kind === "track" ? [i.track] : [])));
 
   const selected = $derived(tracks.find((t) => t.id === selectedId) ?? null);
   const current = $derived(selected ? effective(selected) : null);
@@ -144,8 +174,8 @@
   );
 
   function next(step: 1 | -1) {
-    const i = rows.findIndex((t) => t.id === selectedId);
-    const target = rows[i < 0 ? 0 : i + step];
+    const i = visible.findIndex((t) => t.id === selectedId);
+    const target = visible[i < 0 ? 0 : i + step];
     if (target) selectedId = target.id;
   }
 
@@ -214,18 +244,29 @@
           <option value="unrated">Unrated</option>
           <option value="changed">Changed here</option>
         </select>
+        <select bind:value={sortBy} aria-label="Sort by">
+          <option value="title">Sort: title</option>
+          <option value="artist">Sort: artist</option>
+          <option value="updated">Sort: last updated</option>
+        </select>
+        <label class="inline"><input type="checkbox" bind:checked={groupByArtist} /> Group by artist</label>
         <small class="muted">{rows.length} of {tracks.length}</small>
       </div>
       <ul>
-        {#each rows as t (t.id)}
-          <li>
-            <button class:active={t.id === selectedId} onclick={() => open(t.id)}>
-              {#if effective(t).pinned}<span class="star" title="pinned">★</span>{/if}
-              <strong>{t.title}</strong>
-              {#if t.id in drafts}<span class="dot" title="changed here">●</span>{/if}
-              <span class="artist">{t.artists.join(", ")}</span>
-            </button>
-          </li>
+        {#each items as item (item.kind === "group" ? `g:${item.artist}` : item.track.id)}
+          {#if item.kind === "group"}
+            <li class="group">{item.artist} <small>{item.count}</small></li>
+          {:else}
+            {@const t = item.track}
+            <li>
+              <button class:active={t.id === selectedId} onclick={() => open(t.id)}>
+                {#if effective(t).pinned}<span class="star" title="pinned">★</span>{/if}
+                <strong>{t.title}</strong>
+                {#if t.id in drafts}<span class="dot" title="changed here">●</span>{/if}
+                <span class="artist">{t.artists.join(", ")}</span>
+              </button>
+            </li>
+          {/if}
         {/each}
       </ul>
     </aside>
@@ -337,6 +378,8 @@
   aside li button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 0.35rem 0.7rem; cursor: pointer; }
   aside li button:hover { background: var(--band); }
   aside li button.active { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+  .group { position: sticky; top: 0; padding: 0.3rem 0.7rem; font-weight: 600; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .inline { display: flex; gap: 0.4rem; align-items: center; }
   .artist { display: block; color: var(--muted); font-size: 0.9em; }
   .dot, .star { color: var(--accent); }
   section { display: flex; flex-direction: column; }
