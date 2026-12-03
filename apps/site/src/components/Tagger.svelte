@@ -27,8 +27,8 @@
   let selectedId = $state<string | null>(null);
   let tagQuery = $state("");
   let browsing = $state(false);
-  /** Facets hidden in the browse panel; kept until the page reloads. */
-  let collapsed = $state<Record<string, boolean>>({});
+  /** The facet showing in the browse panel. Null means "the first one with nothing chosen yet". */
+  let browseFacet = $state<string | null>(null);
 
   onMount(async () => {
     try {
@@ -86,6 +86,19 @@
       tags: (dict?.tags ?? []).filter((t) => t.facet === f.id).sort((a, b) => a.name.localeCompare(b.name)),
     })),
   );
+
+  const activeFacet = $derived.by(() => {
+    const picked = tagsByFacet.find((g) => g.facet.id === browseFacet);
+    if (picked) return picked;
+    // Default to the first facet this track has nothing in, so the next gap is one tap away.
+    const open = current ? tagsByFacet.find((g) => !g.tags.some((t) => current.tags.includes(t.id))) : undefined;
+    return open ?? tagsByFacet[0];
+  });
+  // A new track starts from its own first gap, not from the facet the last one ended on.
+  $effect(() => {
+    void selectedId;
+    browseFacet = null;
+  });
 
   const effective = (t: PublicTrack): Draft => drafts[t.id] ?? baseline(t);
   const changedCount = $derived(Object.keys(drafts).length);
@@ -326,29 +339,41 @@
               {/each}
             </ul>
           {/if}
-          {#if browsing}
+          {#if browsing && activeFacet}
+            <!-- One facet at a time: a narrow facet list beside the tags of the one chosen. -->
             <div class="browse">
-              {#each tagsByFacet as g (g.facet.id)}
-                <div class="chips" class:untagged={!g.tags.some((t) => current.tags.includes(t.id))}>
+              <div class="facet-list" role="group" aria-label="Facets">
+                {#each tagsByFacet as g (g.facet.id)}
+                  {@const chosen = g.tags.filter((t) => current.tags.includes(t.id)).length}
                   <button
-                    class="facet toggle"
+                    class="facet-pick"
+                    class:current={g.facet.id === activeFacet.facet.id}
+                    class:untagged={chosen === 0}
+                    aria-current={g.facet.id === activeFacet.facet.id ? "true" : undefined}
                     title={g.facet.definition}
-                    aria-expanded={!collapsed[g.facet.id]}
-                    onclick={() => (collapsed[g.facet.id] = !collapsed[g.facet.id])}
+                    onclick={() => (browseFacet = g.facet.id)}
                   >
-                    <span class="arrow" aria-hidden="true">{collapsed[g.facet.id] ? "▸" : "▾"}</span>
-                    {g.facet.name}
-                    {#if collapsed[g.facet.id]}
-                      <small>{g.tags.filter((t) => current.tags.includes(t.id)).length}/{g.tags.length}</small>
-                    {/if}
+                    <span>{g.facet.name}</span>
+                    {#if chosen}<small class="count">{chosen}</small>{/if}
                   </button>
-                  {#if !collapsed[g.facet.id]}
-                    {#each g.tags as t (t.id)}
-                      <button class="chip" class:on={current.tags.includes(t.id)} title={t.definition} onclick={() => toggleTag(t.id)}>{t.name}</button>
-                    {/each}
-                  {/if}
+                {/each}
+              </div>
+              <div class="facet-tags">
+                <p class="muted facet-definition">{activeFacet.facet.definition}</p>
+                <div class="chips">
+                  {#each activeFacet.tags as t (t.id)}
+                    <!-- Pinning the facet first: the default is "first gap", which this tap would close. -->
+                    <button
+                      class="chip"
+                      class:on={current.tags.includes(t.id)}
+                      title={t.definition}
+                      onclick={() => {
+                        browseFacet = activeFacet.facet.id;
+                        toggleTag(t.id);
+                      }}>{t.name}</button>
+                  {/each}
                 </div>
-              {/each}
+              </div>
             </div>
           {/if}
           <div class="nav">
@@ -392,21 +417,28 @@
   .dim { width: 6.5rem; }
   .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; margin: 0.3rem 0; }
   .facet { min-width: 8rem; color: var(--muted); font-size: 0.85rem; }
-  .toggle { all: unset; cursor: pointer; }
-  .toggle:hover { color: var(--fg); }
-  .toggle:focus-visible { outline: 2px solid var(--accent); border-radius: 0.3rem; }
-  .toggle .arrow { display: inline-block; width: 1em; }
-  .toggle small { margin-left: 0.3rem; }
   .add { display: flex; gap: 0.5rem; margin-top: 0.8rem; }
   .add input { flex: 1; min-width: 0; }
   .matches { list-style: none; margin: 0.3rem 0; padding: 0; border: 1px solid var(--line); }
   .matches button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 0.3rem 0.6rem; cursor: pointer; }
   .matches button:hover { background: var(--band); }
-  /* A facet with nothing chosen yet: an accent bar on the left, so it is hard to skip. */
-  .browse .chips { padding-left: 0.6rem; }
-  .browse .chips.untagged { box-shadow: inset 0.3rem 0 0 var(--accent); }
-  .browse .chips.untagged .facet { color: var(--fg); }
-  .browse { margin-top: 0.8rem; padding: 0.6rem; border: 1px solid var(--line); }
+  /* Browse: a narrow facet list beside the tags of the chosen facet. */
+  .browse { display: grid; grid-template-columns: minmax(6.5rem, 9rem) 1fr; margin-top: 0.8rem; border: 1px solid var(--line); }
+  .facet-list { display: flex; flex-direction: column; border-right: 1px solid var(--line); background: var(--band); }
+  .facet-pick {
+    all: unset; box-sizing: border-box; cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center; gap: 0.3rem;
+    padding: 0.55rem 0.6rem 0.55rem 0.7rem; font-size: 0.9rem; line-height: 1.2;
+    border-bottom: 1px solid var(--line);
+  }
+  .facet-pick:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .facet-pick.current { background: var(--bg); font-weight: 600; margin-right: -1px; }
+  /* Nothing chosen yet in this facet: an accent bar, so a gap is hard to skip. */
+  .facet-pick.untagged { box-shadow: inset 0.3rem 0 0 var(--accent); }
+  .facet-pick .count { background: var(--accent); color: var(--accent-fg); border-radius: 1rem; padding: 0 0.45rem; font-size: 0.8rem; }
+  .facet-tags { padding: 0.6rem; min-width: 0; }
+  .facet-definition { margin: 0 0 0.5rem; font-size: 0.85rem; }
+
   .error { color: crimson; }
 
   /* Phone: the list and the editor take turns, and everything tappable gets room. */
@@ -429,7 +461,7 @@
     .chips { gap: 0.5rem; }
     .chips .chip { min-height: 2.5rem; padding: 0 0.9rem; display: inline-flex; align-items: center; }
     .facet { width: 100%; }
-    .toggle { min-height: 2.5rem; display: flex; align-items: center; }
+    .facet-pick { min-height: 2.75rem; }
     .add button { min-height: 2.75rem; }
     .matches button { padding: 0.8rem 0.7rem; }
     .pin { min-height: 2.75rem; font-size: 1.05rem; }
