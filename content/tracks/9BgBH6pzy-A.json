@@ -6,8 +6,30 @@
   ],
   "album": "EP II",
   "link": "https://www.youtube.com/watch?v=9BgBH6pzy-A",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "synth-stab.synth",
+    "synth-bass.bass",
+    "filter-sweep.production",
+    "supersaw.synth",
+    "sidechain-compression.production",
+    "rolling-bass.bass",
+    "slow-buildup.form",
+    "electronic.genre",
+    "dark.mood",
+    "aggressive.mood",
+    "tense.mood",
+    "oppressive.mood",
+    "energetic.mood",
+    "slap-bass.bass",
+    "drum-machine.percussion"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 3,
+    "bass": 5,
+    "mix": 5,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-09-09T15:17:18.917Z"
+  "lastUpdated": "2026-12-03T16:56:14.565Z"
 }

@@ -9,7 +9,23 @@
   ],
   "album": "Fighting My Way",
   "link": "https://www.youtube.com/watch?v=4ALFjALIc5Q",
-  "tags": [],
+  "tags": [
+    "echo.production",
+    "pizzicato.strings",
+    "female-vocals.vocals",
+    "swagger.mood",
+    "pop.genre",
+    "electronic.genre",
+    "drum-machine.percussion",
+    "synth-bass.bass",
+    "clave.percussion",
+    "backing-vocals.vocals",
+    "improvised-percussion.percussion",
+    "energetic.mood",
+    "dance.mood",
+    "synth-stab.synth",
+    "sensual.mood"
+  ],
   "ratings": {
     "feeling": 3,
     "mix": 5,
@@ -18,5 +34,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-09T17:47:02.629Z"
+  "lastUpdated": "2026-12-03T16:56:14.565Z"
 }

@@ -6,7 +6,18 @@
   ],
   "album": "VA-11 Hall-A (Original Soundtrack: Second Round)",
   "link": "https://www.youtube.com/watch?v=vdzG0UU3OHw",
-  "tags": [],
+  "tags": [
+    "soundfont.synth",
+    "fm-synth.synth",
+    "synth-stab.synth",
+    "pad.synth",
+    "distorted-guitar.strings",
+    "introspective.mood",
+    "uplifting.mood",
+    "slow-buildup.form",
+    "big-drums.percussion",
+    "multi-part.form"
+  ],
   "ratings": {
     "mix": 4,
     "bass": 4,
@@ -15,5 +26,5 @@
     "cadence": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-08T20:56:01.311Z"
+  "lastUpdated": "2026-12-03T16:56:14.565Z"
 }

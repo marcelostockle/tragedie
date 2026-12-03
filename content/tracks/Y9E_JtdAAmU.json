@@ -8,14 +8,26 @@
   ],
   "album": "tape/stop/night",
   "link": "https://www.youtube.com/watch?v=Y9E_JtdAAmU",
-  "tags": [],
+  "tags": [
+    "environmental-sounds.production",
+    "filter-sweep.production",
+    "female-vocals.vocals",
+    "sidechain-compression.production",
+    "pop.genre",
+    "electric-piano.keys",
+    "soft-vocals.vocals",
+    "rolling-bass.bass",
+    "drum-machine.percussion",
+    "slap-bass.bass",
+    "synth-stab.synth"
+  ],
   "ratings": {
     "cadence": 3,
     "feeling": 2,
-    "mix": 3,
+    "mix": 4,
     "richness": 3,
-    "bass": 3
+    "bass": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-30T19:32:34.748Z"
+  "lastUpdated": "2026-12-03T16:56:14.565Z"
 }
