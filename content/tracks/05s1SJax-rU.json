@@ -6,7 +6,21 @@
   ],
   "album": "Rápido Mamá",
   "link": "https://www.youtube.com/watch?v=05s1SJax-rU",
-  "tags": [],
+  "tags": [
+    "female-vocals.vocals",
+    "soft-vocals.vocals",
+    "electric-piano.keys",
+    "trumpet.winds",
+    "horn-section.winds",
+    "laid-back.mood",
+    "dance.mood",
+    "sensual.mood",
+    "electric-guitar.strings",
+    "key-change.harmony",
+    "tambourine.percussion",
+    "funk.genre",
+    "pop.genre"
+  ],
   "ratings": {
     "feeling": 1,
     "richness": 3,
@@ -15,5 +29,5 @@
     "mix": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-10-19T19:13:36.979Z"
+  "lastUpdated": "2026-12-02T18:31:15.077Z"
 }

@@ -6,7 +6,19 @@
   ],
   "album": "Ardour Residue",
   "link": "https://www.youtube.com/watch?v=fUoCukfBT78",
-  "tags": [],
+  "tags": [
+    "pitch-drift.production",
+    "acoustic-guitar.strings",
+    "electric-piano.keys",
+    "tremolo.production",
+    "reverb-heavy.production",
+    "male-vocals.vocals",
+    "soft-vocals.vocals",
+    "dreamy.mood",
+    "peaceful.mood",
+    "pop.genre",
+    "saxophone.winds"
+  ],
   "ratings": {
     "bass": 4,
     "mix": 5,
@@ -15,5 +27,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-10-19T01:03:37.387Z"
+  "lastUpdated": "2026-12-02T17:17:55.053Z"
 }

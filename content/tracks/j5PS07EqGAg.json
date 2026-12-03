@@ -6,8 +6,29 @@
   ],
   "album": "MIRAE COMPLEX Pt. 2",
   "link": "https://www.youtube.com/watch?v=j5PS07EqGAg",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "distorted-guitar.strings",
+    "spoken-word.vocals",
+    "female-vocals.vocals",
+    "electric-guitar.strings",
+    "free-time.rhythm",
+    "echo.production",
+    "backing-vocals.vocals",
+    "glitch.production",
+    "rock.genre",
+    "energetic.mood",
+    "passionate.mood",
+    "power-chords.harmony",
+    "pad.synth",
+    "arpeggio.synth"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 1,
+    "bass": 3,
+    "mix": 4,
+    "feeling": 5
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-23T02:59:21.537Z"
+  "lastUpdated": "2026-12-03T13:31:35.383Z"
 }

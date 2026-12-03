@@ -48,7 +48,7 @@
   <!-- Each facet is its own wrapping row group: label first, then its tags. -->
   <div class="flow">
     {#each groups as g (g.facet.id)}
-      <div class="group">
+      <div class="group" class:untagged={!g.tags.some((t) => selected.includes(t.file.id))}>
       <button
         type="button"
         class="facet"
@@ -124,6 +124,9 @@
     padding-right: 0.4rem;
   }
   .facet:hover { opacity: 1; }
+  /* A facet with nothing chosen yet: an accent bar on the left, so it is hard to skip. */
+  .group.untagged { box-shadow: inset 0.3rem 0 0 AccentColor; }
+  .group.untagged .facet { opacity: 1; }
   .facet:focus-visible { outline: 2px solid AccentColor; border-radius: 0.3rem; }
   .facet .arrow { display: inline-block; width: 1em; }
   .facet small { font-weight: 400; text-transform: none; letter-spacing: 0; margin-left: 0.3rem; }

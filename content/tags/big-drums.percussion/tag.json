@@ -1,0 +1,9 @@
+{
+  "id": "big-drums.percussion",
+  "facet": "percussion",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "roomy.production" },
+    { "type": "not-to-be-confused-with", "target": "reverb-heavy.production" }
+  ]
+}

@@ -6,7 +6,25 @@
   ],
   "album": "Plastic New York",
   "link": "https://www.youtube.com/watch?v=HP6UnUE9xPE",
-  "tags": [],
+  "tags": [
+    "pitch-drift.production",
+    "muffled.production",
+    "fm-synth.synth",
+    "female-vocals.vocals",
+    "slap-bass.bass",
+    "synth-bass.bass",
+    "funk.genre",
+    "pop.genre",
+    "synth-stab.synth",
+    "four-on-the-floor.rhythm",
+    "groovy.mood",
+    "laid-back.mood",
+    "swagger.mood",
+    "pluck.synth",
+    "finger-snaps.percussion",
+    "echo.production",
+    "reverb-heavy.production"
+  ],
   "ratings": {
     "bass": 5,
     "richness": 5,
@@ -15,5 +33,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-09-09T20:27:24.363Z"
+  "lastUpdated": "2026-12-02T18:11:10.944Z"
 }

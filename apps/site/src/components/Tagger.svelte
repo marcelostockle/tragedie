@@ -22,11 +22,13 @@
 
   let query = $state("");
   let show = $state<"all" | "untagged" | "unrated" | "changed">("all");
+  let sortBy = $state<"title" | "artist" | "updated">("title");
+  let groupByArtist = $state(false);
   let selectedId = $state<string | null>(null);
   let tagQuery = $state("");
   let browsing = $state(false);
-  /** Facets hidden in the browse panel; kept until the page reloads. */
-  let collapsed = $state<Record<string, boolean>>({});
+  /** The facet showing in the browse panel. Null means "the first one with nothing chosen yet". */
+  let browseFacet = $state<string | null>(null);
 
   onMount(async () => {
     try {
@@ -85,12 +87,29 @@
     })),
   );
 
+  const activeFacet = $derived.by(() => {
+    const picked = tagsByFacet.find((g) => g.facet.id === browseFacet);
+    if (picked) return picked;
+    // Default to the first facet this track has nothing in, so the next gap is one tap away.
+    const open = current ? tagsByFacet.find((g) => !g.tags.some((t) => current.tags.includes(t.id))) : undefined;
+    return open ?? tagsByFacet[0];
+  });
+  // A new track starts from its own first gap, not from the facet the last one ended on.
+  $effect(() => {
+    void selectedId;
+    browseFacet = null;
+  });
+
   const effective = (t: PublicTrack): Draft => drafts[t.id] ?? baseline(t);
   const changedCount = $derived(Object.keys(drafts).length);
 
+  const NO_ARTIST = "(no artist)";
+  /** Tracks group and sort under their first-listed artist. */
+  const primaryArtist = (t: PublicTrack) => t.artists[0] ?? NO_ARTIST;
+
   const rows = $derived.by(() => {
     const q = query.trim().toLowerCase();
-    return tracks.filter((t) => {
+    const list = tracks.filter((t) => {
       if (q && !`${t.title} ${t.artists.join(" ")} ${t.album ?? ""}`.toLowerCase().includes(q)) return false;
       const d = effective(t);
       if (show === "untagged") return d.tags.length === 0;
@@ -98,7 +117,31 @@
       if (show === "changed") return t.id in drafts;
       return true;
     });
+    return list.sort((a, b) =>
+      sortBy === "artist"
+        ? primaryArtist(a).localeCompare(primaryArtist(b)) || a.title.localeCompare(b.title)
+        : sortBy === "updated"
+          ? // Newest first; timestamps are ISO text, and tracks without one go last.
+            (b.lastUpdated ?? "").localeCompare(a.lastUpdated ?? "") || a.title.localeCompare(b.title)
+          : a.title.localeCompare(b.title),
+    );
   });
+
+  /** The list as shown: tracks, with a header before each artist when grouping. */
+  type Item = { kind: "group"; artist: string; count: number } | { kind: "track"; track: PublicTrack };
+  const items = $derived.by((): Item[] => {
+    if (!groupByArtist) return rows.map((track) => ({ kind: "track", track }));
+    const groups = new Map<string, PublicTrack[]>();
+    for (const t of rows) groups.set(primaryArtist(t), [...(groups.get(primaryArtist(t)) ?? []), t]);
+    return [...groups]
+      .sort(([a], [b]) => (a === NO_ARTIST ? 1 : b === NO_ARTIST ? -1 : a.localeCompare(b)))
+      .flatMap(([artist, list]): Item[] => [
+        { kind: "group", artist, count: list.length },
+        ...list.map((track): Item => ({ kind: "track", track })),
+      ]);
+  });
+  /** Tracks in the order they appear, so Previous and Next follow what is on screen. */
+  const visible = $derived(items.flatMap((i) => (i.kind === "track" ? [i.track] : [])));
 
   const selected = $derived(tracks.find((t) => t.id === selectedId) ?? null);
   const current = $derived(selected ? effective(selected) : null);
@@ -144,8 +187,8 @@
   );
 
   function next(step: 1 | -1) {
-    const i = rows.findIndex((t) => t.id === selectedId);
-    const target = rows[i < 0 ? 0 : i + step];
+    const i = visible.findIndex((t) => t.id === selectedId);
+    const target = visible[i < 0 ? 0 : i + step];
     if (target) selectedId = target.id;
   }
 
@@ -214,18 +257,29 @@
           <option value="unrated">Unrated</option>
           <option value="changed">Changed here</option>
         </select>
+        <select bind:value={sortBy} aria-label="Sort by">
+          <option value="title">Sort: title</option>
+          <option value="artist">Sort: artist</option>
+          <option value="updated">Sort: last updated</option>
+        </select>
+        <label class="inline"><input type="checkbox" bind:checked={groupByArtist} /> Group by artist</label>
         <small class="muted">{rows.length} of {tracks.length}</small>
       </div>
       <ul>
-        {#each rows as t (t.id)}
-          <li>
-            <button class:active={t.id === selectedId} onclick={() => open(t.id)}>
-              {#if effective(t).pinned}<span class="star" title="pinned">★</span>{/if}
-              <strong>{t.title}</strong>
-              {#if t.id in drafts}<span class="dot" title="changed here">●</span>{/if}
-              <span class="artist">{t.artists.join(", ")}</span>
-            </button>
-          </li>
+        {#each items as item (item.kind === "group" ? `g:${item.artist}` : item.track.id)}
+          {#if item.kind === "group"}
+            <li class="group">{item.artist} <small>{item.count}</small></li>
+          {:else}
+            {@const t = item.track}
+            <li>
+              <button class:active={t.id === selectedId} onclick={() => open(t.id)}>
+                {#if effective(t).pinned}<span class="star" title="pinned">★</span>{/if}
+                <strong>{t.title}</strong>
+                {#if t.id in drafts}<span class="dot" title="changed here">●</span>{/if}
+                <span class="artist">{t.artists.join(", ")}</span>
+              </button>
+            </li>
+          {/if}
         {/each}
       </ul>
     </aside>
@@ -285,29 +339,41 @@
               {/each}
             </ul>
           {/if}
-          {#if browsing}
+          {#if browsing && activeFacet}
+            <!-- One facet at a time: a narrow facet list beside the tags of the one chosen. -->
             <div class="browse">
-              {#each tagsByFacet as g (g.facet.id)}
-                <div class="chips">
+              <div class="facet-list" role="group" aria-label="Facets">
+                {#each tagsByFacet as g (g.facet.id)}
+                  {@const chosen = g.tags.filter((t) => current.tags.includes(t.id)).length}
                   <button
-                    class="facet toggle"
+                    class="facet-pick"
+                    class:current={g.facet.id === activeFacet.facet.id}
+                    class:untagged={chosen === 0}
+                    aria-current={g.facet.id === activeFacet.facet.id ? "true" : undefined}
                     title={g.facet.definition}
-                    aria-expanded={!collapsed[g.facet.id]}
-                    onclick={() => (collapsed[g.facet.id] = !collapsed[g.facet.id])}
+                    onclick={() => (browseFacet = g.facet.id)}
                   >
-                    <span class="arrow" aria-hidden="true">{collapsed[g.facet.id] ? "▸" : "▾"}</span>
-                    {g.facet.name}
-                    {#if collapsed[g.facet.id]}
-                      <small>{g.tags.filter((t) => current.tags.includes(t.id)).length}/{g.tags.length}</small>
-                    {/if}
+                    <span>{g.facet.name}</span>
+                    {#if chosen}<small class="count">{chosen}</small>{/if}
                   </button>
-                  {#if !collapsed[g.facet.id]}
-                    {#each g.tags as t (t.id)}
-                      <button class="chip" class:on={current.tags.includes(t.id)} title={t.definition} onclick={() => toggleTag(t.id)}>{t.name}</button>
-                    {/each}
-                  {/if}
+                {/each}
+              </div>
+              <div class="facet-tags">
+                <p class="muted facet-definition">{activeFacet.facet.definition}</p>
+                <div class="chips">
+                  {#each activeFacet.tags as t (t.id)}
+                    <!-- Pinning the facet first: the default is "first gap", which this tap would close. -->
+                    <button
+                      class="chip"
+                      class:on={current.tags.includes(t.id)}
+                      title={t.definition}
+                      onclick={() => {
+                        browseFacet = activeFacet.facet.id;
+                        toggleTag(t.id);
+                      }}>{t.name}</button>
+                  {/each}
                 </div>
-              {/each}
+              </div>
             </div>
           {/if}
           <div class="nav">
@@ -337,6 +403,8 @@
   aside li button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 0.35rem 0.7rem; cursor: pointer; }
   aside li button:hover { background: var(--band); }
   aside li button.active { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+  .group { position: sticky; top: 0; padding: 0.3rem 0.7rem; font-weight: 600; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .inline { display: flex; gap: 0.4rem; align-items: center; }
   .artist { display: block; color: var(--muted); font-size: 0.9em; }
   .dot, .star { color: var(--accent); }
   section { display: flex; flex-direction: column; }
@@ -349,17 +417,28 @@
   .dim { width: 6.5rem; }
   .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; margin: 0.3rem 0; }
   .facet { min-width: 8rem; color: var(--muted); font-size: 0.85rem; }
-  .toggle { all: unset; cursor: pointer; }
-  .toggle:hover { color: var(--fg); }
-  .toggle:focus-visible { outline: 2px solid var(--accent); border-radius: 0.3rem; }
-  .toggle .arrow { display: inline-block; width: 1em; }
-  .toggle small { margin-left: 0.3rem; }
   .add { display: flex; gap: 0.5rem; margin-top: 0.8rem; }
   .add input { flex: 1; min-width: 0; }
   .matches { list-style: none; margin: 0.3rem 0; padding: 0; border: 1px solid var(--line); }
   .matches button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 0.3rem 0.6rem; cursor: pointer; }
   .matches button:hover { background: var(--band); }
-  .browse { margin-top: 0.8rem; padding: 0.6rem; border: 1px solid var(--line); }
+  /* Browse: a narrow facet list beside the tags of the chosen facet. */
+  .browse { display: grid; grid-template-columns: minmax(6.5rem, 9rem) 1fr; margin-top: 0.8rem; border: 1px solid var(--line); }
+  .facet-list { display: flex; flex-direction: column; border-right: 1px solid var(--line); background: var(--band); }
+  .facet-pick {
+    all: unset; box-sizing: border-box; cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center; gap: 0.3rem;
+    padding: 0.55rem 0.6rem 0.55rem 0.7rem; font-size: 0.9rem; line-height: 1.2;
+    border-bottom: 1px solid var(--line);
+  }
+  .facet-pick:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .facet-pick.current { background: var(--bg); font-weight: 600; margin-right: -1px; }
+  /* Nothing chosen yet in this facet: an accent bar, so a gap is hard to skip. */
+  .facet-pick.untagged { box-shadow: inset 0.3rem 0 0 var(--accent); }
+  .facet-pick .count { background: var(--accent); color: var(--accent-fg); border-radius: 1rem; padding: 0 0.45rem; font-size: 0.8rem; }
+  .facet-tags { padding: 0.6rem; min-width: 0; }
+  .facet-definition { margin: 0 0 0.5rem; font-size: 0.85rem; }
+
   .error { color: crimson; }
 
   /* Phone: the list and the editor take turns, and everything tappable gets room. */
@@ -382,7 +461,7 @@
     .chips { gap: 0.5rem; }
     .chips .chip { min-height: 2.5rem; padding: 0 0.9rem; display: inline-flex; align-items: center; }
     .facet { width: 100%; }
-    .toggle { min-height: 2.5rem; display: flex; align-items: center; }
+    .facet-pick { min-height: 2.75rem; }
     .add button { min-height: 2.75rem; }
     .matches button { padding: 0.8rem 0.7rem; }
     .pin { min-height: 2.75rem; font-size: 1.05rem; }

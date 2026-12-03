@@ -6,7 +6,20 @@
   ],
   "album": "Into the Diamond Sun",
   "link": "https://www.youtube.com/watch?v=fv63FW2ehAk",
-  "tags": [],
+  "tags": [
+    "fm-synth.synth",
+    "female-vocals.vocals",
+    "boom-chick.rhythm",
+    "handclaps.percussion",
+    "folk.genre",
+    "gang-vocals.vocals",
+    "horn-stabs.winds",
+    "muted-brass.winds",
+    "dance.mood",
+    "somber.mood",
+    "energetic.mood",
+    "electric-guitar.strings"
+  ],
   "ratings": {
     "mix": 4,
     "feeling": 2,
@@ -15,5 +28,5 @@
     "cadence": 2
   },
   "pinned": true,
-  "lastUpdated": "2026-08-21T18:48:06.730Z"
+  "lastUpdated": "2026-12-02T14:30:32.810Z"
 }

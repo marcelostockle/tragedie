@@ -6,7 +6,24 @@
   ],
   "album": "Se nos lleva el aire",
   "link": "https://www.youtube.com/watch?v=HFIwMQkDR4I",
-  "tags": [],
+  "tags": [
+    "electric-guitar.strings",
+    "bowed-strings.strings",
+    "clarinet.winds",
+    "male-vocals.vocals",
+    "raspy.vocals",
+    "rock.genre",
+    "heartfelt.mood",
+    "passionate.mood",
+    "multi-part.form",
+    "backing-vocals.vocals",
+    "cross-stick.percussion",
+    "roomy.production",
+    "electric-piano.keys",
+    "hurtful.mood",
+    "distorted-guitar.strings",
+    "hammond-organ.keys"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 4,
@@ -15,5 +32,5 @@
     "cadence": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-08-24T18:17:23.538Z"
+  "lastUpdated": "2026-12-02T14:10:17.418Z"
 }

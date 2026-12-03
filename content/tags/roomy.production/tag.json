@@ -1,0 +1,10 @@
+{
+  "id": "roomy.production",
+  "facet": "production",
+  "examples": [],
+  "related": [
+    { "type": "contrasts", "target": "dry.production" },
+    { "type": "not-to-be-confused-with", "target": "reverb-heavy.production" },
+    { "type": "not-to-be-confused-with", "target": "live-recording.production" }
+  ]
+}

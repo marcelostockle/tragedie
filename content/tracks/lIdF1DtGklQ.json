@@ -6,7 +6,20 @@
   ],
   "album": "Creatures of Habit",
   "link": "https://www.youtube.com/watch?v=lIdF1DtGklQ",
-  "tags": [],
+  "tags": [
+    "world-strings.strings",
+    "pitch-drift.production",
+    "reverb-heavy.production",
+    "electric-guitar.strings",
+    "male-vocals.vocals",
+    "whistling.winds",
+    "tresillo.rhythm",
+    "world-percussion.percussion",
+    "somber.mood",
+    "tremolo.production",
+    "groovy.mood",
+    "dreamy.mood"
+  ],
   "ratings": {
     "mix": 4,
     "feeling": 3,
@@ -15,5 +28,5 @@
     "cadence": 2
   },
   "pinned": true,
-  "lastUpdated": "2026-08-24T20:57:25.979Z"
+  "lastUpdated": "2026-12-02T13:55:33.662Z"
 }

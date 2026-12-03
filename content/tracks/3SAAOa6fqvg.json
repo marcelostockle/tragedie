@@ -6,8 +6,31 @@
   ],
   "album": "Caught In A Jam",
   "link": "https://www.youtube.com/watch?v=3SAAOa6fqvg",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "synth-bass.bass",
+    "fm-synth.synth",
+    "electric-guitar.strings",
+    "female-vocals.vocals",
+    "hammond-organ.keys",
+    "pop.genre",
+    "drone.harmony",
+    "four-on-the-floor.rhythm",
+    "backing-vocals.vocals",
+    "piano.keys",
+    "funk.genre",
+    "cross-stick.percussion",
+    "chromatic.harmony",
+    "cynical.mood",
+    "oppressive.mood",
+    "groovy.mood"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 4,
+    "bass": 5,
+    "mix": 5,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-23T03:02:06.973Z"
+  "lastUpdated": "2026-12-02T13:42:40.935Z"
 }

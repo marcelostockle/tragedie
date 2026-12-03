@@ -19,6 +19,8 @@ export interface PublicTrack {
   ratings: Record<string, number>;
   tags: string[];
   pinned: boolean;
+  /** When the track was last saved. Absent on a few that never had one. */
+  lastUpdated?: string;
 }
 
 export interface PublicFacet {
@@ -76,6 +78,7 @@ export function buildPublicData(content: Content): PublicData {
       ratings: t.ratings,
       tags: t.tags,
       pinned: t.pinned,
+      ...(t.lastUpdated ? { lastUpdated: t.lastUpdated } : {}),
     }));
 
   const counts = new Map<string, number>();

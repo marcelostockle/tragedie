@@ -45,6 +45,16 @@ describe("buildPublicData", () => {
     expect(data.dictionaries.en.tags.find((t) => t.id === "warm.mood")!.count).toBe(2);
   });
 
+  it("ships when a track was last saved, when it has been", () => {
+    const stamped: Content = {
+      ...content,
+      tracks: content.tracks.map((t, i) => (i === 0 ? { ...t, lastUpdated: "2026-12-01T10:00:00.000Z" } : t)),
+    };
+    const data = buildPublicData(stamped);
+    expect(data.tracks.find((t) => t.id === "yt:bbbbbbbbbbb")!.lastUpdated).toBe("2026-12-01T10:00:00.000Z");
+    expect(data.tracks.find((t) => t.id === "yt:aaaaaaaaaaa")).not.toHaveProperty("lastUpdated");
+  });
+
   it("keeps unrated dimensions absent", () => {
     expect(data.tracks[1]!.ratings).toEqual({ bass: 3 });
     expect(data.tracks[0]!.ratings).toEqual({});

@@ -6,7 +6,19 @@
   ],
   "album": "Not A Loser",
   "link": "https://www.youtube.com/watch?v=oEgilqFdoqw",
-  "tags": [],
+  "tags": [
+    "reverb-heavy.production",
+    "electric-guitar.strings",
+    "shaker.percussion",
+    "clave.percussion",
+    "male-vocals.vocals",
+    "soft-vocals.vocals",
+    "electric-piano.keys",
+    "backing-vocals.vocals",
+    "laid-back.mood",
+    "dreamy.mood",
+    "pop.genre"
+  ],
   "ratings": {
     "mix": 3,
     "bass": 3,
@@ -15,5 +27,5 @@
     "feeling": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-10-07T20:26:18.929Z"
+  "lastUpdated": "2026-12-02T17:14:06.546Z"
 }
