@@ -9,7 +9,17 @@
   ],
   "album": "Music from Braid",
   "link": "https://www.youtube.com/watch?v=FJwo_oapMkw",
-  "tags": [],
+  "tags": [
+    "upright-bass.bass",
+    "slow-buildup.form",
+    "chamber-ensemble.instrumentation",
+    "somber.mood",
+    "melancholic.mood",
+    "compound-meter.rhythm",
+    "bowed-strings.strings",
+    "pizzicato.strings",
+    "roomy.production"
+  ],
   "ratings": {
     "bass": 3,
     "richness": 3,
@@ -18,5 +28,5 @@
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-09-09T18:04:05.664Z"
+  "lastUpdated": "2026-12-03T04:09:40.420Z"
 }

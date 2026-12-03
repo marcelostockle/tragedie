@@ -9,8 +9,25 @@
   ],
   "album": "King Size",
   "link": "https://www.youtube.com/watch?v=lGXqCRNisCo",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "call-and-response.form",
+    "folk-ensemble.instrumentation",
+    "accordion.keys",
+    "playful.mood",
+    "morose.mood",
+    "dry.production",
+    "compound-meter.rhythm",
+    "free-time.rhythm",
+    "acoustic-guitar.strings",
+    "flute.winds"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 2,
+    "bass": 3,
+    "mix": 2,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-13T19:00:33.678Z"
+  "lastUpdated": "2026-12-03T04:12:40.837Z"
 }

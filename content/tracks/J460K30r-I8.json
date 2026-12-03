@@ -6,14 +6,26 @@
   ],
   "album": "EURO-COUNTRY",
   "link": "https://www.youtube.com/watch?v=J460K30r-I8",
-  "tags": [],
+  "tags": [
+    "country.genre",
+    "key-change.harmony",
+    "rock-band.instrumentation",
+    "somber.mood",
+    "passionate.mood",
+    "dramatic.mood",
+    "slide-guitar.strings",
+    "electric-guitar.strings",
+    "female-vocals.vocals",
+    "belting.vocals",
+    "backing-vocals.vocals"
+  ],
   "ratings": {
-    "feeling": 3,
-    "mix": 2,
+    "mix": 3,
     "bass": 2,
     "richness": 3,
-    "cadence": 3
+    "cadence": 4,
+    "feeling": 5
   },
-  "pinned": false,
-  "lastUpdated": "2026-10-14T18:28:22.812Z"
+  "pinned": true,
+  "lastUpdated": "2026-12-03T04:11:17.545Z"
 }

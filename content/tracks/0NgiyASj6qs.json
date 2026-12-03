@@ -6,7 +6,17 @@
   ],
   "album": "PERSONA5 ORIGINAL SOUNDTRACK",
   "link": "https://www.youtube.com/watch?v=0NgiyASj6qs",
-  "tags": [],
+  "tags": [
+    "tremolo.production",
+    "electric-piano.keys",
+    "congas-and-bongos.percussion",
+    "shaker.percussion",
+    "morose.mood",
+    "peaceful.mood",
+    "warm.mood",
+    "shuffle.rhythm",
+    "reverb-heavy.production"
+  ],
   "ratings": {
     "bass": 4,
     "richness": 3,
@@ -15,5 +25,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-23T13:59:11.975Z"
+  "lastUpdated": "2026-12-03T04:14:49.166Z"
 }
