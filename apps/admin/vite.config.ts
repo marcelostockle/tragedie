@@ -3,5 +3,5 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   plugins: [svelte()],
-  server: { host: "127.0.0.1", port: 5173, proxy: { "/api": "http://127.0.0.1:5174" } },
+  server: { host: "127.0.0.1", port: 31110, proxy: { "/api": "http://127.0.0.1:5174" } },
 });
