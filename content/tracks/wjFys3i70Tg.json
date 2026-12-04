@@ -24,7 +24,8 @@
     "drum-machine.percussion",
     "changing-meter.rhythm",
     "electronic.genre",
-    "through-composed.form"
+    "through-composed.form",
+    "descending-bass-line.harmony"
   ],
   "ratings": {
     "cadence": 5,
@@ -34,5 +35,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-11-29T23:50:03.092Z"
+  "lastUpdated": "2026-12-04T21:59:34.407Z"
 }
