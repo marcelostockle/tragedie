@@ -6,7 +6,20 @@
   ],
   "album": "Italian Love Songs",
   "link": "https://www.youtube.com/watch?v=lcSzVXbw_OY",
-  "tags": [],
+  "tags": [
+    "choir.vocals",
+    "male-vocals.vocals",
+    "string-section.strings",
+    "pizzicato.strings",
+    "accordion.keys",
+    "orchestra.instrumentation",
+    "roomy.production",
+    "brushes.percussion",
+    "boom-chick.rhythm",
+    "marimba.keys",
+    "mandolin.strings",
+    "tambourine.percussion"
+  ],
   "ratings": {
     "feeling": 3,
     "cadence": 5,
@@ -15,5 +28,5 @@
     "mix": 1
   },
   "pinned": true,
-  "lastUpdated": "2026-09-06T00:40:00.299Z"
+  "lastUpdated": "2026-12-03T16:56:14.565Z"
 }

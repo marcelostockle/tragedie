@@ -6,8 +6,26 @@
   ],
   "album": "Le Meilleur De",
   "link": "https://www.youtube.com/watch?v=ksKr6p6GyFA",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "boom-chick.rhythm",
+    "acoustic-guitar.strings",
+    "male-vocals.vocals",
+    "soft-vocals.vocals",
+    "flute.winds",
+    "string-section.strings",
+    "fingerpicking.strings",
+    "introspective.mood",
+    "romantic.mood",
+    "singer-songwriter.genre",
+    "vibraphone.keys"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 3,
+    "bass": 2,
+    "mix": 1,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-19T20:11:55.012Z"
+  "lastUpdated": "2026-12-03T16:56:14.565Z"
 }

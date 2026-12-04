@@ -1,0 +1,10 @@
+{
+  "id": "absurd.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "whimsy.mood" },
+    { "type": "not-to-be-confused-with", "target": "playful.mood" },
+    { "type": "not-to-be-confused-with", "target": "frantic.mood" }
+  ]
+}

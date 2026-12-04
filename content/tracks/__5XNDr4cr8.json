@@ -6,7 +6,24 @@
   ],
   "album": "AETHER.ISO",
   "link": "https://www.youtube.com/watch?v=__5XNDr4cr8",
-  "tags": [],
+  "tags": [
+    "through-composed.form",
+    "breakbeat.rhythm",
+    "electric-piano.keys",
+    "bleeps.synth",
+    "improvised-percussion.percussion",
+    "lead-synth.synth",
+    "filter-sweep.production",
+    "vocal-samples.vocals",
+    "electronic.genre",
+    "hip-hop.genre",
+    "glitch.production",
+    "synth-stab.synth",
+    "absurd.mood",
+    "groovy.mood",
+    "soundfont.synth",
+    "melodic-bass.bass"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 5,
@@ -15,5 +32,5 @@
     "cadence": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-10-15T14:39:53.382Z"
+  "lastUpdated": "2026-12-04T02:08:22.726Z"
 }
