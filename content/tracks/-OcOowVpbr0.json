@@ -5,8 +5,30 @@
     "Pandora Miwa"
   ],
   "link": "https://www.youtube.com/watch?v=-OcOowVpbr0",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "glockenspiel.keys",
+    "lo-fi.production",
+    "female-vocals.vocals",
+    "handclaps.percussion",
+    "dembow.rhythm",
+    "vocal-samples.vocals",
+    "soundfont.synth",
+    "electric-piano.keys",
+    "triangle.percussion",
+    "four-on-the-floor.rhythm",
+    "clave.rhythm",
+    "pop.genre",
+    "dance.mood",
+    "swagger.mood",
+    "sensual.mood"
+  ],
+  "ratings": {
+    "bass": 4,
+    "mix": 5,
+    "feeling": 2,
+    "richness": 4,
+    "cadence": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-19T20:58:51.015Z"
+  "lastUpdated": "2026-12-04T21:48:22.550Z"
 }

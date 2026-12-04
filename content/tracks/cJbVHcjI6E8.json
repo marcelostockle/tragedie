@@ -6,7 +6,19 @@
   ],
   "album": "The Messenger (Original Soundtrack) Disc II: The Future",
   "link": "https://www.youtube.com/watch?v=cJbVHcjI6E8",
-  "tags": [],
+  "tags": [
+    "soundfont.synth",
+    "picked-bass.bass",
+    "music-box.keys",
+    "lead-synth.synth",
+    "rolling-bass.bass",
+    "synth-stab.synth",
+    "arpeggio.synth",
+    "big-drums.percussion",
+    "tense.mood",
+    "moving-pan.production",
+    "energetic.mood"
+  ],
   "ratings": {
     "bass": 5,
     "richness": 3,
@@ -15,5 +27,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-09T20:41:41.035Z"
+  "lastUpdated": "2026-12-04T21:48:22.550Z"
 }

@@ -7,7 +7,28 @@
   ],
   "album": "If I Could Ride a Bike",
   "link": "https://www.youtube.com/watch?v=n2LxBXS4jJM",
-  "tags": [],
-  "ratings": {},
-  "pinned": true
+  "tags": [
+    "waltz.rhythm",
+    "female-vocals.vocals",
+    "string-section.strings",
+    "piano.keys",
+    "celesta.keys",
+    "electric-guitar.strings",
+    "brushes.percussion",
+    "warm.mood",
+    "melancholic.mood",
+    "heartfelt.mood",
+    "singer-songwriter.genre",
+    "breakdown.form",
+    "felt-piano.keys"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 3,
+    "bass": 2,
+    "mix": 2,
+    "feeling": 5
+  },
+  "pinned": true,
+  "lastUpdated": "2026-12-04T21:48:22.550Z"
 }

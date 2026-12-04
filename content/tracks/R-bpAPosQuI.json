@@ -6,7 +6,29 @@
   ],
   "album": "Heavy Serenade",
   "link": "https://www.youtube.com/watch?v=R-bpAPosQuI",
-  "tags": [],
+  "tags": [
+    "lead-synth.synth",
+    "female-vocals.vocals",
+    "vocal-group.vocals",
+    "vinyl-crackle.production",
+    "rolling-bass.bass",
+    "synth-bass.bass",
+    "pizzicato.strings",
+    "sub-bass.bass",
+    "synth-stab.synth",
+    "arpeggio.synth",
+    "tempo-change.rhythm",
+    "drum-machine.percussion",
+    "riser-buildup.form",
+    "pop.genre",
+    "electronic.genre",
+    "energetic.mood",
+    "dramatic.mood",
+    "passionate.mood",
+    "vocal-samples.vocals",
+    "tempestuous.mood",
+    "supersaw.synth"
+  ],
   "ratings": {
     "feeling": 3,
     "mix": 5,
@@ -15,5 +37,5 @@
     "cadence": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-10-02T19:12:54.968Z"
+  "lastUpdated": "2026-12-04T21:48:22.550Z"
 }

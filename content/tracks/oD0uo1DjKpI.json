@@ -10,8 +10,36 @@
   ],
   "album": "Lotus",
   "link": "https://www.youtube.com/watch?v=oD0uo1DjKpI",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "piano.keys",
+    "electric-piano.keys",
+    "echo.production",
+    "extended-chords.harmony",
+    "chimes.percussion",
+    "pizzicato.strings",
+    "french-horn.winds",
+    "female-vocals.vocals",
+    "vocal-samples.vocals",
+    "vibraphone.keys",
+    "electric-guitar.strings",
+    "drum-machine.percussion",
+    "cross-stick.percussion",
+    "pop.genre",
+    "harp.strings",
+    "flute.winds",
+    "vinyl-crackle.production",
+    "uplifting.mood",
+    "oom-pah.rhythm",
+    "sensual.mood",
+    "whimsy.mood"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 5,
+    "bass": 3,
+    "mix": 5,
+    "feeling": 5
+  },
   "pinned": true,
-  "lastUpdated": "2026-09-09T17:31:33.161Z"
+  "lastUpdated": "2026-12-04T21:48:22.550Z"
 }
