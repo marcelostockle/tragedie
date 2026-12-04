@@ -1,0 +1,11 @@
+{
+  "id": "improvisational.performance",
+  "facet": "performance",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "jam.form"
+    }
+  ]
+}

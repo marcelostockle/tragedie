@@ -88,6 +88,14 @@
     }
   },
   {
+    "id": "performance",
+    "name": { "en": "Performance", "es": "Interpretación" },
+    "definition": {
+      "en": "How the music is played, whatever the instrument: stylistic habits of the performance such as ornamentation, sliding or timing against the beat. Not the ensemble, the sound of an instrument, or how the recording is made.",
+      "es": "Cómo se toca la música, sea cual sea el instrumento: hábitos estilísticos de la interpretación como el ornamento, el deslizado o el tiempo respecto al pulso. No el conjunto, el sonido de un instrumento ni cómo se graba."
+    }
+  },
+  {
     "id": "mood",
     "name": { "en": "Mood", "es": "Ánimo" },
     "definition": {

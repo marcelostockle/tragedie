@@ -1,0 +1,15 @@
+{
+  "id": "sliding.performance",
+  "facet": "performance",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "vibrato.production"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "slide-guitar.strings"
+    }
+  ]
+}

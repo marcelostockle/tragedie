@@ -1,0 +1,15 @@
+{
+  "id": "ahead-of-the-beat.performance",
+  "facet": "performance",
+  "examples": [],
+  "related": [
+    {
+      "type": "contrasts",
+      "target": "behind-the-beat.performance"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "free-time.rhythm"
+    }
+  ]
+}
