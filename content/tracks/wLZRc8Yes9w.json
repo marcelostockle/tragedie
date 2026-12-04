@@ -6,8 +6,30 @@
   ],
   "album": "Summer Memories",
   "link": "https://www.youtube.com/watch?v=wLZRc8Yes9w",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "filter-sweep.production",
+    "muffled.production",
+    "synthesized-voice.vocals",
+    "electric-piano.keys",
+    "smooth.mood",
+    "summer.mood",
+    "finger-snaps.percussion",
+    "environmental-sounds.production",
+    "synth-brass.synth",
+    "electric-guitar.strings",
+    "uplifting.mood",
+    "key-change.harmony",
+    "handclaps.percussion",
+    "big-drums.percussion",
+    "pop.genre"
+  ],
+  "ratings": {
+    "richness": 4,
+    "cadence": 5,
+    "bass": 5,
+    "mix": 4,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-19T20:54:56.137Z"
+  "lastUpdated": "2026-12-04T01:54:57.713Z"
 }
