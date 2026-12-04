@@ -1,0 +1,11 @@
+{
+  "id": "neon.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "smoky.mood" },
+    { "type": "not-to-be-confused-with", "target": "laid-back.mood" },
+    { "type": "not-to-be-confused-with", "target": "dreamy.mood" },
+    { "type": "often-with", "target": "smooth.mood" }
+  ]
+}
