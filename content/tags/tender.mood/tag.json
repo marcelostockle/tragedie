@@ -1,0 +1,10 @@
+{
+  "id": "tender.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "romantic.mood" },
+    { "type": "not-to-be-confused-with", "target": "warm.mood" },
+    { "type": "contrasts", "target": "aggressive.mood" }
+  ]
+}
