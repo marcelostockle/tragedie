@@ -3,7 +3,7 @@
   "facet": "mood",
   "examples": [],
   "related": [
-    { "type": "not-to-be-confused-with", "target": "uplifting.mood" },
+    { "type": "not-to-be-confused-with", "target": "cheerful.mood" },
     { "type": "not-to-be-confused-with", "target": "playful.mood" },
     { "type": "not-to-be-confused-with", "target": "whimsy.mood" }
   ]
