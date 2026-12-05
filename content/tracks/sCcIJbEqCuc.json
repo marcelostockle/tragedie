@@ -18,7 +18,10 @@
     "finger-snaps.percussion",
     "fm-synth.synth",
     "laid-back.mood",
-    "smooth.mood"
+    "smooth.mood",
+    "ornamented.performance",
+    "lo-fi.production",
+    "vinyl-crackle.production"
   ],
   "ratings": {
     "mix": 5,
@@ -28,5 +31,5 @@
     "cadence": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-12-01T14:05:59.676Z"
+  "lastUpdated": "2026-12-04T22:13:25.891Z"
 }

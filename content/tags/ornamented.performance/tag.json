@@ -1,0 +1,15 @@
+{
+  "id": "ornamented.performance",
+  "facet": "performance",
+  "examples": [],
+  "related": [
+    {
+      "type": "not-to-be-confused-with",
+      "target": "vibrato.production"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "tremolo.production"
+    }
+  ]
+}
