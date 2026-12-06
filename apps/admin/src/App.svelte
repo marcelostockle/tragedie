@@ -12,7 +12,7 @@
   let selectedId = $state<string | null>(null);
 
   let query = $state("");
-  let show = $state<"all" | "tagged" | "untagged" | "unrated" | "pinned" | "archived">("all");
+  let show = $state<"all" | "tagged" | "untagged" | "unrated" | "nolink" | "pinned" | "archived">("all");
   let sortBy = $state<string>("title");
   let groupByArtist = $state(false);
   let adding = $state(false);
@@ -34,6 +34,8 @@
       // Archived tracks are not work to do, so the queues leave them out.
       if (show === "untagged") return !t.archived && t.tags.length === 0;
       if (show === "unrated") return !t.archived && dims.some((d) => t.ratings[d.id] === undefined);
+      // Tracks that may have turned up online since they were added.
+      if (show === "nolink") return !t.archived && !t.link;
       if (show === "pinned") return t.pinned;
       if (show === "archived") return t.archived;
       return true;
@@ -111,6 +113,7 @@
           <option value="tagged">Tagged</option>
           <option value="untagged">Untagged</option>
           <option value="unrated">Unrated</option>
+          <option value="nolink">No link</option>
           <option value="pinned">Pinned</option>
           <option value="archived">Archived</option>
         </select>
