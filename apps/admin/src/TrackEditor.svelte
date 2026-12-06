@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Dimension, Facet, Track } from "@tragedie/schema/browser";
-  import type { LoadedTag } from "./api";
+  import { findLink, type FoundLink, type LoadedTag } from "./api";
   import { tagName, tagTitle } from "./tags";
   import TagBrowser from "./TagBrowser.svelte";
 
@@ -11,8 +11,13 @@
     facets,
     onSave,
     onDelete,
+    suggestion = null,
+    onSearched,
   }: {
     track: Track;
+    /** A link found for this track by an earlier search. */
+    suggestion?: FoundLink | null;
+    onSearched: (id: string, found: FoundLink | null) => void;
     dimensions: Dimension[];
     tags: LoadedTag[];
     facets: Facet[];
@@ -69,6 +74,22 @@
     draft.ratings = next;
   }
 
+  let searching = $state(false);
+  let searchNote = $state("");
+  async function search() {
+    searching = true;
+    searchNote = "";
+    try {
+      const found = await findLink({ title: draft.title, artists: splitArtists(artists) });
+      onSearched(track.id, found);
+      if (!found) searchNote = "Nothing certain. It may not be online, or not under this exact title and artist.";
+    } catch (e) {
+      searchNote = (e as Error).message;
+    } finally {
+      searching = false;
+    }
+  }
+
   async function remove() {
     if (!confirm(`Delete "${track.title}"?\n\nIts file is removed from content/. Git can restore it.`)) return;
     saving = true;
@@ -113,6 +134,19 @@
       {#if draft.link}<a href={draft.link} target="_blank" rel="noreferrer noopener">open</a>{/if}
     </span>
   </label>
+  {#if !draft.link}
+    <div class="find">
+      {#if suggestion}
+        <span>
+          Found: <a href={suggestion.link} target="_blank" rel="noreferrer noopener">{suggestion.title}</a> by {suggestion.artists.join(", ")}
+        </span>
+        <button type="button" onclick={() => (draft.link = suggestion.link)}>Use this link</button>
+      {:else}
+        <button type="button" onclick={search} disabled={searching}>{searching ? "Searching…" : "Look for a link"}</button>
+        {#if searchNote}<small>{searchNote}</small>{/if}
+      {/if}
+    </div>
+  {/if}
   <label class="check"><input type="checkbox" bind:checked={draft.pinned} /> Pinned</label>
   <label class="check" title="Stays in content/ and in this admin, but is left out of the public site">
     <input type="checkbox" bind:checked={draft.archived} /> Archived <small>(hidden from the public site)</small>
@@ -185,6 +219,7 @@
   .id { margin: 0; opacity: 0.6; font-size: 0.9em; }
   label { display: grid; gap: 0.2rem; }
   label.check, label.row { display: flex; align-items: center; gap: 0.5rem; }
+  .find { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; font-size: 0.9em; }
   .row { display: flex; align-items: center; gap: 0.5rem; }
   .row input:not([type="number"]) { flex: 1; }
   .dim { width: 6rem; }

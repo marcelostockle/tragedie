@@ -7,7 +7,22 @@
   ],
   "album": "0000。",
   "link": "https://www.youtube.com/watch?v=60sUQsDL-GY",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "chimes.percussion",
+    "vocal-samples.vocals",
+    "slap-bass.bass",
+    "synthesized-voice.vocals",
+    "scratching.synth",
+    "electric-guitar.strings",
+    "trumpet.winds",
+    "wide-stereo.production",
+    "groovy.mood",
+    "swing.rhythm",
+    "saxophone.winds",
+    "frantic.mood",
+    "energetic.mood"
+  ],
   "ratings": {
     "mix": 5,
     "feeling": 4,
@@ -16,5 +31,5 @@
     "cadence": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-09-09T13:57:51.421Z"
+  "lastUpdated": "2026-12-06T00:00:02.905Z"
 }

@@ -6,7 +6,20 @@
   ],
   "album": "Turf",
   "link": "https://www.youtube.com/watch?v=VqnBhQKy408",
-  "tags": [],
+  "tags": [
+    "slow-buildup.form",
+    "synth-bass.bass",
+    "supersaw.synth",
+    "pluck.synth",
+    "pad.synth",
+    "drum-machine.percussion",
+    "oppressive.mood",
+    "tense.mood",
+    "synth-strings.synth",
+    "drone.harmony",
+    "electronic.genre",
+    "fm-synth.synth"
+  ],
   "ratings": {
     "cadence": 1,
     "richness": 1,
@@ -15,5 +28,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-10T19:44:33.387Z"
+  "lastUpdated": "2026-12-06T00:00:02.905Z"
 }

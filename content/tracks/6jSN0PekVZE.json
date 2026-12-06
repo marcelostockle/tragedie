@@ -7,7 +7,20 @@
   ],
   "album": "Beauty",
   "link": "https://www.youtube.com/watch?v=6jSN0PekVZE",
-  "tags": [],
+  "tags": [
+    "cross-stick.percussion",
+    "muted-brass.winds",
+    "trumpet.winds",
+    "lo-fi.production",
+    "environmental-sounds.production",
+    "reverb-heavy.production",
+    "electric-guitar.strings",
+    "piano.keys",
+    "hip-hop.genre",
+    "peaceful.mood",
+    "laid-back.mood",
+    "tremolo.production"
+  ],
   "ratings": {
     "richness": 3,
     "cadence": 3,
@@ -16,5 +29,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-29T20:17:27.203Z"
+  "lastUpdated": "2026-12-06T00:28:53.185Z"
 }

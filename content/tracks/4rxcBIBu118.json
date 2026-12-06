@@ -7,7 +7,26 @@
   ],
   "album": "도깨비꽃 (DKBK)",
   "link": "https://www.youtube.com/watch?v=4rxcBIBu118",
-  "tags": [],
+  "tags": [
+    "fm-synth.synth",
+    "bleeps.synth",
+    "moving-pan.production",
+    "female-vocals.vocals",
+    "chiptune.synth",
+    "world-strings.strings",
+    "synth-bass.bass",
+    "energetic.mood",
+    "cheerful.mood",
+    "synth-stab.synth",
+    "drum-machine.percussion",
+    "drop.form",
+    "gang-vocals.vocals",
+    "pop.genre",
+    "electronic.genre",
+    "tresillo.rhythm",
+    "four-on-the-floor.rhythm",
+    "world-percussion.percussion"
+  ],
   "ratings": {
     "mix": 5,
     "bass": 3,
@@ -16,5 +35,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-08-20T20:39:25.267Z"
+  "lastUpdated": "2026-12-06T00:00:02.905Z"
 }

@@ -7,7 +7,21 @@
   ],
   "album": "ウェザーステーション",
   "link": "https://www.youtube.com/watch?v=Q-ckLveNjIw",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "synthesized-voice.vocals",
+    "vocal-samples.vocals",
+    "muffled.production",
+    "riser-buildup.form",
+    "synth-stab.synth",
+    "soundfont.synth",
+    "somber.mood",
+    "melancholic.mood",
+    "hurtful.mood",
+    "dissonance.harmony",
+    "echo.production",
+    "pop.genre"
+  ],
   "ratings": {
     "bass": 5,
     "feeling": 5,
@@ -16,5 +30,5 @@
     "mix": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-09-13T18:28:54.930Z"
+  "lastUpdated": "2026-12-06T00:00:02.905Z"
 }
