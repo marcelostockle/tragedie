@@ -9,14 +9,14 @@
   "tags": [
     "melodic-bass.bass",
     "synth-bass.bass",
-    "scat.vocals",
     "synthesized-voice.vocals",
     "counterpoint.harmony",
     "fm-synth.synth",
     "groovy.mood",
     "cynical.mood",
     "electronic.genre",
-    "drum-machine.percussion"
+    "drum-machine.percussion",
+    "wordless-vocals.vocals"
   ],
   "ratings": {
     "bass": 5,
@@ -26,5 +26,5 @@
     "cadence": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-11-29T23:26:32.425Z"
+  "lastUpdated": "2026-12-06T20:30:38.785Z"
 }
