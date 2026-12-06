@@ -9,7 +9,7 @@ const norm = (s: string) =>
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
 
-const sameWork = (a: Pick<Track, "title" | "artists">, b: Pick<Track, "title" | "artists">) =>
+export const sameWork = (a: Pick<Track, "title" | "artists">, b: Pick<Track, "title" | "artists">) =>
   norm(a.title) !== "" && norm(a.title) === norm(b.title) && norm(a.artists.join(" ")) === norm(b.artists.join(" "));
 
 /**

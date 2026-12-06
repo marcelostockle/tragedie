@@ -21,6 +21,7 @@ import {
   trackStem,
 } from "@tragedie/schema";
 import { findDuplicates } from "./duplicates.js";
+import { findLink } from "./findlink.js";
 import { lookup, LookupError } from "./lookup.js";
 
 const TagPayload = z.object({ file: TagFile, prose: localized(TagProse) });
@@ -46,6 +47,20 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
     const { content, issues } = loadContent(contentRoot);
     cache = content;
     return c.json({ ...content, issues });
+  });
+
+  /** Looks for a link for a track that has none. `found: null` means nothing was certain. */
+  app.post("/api/find-link", async (c) => {
+    const body = (await c.req.json().catch(() => null)) as { title?: unknown; artists?: unknown } | null;
+    if (typeof body?.title !== "string" || !Array.isArray(body.artists) || !body.artists.every((a) => typeof a === "string")) {
+      return c.json({ errors: ["title and artists are required"] }, 400);
+    }
+    const taken = new Set(current().tracks.flatMap((t) => (t.id.startsWith("yt:") ? [t.id.slice(3)] : [])));
+    try {
+      return c.json({ found: await findLink({ title: body.title, artists: body.artists as string[] }, taken, fetchImpl) });
+    } catch (e) {
+      return c.json({ errors: [e instanceof Error ? e.message : String(e)] }, 502);
+    }
   });
 
   app.post("/api/lookup", async (c) => {

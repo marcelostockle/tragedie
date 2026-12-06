@@ -52,6 +52,16 @@ export interface Lookup {
 
 export const lookupLink = (url: string) => send<Lookup>("POST", "/api/lookup", { url });
 
+export interface FoundLink {
+  link: string;
+  title: string;
+  artists: string[];
+}
+
+/** Resolves to `null` when nothing was a certain match; rejects when the search itself failed. */
+export const findLink = (t: { title: string; artists: string[] }) =>
+  send<{ found: FoundLink | null }>("POST", "/api/find-link", t).then((r) => r.found);
+
 export interface NewTrack {
   /** Optional. A YouTube link gives the track its id; any other link, or none, mints one. */
   link?: string;

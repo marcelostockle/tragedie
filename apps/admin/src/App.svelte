@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Track } from "@tragedie/schema/browser";
-  import { deleteTrack, loadAll, saveTrack, type Loaded } from "./api";
+  import { deleteTrack, findLink, loadAll, saveTrack, type FoundLink, type Loaded } from "./api";
   import AddTrack from "./AddTrack.svelte";
   import TagsView from "./TagsView.svelte";
   import TrackEditor from "./TrackEditor.svelte";
@@ -76,6 +76,36 @@
     data!.tracks = data!.tracks.map((x) => (x.id === saved.id ? saved : x));
   }
 
+  /** Links found by searches, by track id. Kept for the session; nothing is saved until accepted. */
+  let suggestions = $state<Record<string, FoundLink>>({});
+  let checking = $state<{ done: number; total: number } | null>(null);
+  let stopChecking = false;
+  let checkError = $state("");
+
+  function onSearched(id: string, found: FoundLink | null) {
+    if (found) suggestions[id] = found;
+  }
+
+  /** Searches for each listed linkless track in turn, politely, and stops on the first failure. */
+  async function checkAll() {
+    const todo = rows.filter((t) => !t.link && !suggestions[t.id]);
+    stopChecking = false;
+    checkError = "";
+    checking = { done: 0, total: todo.length };
+    for (const t of todo) {
+      if (stopChecking) break;
+      try {
+        onSearched(t.id, await findLink({ title: t.title, artists: t.artists }));
+      } catch (e) {
+        checkError = (e as Error).message;
+        break;
+      }
+      checking = { done: checking.done + 1, total: todo.length };
+      await new Promise((r) => setTimeout(r, 1000));
+    }
+    checking = null;
+  }
+
   async function onDelete(t: Track) {
     await deleteTrack(t.id);
     data!.tracks = data!.tracks.filter((x) => x.id !== t.id);
@@ -126,6 +156,17 @@
           {/each}
         </select>
         <label class="inline"><input type="checkbox" bind:checked={groupByArtist} /> Group by artist</label>
+        {#if show === "nolink" && rows.length}
+          <span class="row">
+            {#if checking}
+              <small>Searching {checking.done} of {checking.total}…</small>
+              <button onclick={() => (stopChecking = true)}>Stop</button>
+            {:else}
+              <button onclick={checkAll}>Look for links ({rows.length})</button>
+            {/if}
+          </span>
+          {#if checkError}<small class="error">{checkError}</small>{/if}
+        {/if}
         <span class="row">
           <small>{rows.length} of {data.tracks.length}</small>
           <button onclick={() => { adding = true; selectedId = null; }}>+ Add track</button>
@@ -141,6 +182,7 @@
               <button class:active={t.id === selectedId} class:archived={t.archived} onclick={() => { selectedId = t.id; adding = false; }}>
                 {#if t.pinned}<span title="pinned">★</span>{/if}
                 {#if t.archived}<span title="archived: hidden from the public site">▣</span>{/if}
+                {#if !t.link && suggestions[t.id]}<span title="a link was found: open the track to review it">🔗</span>{/if}
                 <strong>{t.title}</strong>
                 <span class="artist">{t.artists.join(", ")}</span>
               </button>
@@ -154,7 +196,7 @@
         <AddTrack {onCreated} />
       {:else if selected}
         {#key selected.id}
-          <TrackEditor track={selected} dimensions={dims} tags={data.tags} facets={data.facets} {onSave} {onDelete} />
+          <TrackEditor track={selected} dimensions={dims} tags={data.tags} facets={data.facets} {onSave} {onDelete} suggestion={suggestions[selected.id] ?? null} {onSearched} />
         {/key}
       {:else}
         <p class="hint">Select a track.</p>
