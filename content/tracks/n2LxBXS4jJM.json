@@ -17,10 +17,10 @@
     "brushes.percussion",
     "warm.mood",
     "melancholic.mood",
-    "heartfelt.mood",
     "singer-songwriter.genre",
     "breakdown.form",
-    "felt-piano.keys"
+    "felt-piano.keys",
+    "tender.mood"
   ],
   "ratings": {
     "cadence": 5,
@@ -30,5 +30,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-12-04T21:48:22.550Z"
+  "lastUpdated": "2026-12-06T00:22:15.530Z"
 }

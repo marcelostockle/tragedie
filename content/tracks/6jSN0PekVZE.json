@@ -18,7 +18,8 @@
     "piano.keys",
     "hip-hop.genre",
     "peaceful.mood",
-    "laid-back.mood"
+    "laid-back.mood",
+    "tremolo.production"
   ],
   "ratings": {
     "richness": 3,
@@ -28,5 +29,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-12-06T00:00:02.905Z"
+  "lastUpdated": "2026-12-06T00:28:53.185Z"
 }
