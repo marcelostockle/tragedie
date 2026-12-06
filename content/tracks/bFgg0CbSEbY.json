@@ -7,7 +7,31 @@
   ],
   "album": "Million Miles Away (Edit)",
   "link": "https://www.youtube.com/watch?v=bFgg0CbSEbY",
-  "tags": [],
+  "tags": [
+    "big-drums.percussion",
+    "smooth.mood",
+    "fm-synth.synth",
+    "electric-piano.keys",
+    "synth-strings.synth",
+    "fretless-bass.bass",
+    "congas-and-bongos.percussion",
+    "tambourine.percussion",
+    "female-vocals.vocals",
+    "reverb-heavy.production",
+    "backing-vocals.vocals",
+    "groovy.mood",
+    "laid-back.mood",
+    "cheerful.mood",
+    "electric-guitar.strings",
+    "pop.genre",
+    "distorted-guitar.strings",
+    "solo.form",
+    "synth-brass.synth",
+    "funk.genre",
+    "handclaps.percussion",
+    "slap-bass.bass",
+    "fade-out.form"
+  ],
   "ratings": {
     "richness": 5,
     "bass": 5,
@@ -16,5 +40,5 @@
     "cadence": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-09-09T20:28:13.947Z"
+  "lastUpdated": "2026-12-06T00:00:02.905Z"
 }

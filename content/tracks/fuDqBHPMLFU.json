@@ -7,7 +7,21 @@
   ],
   "album": "0000。",
   "link": "https://www.youtube.com/watch?v=fuDqBHPMLFU",
-  "tags": [],
+  "tags": [
+    "synthesized-voice.vocals",
+    "electric-guitar.strings",
+    "piano.keys",
+    "wide-stereo.production",
+    "environmental-sounds.production",
+    "chimes.percussion",
+    "backing-vocals.vocals",
+    "wah-guitar.strings",
+    "slap-bass.bass",
+    "passionate.mood",
+    "dramatic.mood",
+    "rock.genre",
+    "vocal-samples.vocals"
+  ],
   "ratings": {
     "richness": 5,
     "cadence": 3,
@@ -16,5 +30,5 @@
     "feeling": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-05T03:37:56.187Z"
+  "lastUpdated": "2026-12-06T00:00:02.905Z"
 }

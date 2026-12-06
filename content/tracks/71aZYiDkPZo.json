@@ -6,7 +6,18 @@
   ],
   "album": "Rodríguez",
   "link": "https://www.youtube.com/watch?v=71aZYiDkPZo",
-  "tags": [],
+  "tags": [
+    "singer-songwriter.genre",
+    "acoustic-guitar.strings",
+    "fingerpicking.strings",
+    "male-vocals.vocals",
+    "roomy.production",
+    "somber.mood",
+    "backing-vocals.vocals",
+    "fade-out.form",
+    "congas-and-bongos.percussion",
+    "echo.production"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 3,
@@ -15,5 +26,5 @@
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-09-04T00:06:37.899Z"
+  "lastUpdated": "2026-12-06T00:00:02.905Z"
 }

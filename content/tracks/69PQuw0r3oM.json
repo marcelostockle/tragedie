@@ -6,14 +6,24 @@
   ],
   "album": "The Muppet Movie",
   "link": "https://www.youtube.com/watch?v=69PQuw0r3oM",
-  "tags": [],
+  "tags": [
+    "banjo.strings",
+    "male-vocals.vocals",
+    "cross-stick.percussion",
+    "string-section.strings",
+    "waltz.rhythm",
+    "chimes.percussion",
+    "cheerful.mood",
+    "echo.production",
+    "singer-songwriter.genre"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 3,
-    "bass": 2,
+    "bass": 4,
     "mix": 3,
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-09-10T20:44:35.311Z"
+  "lastUpdated": "2026-12-06T00:00:02.905Z"
 }

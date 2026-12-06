@@ -8,7 +8,15 @@
   ],
   "album": "Genshin Impact - Jade Moon Upon a Sea of Clouds (Original Game Soundtrack)",
   "link": "https://www.youtube.com/watch?v=IvMxXeJrq3Y",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "sustained-piano.keys",
+    "roomy.production",
+    "ornamented.performance",
+    "peaceful.mood",
+    "wonder.mood",
+    "solo-instrument.instrumentation"
+  ],
   "ratings": {
     "cadence": 4,
     "richness": 4,
@@ -17,5 +25,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-16T14:00:05.169Z"
+  "lastUpdated": "2026-12-06T00:00:02.905Z"
 }
