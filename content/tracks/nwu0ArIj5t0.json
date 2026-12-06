@@ -6,7 +6,20 @@
   ],
   "album": "goodbye Friday b/w urge to live",
   "link": "https://www.youtube.com/watch?v=nwu0ArIj5t0",
-  "tags": [],
+  "tags": [
+    "envelope-filter.bass",
+    "synth-bass.bass",
+    "fm-synth.synth",
+    "swing.rhythm",
+    "pad.synth",
+    "handclaps.percussion",
+    "electric-piano.keys",
+    "waltz.rhythm",
+    "tempo-change.rhythm",
+    "groovy.mood",
+    "playful.mood",
+    "synth-stab.synth"
+  ],
   "ratings": {
     "richness": 4,
     "cadence": 2,
@@ -15,5 +28,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-15T17:04:36.695Z"
+  "lastUpdated": "2026-12-06T20:40:59.613Z"
 }

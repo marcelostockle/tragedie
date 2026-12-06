@@ -6,7 +6,17 @@
   ],
   "album": "Utopia",
   "link": "https://www.youtube.com/watch?v=ysUhh-JQZRw",
-  "tags": [],
+  "tags": [
+    "world-percussion.percussion",
+    "world-winds.winds",
+    "french-horn.winds",
+    "oppressive.mood",
+    "dark.mood",
+    "female-vocals.vocals",
+    "celesta.keys",
+    "orchestra.instrumentation",
+    "vibraphone.keys"
+  ],
   "ratings": {
     "feeling": 3,
     "mix": 4,
@@ -15,5 +25,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-10-05T04:00:30.153Z"
+  "lastUpdated": "2026-12-06T20:40:59.613Z"
 }

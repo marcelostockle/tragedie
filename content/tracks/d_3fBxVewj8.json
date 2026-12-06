@@ -8,7 +8,23 @@
   ],
   "album": "COWBOY BEBOP - Knockin' on Heaven's Door (Original Motion Picture Soundtrack - Future Blues)",
   "link": "https://www.youtube.com/watch?v=d_3fBxVewj8",
-  "tags": [],
+  "tags": [
+    "electric-piano.keys",
+    "acoustic-guitar.strings",
+    "backing-vocals.vocals",
+    "female-vocals.vocals",
+    "piano.keys",
+    "blues.genre",
+    "electric-guitar.strings",
+    "wide-stereo.production",
+    "dry.production",
+    "aggressive.mood",
+    "hurtful.mood",
+    "passionate.mood",
+    "key-change.harmony",
+    "rock-band.instrumentation",
+    "harsh-vocals.vocals"
+  ],
   "ratings": {
     "richness": 5,
     "bass": 4,
@@ -17,5 +33,5 @@
     "cadence": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-09-13T11:43:54.592Z"
+  "lastUpdated": "2026-12-06T20:40:59.613Z"
 }
