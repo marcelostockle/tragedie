@@ -7,7 +7,25 @@
   ],
   "album": "Sounds at Work!",
   "link": "https://www.youtube.com/watch?v=A_Q0cjw0A74",
-  "tags": [],
+  "tags": [
+    "synthesized-voice.vocals",
+    "synth-stab.synth",
+    "fm-synth.synth",
+    "moving-pan.production",
+    "triangle.percussion",
+    "oppressive.mood",
+    "vocal-samples.vocals",
+    "cynical.mood",
+    "cheerful.mood",
+    "groovy.mood",
+    "drum-machine.percussion",
+    "electronic.genre",
+    "synth-brass.synth",
+    "roll-buildup.form",
+    "electric-piano.keys",
+    "absurd.mood",
+    "environmental-sounds.production"
+  ],
   "ratings": {
     "mix": 5,
     "bass": 5,
@@ -16,5 +34,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-23T20:40:32.422Z"
+  "lastUpdated": "2026-12-07T18:40:23.211Z"
 }
