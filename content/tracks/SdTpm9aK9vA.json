@@ -18,7 +18,8 @@
     "bowed-strings.strings",
     "pop.genre",
     "horn-section.winds",
-    "passionate.mood"
+    "passionate.mood",
+    "tension-and-release.harmony"
   ],
   "ratings": {
     "richness": 4,
@@ -28,5 +29,5 @@
     "bass": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-12-07T18:40:23.211Z"
+  "lastUpdated": "2026-12-07T19:50:40.621Z"
 }

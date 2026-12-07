@@ -18,7 +18,8 @@
     "congas-and-bongos.percussion",
     "echo.production",
     "voice-and-guitar.instrumentation",
-    "trova.genre"
+    "trova.genre",
+    "tension-and-release.harmony"
   ],
   "ratings": {
     "cadence": 5,
@@ -28,5 +29,5 @@
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-12-07T18:31:33.061Z"
+  "lastUpdated": "2026-12-07T19:31:44.508Z"
 }

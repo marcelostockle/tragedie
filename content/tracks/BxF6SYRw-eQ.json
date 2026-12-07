@@ -21,7 +21,8 @@
     "funk.genre",
     "fade-out.form",
     "laid-back.mood",
-    "dreamy.mood"
+    "dreamy.mood",
+    "tension-and-release.harmony"
   ],
   "ratings": {
     "richness": 4,
@@ -31,5 +32,5 @@
     "cadence": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-12-07T18:40:23.211Z"
+  "lastUpdated": "2026-12-07T19:00:32.302Z"
 }
