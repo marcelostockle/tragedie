@@ -1,0 +1,11 @@
+{
+  "id": "extended-technique.performance",
+  "facet": "performance",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "environmental-sounds.production" },
+    { "type": "not-to-be-confused-with", "target": "virtuoso.performance" },
+    { "type": "contrasts", "target": "ornamented.performance" },
+    { "type": "often-with", "target": "improvised-percussion.percussion" }
+  ]
+}
