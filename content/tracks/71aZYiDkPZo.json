@@ -17,7 +17,9 @@
     "fade-out.form",
     "congas-and-bongos.percussion",
     "echo.production",
-    "voice-and-guitar.instrumentation"
+    "voice-and-guitar.instrumentation",
+    "trova.genre",
+    "tension-and-release.harmony"
   ],
   "ratings": {
     "cadence": 5,
@@ -27,5 +29,5 @@
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-12-06T20:14:33.952Z"
+  "lastUpdated": "2026-12-07T19:31:44.508Z"
 }

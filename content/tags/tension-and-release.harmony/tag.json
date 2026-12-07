@@ -1,0 +1,11 @@
+{
+  "id": "tension-and-release.harmony",
+  "facet": "harmony",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "dissonance.harmony" },
+    { "type": "not-to-be-confused-with", "target": "tense.mood" },
+    { "type": "not-to-be-confused-with", "target": "slow-buildup.form" },
+    { "type": "not-to-be-confused-with", "target": "riser-buildup.form" }
+  ]
+}

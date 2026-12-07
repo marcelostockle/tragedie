@@ -6,8 +6,29 @@
   ],
   "album": "The Wings Of Time",
   "link": "https://www.youtube.com/watch?v=fcKr2m2uE8s",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "string-section.strings",
+    "male-vocals.vocals",
+    "backing-vocals.vocals",
+    "rock.genre",
+    "heartfelt.mood",
+    "warm.mood",
+    "rock-band.instrumentation",
+    "electric-guitar.strings",
+    "fade-out.form",
+    "solo.form",
+    "string-quartet.instrumentation",
+    "cello.strings",
+    "vibraphone.keys",
+    "tremolo.production"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 3,
+    "bass": 2,
+    "mix": 3,
+    "feeling": 5
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-06T03:39:55.193Z"
+  "lastUpdated": "2026-12-07T18:40:23.211Z"
 }
