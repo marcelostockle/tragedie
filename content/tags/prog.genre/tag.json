@@ -1,0 +1,13 @@
+{
+  "id": "prog.genre",
+  "facet": "genre",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "rock.genre" },
+    { "type": "often-with", "target": "multi-part.form" },
+    { "type": "often-with", "target": "changing-meter.rhythm" },
+    { "type": "often-with", "target": "odd-meter.rhythm" },
+    { "type": "often-with", "target": "virtuoso.performance" },
+    { "type": "often-with", "target": "mellotron.keys" }
+  ]
+}

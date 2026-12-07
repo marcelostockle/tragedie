@@ -6,8 +6,36 @@
   ],
   "album": "Canvas",
   "link": "https://www.youtube.com/watch?v=PBnyeW6W_xA",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "piano.keys",
+    "female-vocals.vocals",
+    "vinyl-crackle.production",
+    "vocal-samples.vocals",
+    "brushes.percussion",
+    "extended-chords.harmony",
+    "shuffle.rhythm",
+    "sub-bass.bass",
+    "triangle.percussion",
+    "pizzicato.strings",
+    "string-section.strings",
+    "vibraphone.keys",
+    "moving-pan.production",
+    "smoky.mood",
+    "roomy.production",
+    "backing-vocals.vocals",
+    "slap-bass.bass",
+    "pluck.synth",
+    "chimes.percussion",
+    "soul.genre",
+    "pop.genre"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 5,
+    "mix": 5,
+    "feeling": 3,
+    "bass": 5
+  },
   "pinned": true,
-  "lastUpdated": "2026-09-09T17:32:04.082Z"
+  "lastUpdated": "2026-12-06T20:40:59.613Z"
 }

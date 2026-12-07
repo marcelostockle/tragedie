@@ -6,6 +6,10 @@
     {
       "type": "not-to-be-confused-with",
       "target": "metal.genre"
+    },
+    {
+      "type": "not-to-be-confused-with",
+      "target": "prog.genre"
     }
   ]
 }

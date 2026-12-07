@@ -1,0 +1,9 @@
+{
+  "id": "timpani.percussion",
+  "facet": "percussion",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "big-drums.percussion" },
+    { "type": "often-with", "target": "orchestra.instrumentation" }
+  ]
+}
