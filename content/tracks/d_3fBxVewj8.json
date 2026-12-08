@@ -25,7 +25,9 @@
     "rock-band.instrumentation",
     "harsh-vocals.vocals",
     "wah-guitar.strings",
-    "tension-and-release.harmony"
+    "tension-and-release.harmony",
+    "gradual-build.form",
+    "vocal-call-and-response.form"
   ],
   "ratings": {
     "richness": 5,
@@ -35,5 +37,5 @@
     "cadence": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-12-07T19:47:51.847Z"
+  "lastUpdated": "2026-12-08T03:45:43.019Z"
 }
