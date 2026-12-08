@@ -6,7 +6,30 @@
   ],
   "album": "Cuando Los Ángeles Lloran",
   "link": "https://www.youtube.com/watch?v=-JP-A-4iYmg",
-  "tags": [],
+  "tags": [
+    "acoustic-guitar.strings",
+    "cello.strings",
+    "vibrato.production",
+    "clave.percussion",
+    "congas-and-bongos.percussion",
+    "shaker.percussion",
+    "drum-machine.percussion",
+    "male-vocals.vocals",
+    "tambourine.percussion",
+    "moving-pan.production",
+    "rock.genre",
+    "distorted-guitar.strings",
+    "rock-band.instrumentation",
+    "cross-stick.percussion",
+    "synth-strings.synth",
+    "romantic.mood",
+    "melancholic.mood",
+    "tension-and-release.harmony",
+    "passionate.mood",
+    "dry.production",
+    "call-and-response.form",
+    "fade-out.form"
+  ],
   "ratings": {
     "richness": 2,
     "cadence": 4,
@@ -15,5 +38,5 @@
     "feeling": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-11T17:46:35.051Z"
+  "lastUpdated": "2026-12-08T03:33:53.985Z"
 }

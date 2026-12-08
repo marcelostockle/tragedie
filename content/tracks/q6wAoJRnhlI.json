@@ -6,7 +6,16 @@
   ],
   "album": "No es personal",
   "link": "https://www.youtube.com/watch?v=q6wAoJRnhlI",
-  "tags": [],
+  "tags": [
+    "female-vocals.vocals",
+    "electric-guitar.strings",
+    "tremolo.production",
+    "smoky.mood",
+    "melancholic.mood",
+    "blues.genre",
+    "cross-stick.percussion",
+    "backing-vocals.vocals"
+  ],
   "ratings": {
     "cadence": 3,
     "bass": 3,
@@ -15,5 +24,5 @@
     "richness": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-04T18:37:55.468Z"
+  "lastUpdated": "2026-12-08T03:33:53.985Z"
 }

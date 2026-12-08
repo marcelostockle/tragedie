@@ -6,7 +6,25 @@
   ],
   "album": "Extreme",
   "link": "https://www.youtube.com/watch?v=nDWjWfLU2kQ",
-  "tags": [],
+  "tags": [
+    "distorted-guitar.strings",
+    "shredding.strings",
+    "big-drums.percussion",
+    "rock-band.instrumentation",
+    "rock.genre",
+    "shuffle.rhythm",
+    "male-vocals.vocals",
+    "backing-vocals.vocals",
+    "playful.mood",
+    "passionate.mood",
+    "energetic.mood",
+    "choir.vocals",
+    "tapping.strings",
+    "palm-muting.strings",
+    "chromatic.harmony",
+    "solo.form",
+    "power-chords.harmony"
+  ],
   "ratings": {
     "richness": 1,
     "cadence": 4,
@@ -15,5 +33,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-11T20:35:44.469Z"
+  "lastUpdated": "2026-12-08T03:33:53.985Z"
 }

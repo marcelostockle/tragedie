@@ -6,8 +6,33 @@
   ],
   "album": "『沙耶の唄』オリジナルサウンドトラック",
   "link": "https://www.youtube.com/watch?v=t7Re0Nj2FX8",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "electric-piano.keys",
+    "tremolo.production",
+    "drum-machine.percussion",
+    "acoustic-guitar.strings",
+    "reversed-sound.production",
+    "pluck.synth",
+    "somber.mood",
+    "female-vocals.vocals",
+    "pop.genre",
+    "distorted-guitar.strings",
+    "backing-vocals.vocals",
+    "rock.genre",
+    "mellotron.keys",
+    "tambourine.percussion",
+    "solo.form",
+    "passionate.mood",
+    "dramatic.mood",
+    "synth-strings.synth"
+  ],
+  "ratings": {
+    "bass": 1,
+    "richness": 4,
+    "cadence": 3,
+    "feeling": 4,
+    "mix": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-21T20:56:01.317Z"
+  "lastUpdated": "2026-12-08T03:33:53.985Z"
 }
