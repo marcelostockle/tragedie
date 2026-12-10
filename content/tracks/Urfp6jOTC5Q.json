@@ -6,7 +6,21 @@
   ],
   "album": "Smrti",
   "link": "https://www.youtube.com/watch?v=Urfp6jOTC5Q",
-  "tags": [],
+  "tags": [
+    "extended-chords.harmony",
+    "electric-piano.keys",
+    "reverb-heavy.production",
+    "lo-fi.production",
+    "peaceful.mood",
+    "laid-back.mood",
+    "sub-bass.bass",
+    "ornamented.performance",
+    "behind-the-beat.performance",
+    "cross-stick.percussion",
+    "hip-hop.genre",
+    "pad.synth",
+    "music-box.keys"
+  ],
   "ratings": {
     "richness": 4,
     "cadence": 4,
@@ -15,5 +29,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-02T18:56:46.008Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

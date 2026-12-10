@@ -6,8 +6,23 @@
   ],
   "album": "Look Alive!",
   "link": "https://www.youtube.com/watch?v=abqmAXHblGU",
-  "tags": [],
+  "tags": [
+    "horn-section.winds",
+    "electric-piano.keys",
+    "electric-guitar.strings",
+    "pluck.synth",
+    "male-vocals.vocals",
+    "echo.production",
+    "pitch-drift.production",
+    "cynical.mood",
+    "cheerful.mood",
+    "oppressive.mood",
+    "distorted-guitar.strings",
+    "pop.genre",
+    "rock.genre",
+    "synth-bass.bass"
+  ],
   "ratings": {},
   "pinned": true,
-  "lastUpdated": "2026-08-11T21:57:09.973Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

@@ -7,7 +7,21 @@
   ],
   "album": "EVO EVO",
   "link": "https://www.youtube.com/watch?v=B_kxIopA7Fk",
-  "tags": [],
+  "tags": [
+    "sidechain-compression.production",
+    "vocoder.vocals",
+    "handclaps.percussion",
+    "electric-guitar.strings",
+    "bleeps.synth",
+    "fm-synth.synth",
+    "cheerful.mood",
+    "tender.mood",
+    "pad.synth",
+    "electronic.genre",
+    "pop.genre",
+    "laid-back.mood",
+    "wah-guitar.strings"
+  ],
   "ratings": {
     "bass": 3,
     "mix": 5,
@@ -16,5 +30,5 @@
     "cadence": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-09-30T20:06:31.995Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

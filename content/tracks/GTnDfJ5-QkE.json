@@ -6,7 +6,22 @@
   ],
   "album": "Soft Animals EP",
   "link": "https://www.youtube.com/watch?v=GTnDfJ5-QkE",
-  "tags": [],
+  "tags": [
+    "distorted-guitar.strings",
+    "congas-and-bongos.percussion",
+    "finger-snaps.percussion",
+    "four-on-the-floor.rhythm",
+    "female-vocals.vocals",
+    "vocoder.vocals",
+    "tambourine.percussion",
+    "loop-based.form",
+    "reverb-heavy.production",
+    "synth-bass.bass",
+    "drum-machine.percussion",
+    "electronic.genre",
+    "dance.mood",
+    "vocal-samples.vocals"
+  ],
   "ratings": {
     "bass": 1,
     "mix": 2,
@@ -15,5 +30,5 @@
     "cadence": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-10-14T18:00:55.603Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

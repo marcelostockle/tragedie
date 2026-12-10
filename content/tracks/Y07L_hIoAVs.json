@@ -6,7 +6,19 @@
   ],
   "album": "Symphony for the Old World",
   "link": "https://www.youtube.com/watch?v=Y07L_hIoAVs",
-  "tags": [],
+  "tags": [
+    "bowed-strings.strings",
+    "acoustic-guitar.strings",
+    "somber.mood",
+    "folk-ensemble.instrumentation",
+    "female-vocals.vocals",
+    "roomy.production",
+    "folk.genre",
+    "flute.winds",
+    "bagpipes.winds",
+    "counterpoint.harmony",
+    "gradual-build.form"
+  ],
   "ratings": {
     "richness": 3,
     "cadence": 4,
@@ -15,5 +27,5 @@
     "feeling": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-04T19:18:42.435Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

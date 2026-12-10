@@ -6,7 +6,25 @@
   ],
   "album": "Blue Archive 4th Anniversary",
   "link": "https://www.youtube.com/watch?v=EHNC-MIW3Mw",
-  "tags": [],
+  "tags": [
+    "bells.percussion",
+    "fm-synth.synth",
+    "riser-buildup.form",
+    "piano.keys",
+    "cheerful.mood",
+    "festive.mood",
+    "groovy.mood",
+    "synth-bass.bass",
+    "horn-section.winds",
+    "synth-stab.synth",
+    "muffled.production",
+    "upright-bass.bass",
+    "chimes.percussion",
+    "scratching.synth",
+    "articulation-contrast.rhythm",
+    "marimba.keys",
+    "playful.mood"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 3,
@@ -15,5 +33,5 @@
     "feeling": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-06T00:46:49.871Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

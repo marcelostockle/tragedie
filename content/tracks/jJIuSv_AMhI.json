@@ -7,8 +7,29 @@
   ],
   "album": "QUIZ",
   "link": "https://www.youtube.com/watch?v=jJIuSv_AMhI",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "electric-guitar.strings",
+    "reverb-heavy.production",
+    "pad.synth",
+    "drum-machine.percussion",
+    "hammond-organ.keys",
+    "male-vocals.vocals",
+    "synth-bass.bass",
+    "backing-vocals.vocals",
+    "electric-piano.keys",
+    "moving-pan.production",
+    "dreamy.mood",
+    "laid-back.mood",
+    "swagger.mood",
+    "fm-synth.synth"
+  ],
+  "ratings": {
+    "richness": 4,
+    "cadence": 5,
+    "bass": 5,
+    "mix": 4,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-13T17:00:12.819Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

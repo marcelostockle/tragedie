@@ -6,8 +6,25 @@
   ],
   "album": "Dropsy",
   "link": "https://www.youtube.com/watch?v=cXE2oGITRAs",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "saxophone.winds",
+    "brushes.percussion",
+    "electric-guitar.strings",
+    "reverb-heavy.production",
+    "electric-piano.keys",
+    "morose.mood",
+    "warm.mood",
+    "compound-meter.rhythm",
+    "upright-bass.bass",
+    "tambourine.percussion"
+  ],
+  "ratings": {
+    "richness": 4,
+    "cadence": 4,
+    "bass": 4,
+    "mix": 3,
+    "feeling": 5
+  },
   "pinned": true,
-  "lastUpdated": "2026-08-12T20:58:33.030Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

@@ -6,8 +6,32 @@
   ],
   "album": "Lateralus",
   "link": "https://www.youtube.com/watch?v=tuw1ziytBDk",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "drone.harmony",
+    "power-chords.harmony",
+    "rock.genre",
+    "prog.genre",
+    "distorted-guitar.strings",
+    "male-vocals.vocals",
+    "backing-vocals.vocals",
+    "odd-meter.rhythm",
+    "harsh-vocals.vocals",
+    "aggressive.mood",
+    "dissonance.harmony",
+    "somber.mood",
+    "palm-muting.strings",
+    "rock-band.instrumentation",
+    "changing-meter.rhythm",
+    "double-bass-drumming.percussion",
+    "multi-part.form"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 1,
+    "bass": 4,
+    "mix": 2,
+    "feeling": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-09-05T01:48:23.413Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

@@ -7,7 +7,30 @@
   ],
   "album": "25時、ナイトコードで。 SEKAI ALBUM vol.2",
   "link": "https://www.youtube.com/watch?v=Pthx5r8bNa8",
-  "tags": [],
+  "tags": [
+    "whisper.vocals",
+    "vocal-group.vocals",
+    "female-vocals.vocals",
+    "synthesized-voice.vocals",
+    "piano.keys",
+    "dissonance.harmony",
+    "cynical.mood",
+    "dark.mood",
+    "vibraphone.keys",
+    "linear-pattern.rhythm",
+    "drum-machine.percussion",
+    "handclaps.percussion",
+    "echo.production",
+    "accordion.keys",
+    "roomy.production",
+    "waltz.rhythm",
+    "dramatic.mood",
+    "pizzicato.strings",
+    "sidechain-compression.production",
+    "tension-and-release.harmony",
+    "descending-bass-line.harmony",
+    "pop.genre"
+  ],
   "ratings": {
     "feeling": 3,
     "mix": 5,
@@ -16,5 +39,5 @@
     "cadence": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-09-09T13:36:09.649Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

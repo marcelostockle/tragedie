@@ -10,7 +10,24 @@
   ],
   "album": "Aria",
   "link": "https://www.youtube.com/watch?v=1_4sneGIJwE",
-  "tags": [],
+  "tags": [
+    "flute.winds",
+    "string-section.strings",
+    "piano.keys",
+    "french-horn.winds",
+    "pizzicato.strings",
+    "saxophone.winds",
+    "double-reeds.winds",
+    "clarinet.winds",
+    "upright-bass.bass",
+    "classical.genre",
+    "orchestra.instrumentation",
+    "waltz.rhythm",
+    "swing.rhythm",
+    "jazz.genre",
+    "tender.mood",
+    "laid-back.mood"
+  ],
   "ratings": {
     "bass": 3,
     "richness": 4,
@@ -19,5 +36,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-09-29T14:29:11.029Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

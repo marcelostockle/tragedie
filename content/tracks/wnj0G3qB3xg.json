@@ -6,8 +6,21 @@
   ],
   "album": "first draft",
   "link": "https://www.youtube.com/watch?v=wnj0G3qB3xg",
-  "tags": [],
+  "tags": [
+    "glockenspiel.keys",
+    "pad.synth",
+    "electric-guitar.strings",
+    "female-vocals.vocals",
+    "reverb-heavy.production",
+    "linear-pattern.rhythm",
+    "slap-bass.bass",
+    "pop.genre",
+    "dreamy.mood",
+    "warm.mood",
+    "introspective.mood",
+    "echo.production"
+  ],
   "ratings": {},
   "pinned": false,
-  "lastUpdated": "2026-08-19T20:57:08.575Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }
