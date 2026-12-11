@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { Hono, type Context } from "hono";
 import { z } from "zod";
 import {
+  Artist,
   checkContent,
   cleanLink,
   type Content,
@@ -10,6 +11,7 @@ import {
   loadContent,
   LOCALES,
   localized,
+  serializeArtist,
   serializeProse,
   serializeTrack,
   TagFile,
@@ -33,9 +35,14 @@ const TagPayload = z.object({ file: TagFile, prose: localized(TagProse) });
 export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) {
   const app = new Hono();
 
-  /** Tags that use a track as an example: they stop it being deleted or archived. */
-  const exampleOf = (content: Content, trackId: string) =>
-    content.tags.filter((t) => t.file.examples.some((e) => e.trackId === trackId)).map((t) => t.file.id);
+  /**
+   * Tags that use a track as an example and artist hubs that list it: they stop it being
+   * deleted or archived, since the entry would be left pointing at nothing.
+   */
+  const exampleOf = (content: Content, trackId: string) => [
+    ...content.tags.filter((t) => t.file.examples.some((e) => e.trackId === trackId)).map((t) => t.file.id),
+    ...content.artists.filter((a) => a.tracks.some((x) => x.trackId === trackId)).map((a) => `artist ${a.id}`),
+  ];
 
   // Reading ~1.3k files takes about a second, so keep the last load in memory. A page load
   // (GET /api/content) always re-reads from disk, picking up edits made outside the admin;
@@ -144,7 +151,7 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
     // The tag, not the track, carries this validation issue, so it must be caught here.
     const usedBy = track.archived ? exampleOf(content, track.id) : [];
     if (usedBy.length) {
-      return c.json({ errors: [`track is an example of ${usedBy.join(", ")}: remove it there before archiving`] }, 409);
+      return c.json({ errors: [`track is used by ${usedBy.join(", ")}: remove it there before archiving`] }, 409);
     }
     const next = { ...content, tracks: content.tracks.map((t) => (t.id === track.id ? track : t)) };
     const file = `tracks/${stem}.json`;
@@ -170,7 +177,7 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
     // A tag example pointing at a deleted track would leave the content invalid.
     const usedBy = exampleOf(content, id);
     if (usedBy.length) {
-      return c.json({ errors: [`track is an example of ${usedBy.join(", ")}: remove it there first`] }, 409);
+      return c.json({ errors: [`track is used by ${usedBy.join(", ")}: remove it there first`] }, 409);
     }
 
     rmSync(join(contentRoot, "tracks", `${stem}.json`), { force: true });
@@ -214,6 +221,49 @@ export function createApp(contentRoot: string, fetchImpl: typeof fetch = fetch) 
     cache = { ...content, tags };
     return c.json(loaded);
   };
+
+  const saveArtist = async (c: Context, mode: "create" | "update") => {
+    const body = (await c.req.json().catch(() => null)) as unknown;
+    const parsed = Artist.safeParse(body);
+    if (!parsed.success) {
+      return c.json({ errors: parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`) }, 400);
+    }
+    const artist = parsed.data;
+    if (mode === "update" && artist.id !== c.req.param("id")) {
+      return c.json({ errors: ["artist id cannot be changed"] }, 400);
+    }
+
+    const content = current();
+    const exists = content.artists.some((a) => a.id === artist.id);
+    if (mode === "create" && exists) return c.json({ errors: [`artist already exists: ${artist.id}`] }, 409);
+    if (mode === "update" && !exists) return c.json({ errors: ["artist does not exist"] }, 404);
+
+    const artists = exists
+      ? content.artists.map((a) => (a.id === artist.id ? artist : a))
+      : [...content.artists, artist];
+    const file = `artists/${artist.id}.json`;
+    const errors = checkContent({ ...content, artists })
+      .filter((i) => i.file === file)
+      .map((i) => i.message);
+    if (errors.length) return c.json({ errors }, 422);
+
+    writeAtomic(join(contentRoot, file), serializeArtist(artist));
+    cache = { ...content, artists };
+    return c.json(artist, mode === "create" ? 201 : 200);
+  };
+
+  app.post("/api/artists", (c) => saveArtist(c, "create"));
+  app.put("/api/artists/:id", (c) => saveArtist(c, "update"));
+
+  app.delete("/api/artists/:id", (c) => {
+    const id = c.req.param("id");
+    const content = current();
+    // The id becomes a file name, so only ids that exist are accepted.
+    if (!content.artists.some((a) => a.id === id)) return c.json({ errors: ["artist does not exist"] }, 404);
+    rmSync(join(contentRoot, "artists", `${id}.json`), { force: true });
+    cache = { ...content, artists: content.artists.filter((a) => a.id !== id) };
+    return c.json({ id });
+  });
 
   app.post("/api/tags", (c) => saveTag(c, "create"));
   app.put("/api/tags/:id", (c) => saveTag(c, "update"));
