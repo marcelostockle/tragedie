@@ -6,7 +6,13 @@
   ],
   "album": "Gymnopédies",
   "link": "https://www.youtube.com/watch?v=dqQ_QAcHgM8",
-  "tags": [],
+  "tags": [
+    "solo-instrument.instrumentation",
+    "introspective.mood",
+    "peaceful.mood",
+    "compound-meter.rhythm",
+    "piano.keys"
+  ],
   "ratings": {
     "cadence": 5,
     "feeling": 5,
@@ -15,5 +21,5 @@
     "richness": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-10-06T14:07:20.845Z"
+  "lastUpdated": "2026-12-11T13:58:53.774Z"
 }

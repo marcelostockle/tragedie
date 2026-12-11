@@ -6,8 +6,19 @@
   ],
   "album": "Lumi",
   "link": "https://www.youtube.com/watch?v=uHw4kUaFRZ0",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "felt-piano.keys",
+    "roomy.production",
+    "peaceful.mood",
+    "solo-instrument.instrumentation"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 3,
+    "bass": 1,
+    "mix": 2,
+    "feeling": 4
+  },
   "pinned": true,
-  "lastUpdated": "2026-08-10T21:15:15.197Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

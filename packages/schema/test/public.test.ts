@@ -3,6 +3,7 @@ import type { Content } from "../src/content.js";
 import { buildPublicData } from "../src/public.js";
 
 const content: Content = {
+  artists: [],
   facets: [{ id: "mood", name: { en: "Mood", es: "Ánimo" }, definition: { en: "Feel." } }],
   dimensions: [{ id: "bass", name: { en: "Bass" }, definition: { en: "Low end." } }],
   tracks: [

@@ -1,3 +1,4 @@
+import { normalizeName } from "./artist.js";
 import { loadContent, type Content, type Issue } from "./content.js";
 import { SOURCE_LOCALE } from "./locale.js";
 import { trackStem } from "./url.js";
@@ -30,6 +31,20 @@ export function checkContent(c: Content): Issue[] {
     for (const tag of t.tags) if (!tagIds.has(tag)) add(f, `unknown tag: ${tag}`);
     for (const dim of Object.keys(t.ratings))
       if (!dimIds.has(dim)) add(f, `rating on unknown dimension: ${dim}`);
+  }
+
+  for (const id of dupes(c.artists, (a) => a.id)) add("artists", `duplicate artist id: ${id}`);
+  const hubNames = new Map<string, string>();
+  for (const a of c.artists) {
+    const f = `artists/${a.id}.json`;
+    for (const t of a.tracks)
+      if (!trackIds.has(t.trackId)) add(f, `listed track not found: ${t.trackId}`);
+      else if (archivedIds.has(t.trackId)) add(f, `listed track is archived: ${t.trackId}`);
+    // Two hubs for one name would make "co-featured" links ambiguous.
+    const key = normalizeName(a.name);
+    const clash = hubNames.get(key);
+    if (clash) add(f, `name "${a.name}" is already the name of artist ${clash}`);
+    else hubNames.set(key, a.id);
   }
 
   const names = new Map<string, string>();

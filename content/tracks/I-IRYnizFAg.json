@@ -6,7 +6,19 @@
   ],
   "album": "Multiplicity",
   "link": "https://www.youtube.com/watch?v=I-IRYnizFAg",
-  "tags": [],
+  "tags": [
+    "marimba.keys",
+    "cross-stick.percussion",
+    "soprano-sax.winds",
+    "electric-piano.keys",
+    "shuffle.rhythm",
+    "fretless-bass.bass",
+    "dry.production",
+    "absorbing.mood",
+    "groovy.mood",
+    "drum-solo.form",
+    "through-composed.form"
+  ],
   "ratings": {
     "cadence": 3,
     "richness": 5,
@@ -14,6 +26,6 @@
     "feeling": 2,
     "bass": 3
   },
-  "pinned": false,
-  "lastUpdated": "2026-08-24T03:14:56.846Z"
+  "pinned": true,
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

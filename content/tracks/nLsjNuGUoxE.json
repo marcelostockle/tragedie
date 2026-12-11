@@ -6,7 +6,13 @@
   ],
   "album": "Now He Sings, Now He Sobs",
   "link": "https://www.youtube.com/watch?v=nLsjNuGUoxE",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "upright-bass.bass",
+    "jazz.genre",
+    "swing.rhythm",
+    "absorbing.mood"
+  ],
   "ratings": {
     "bass": 5,
     "richness": 5,
@@ -15,5 +21,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-08-28T17:54:08.769Z"
+  "lastUpdated": "2026-12-11T13:58:53.774Z"
 }

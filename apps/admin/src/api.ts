@@ -1,5 +1,5 @@
 import type { Content, Issue, LoadedTag } from "@tragedie/schema";
-import { trackStem, type Track } from "@tragedie/schema/browser";
+import { trackStem, type Artist, type Track } from "@tragedie/schema/browser";
 
 export type Loaded = Content & { issues: Issue[] };
 export type { LoadedTag };
@@ -82,3 +82,7 @@ export interface TagPayload {
 export const createTag = (p: TagPayload) => send<LoadedTag>("POST", "/api/tags", p);
 export const updateTag = (p: TagPayload) =>
   send<LoadedTag>("PUT", `/api/tags/${p.file.id}`, p);
+
+export const createArtist = (a: Artist) => send<Artist>("POST", "/api/artists", a);
+export const updateArtist = (a: Artist) => send<Artist>("PUT", `/api/artists/${a.id}`, a);
+export const deleteArtist = (id: string) => send<{ id: string }>("DELETE", `/api/artists/${id}`, undefined);

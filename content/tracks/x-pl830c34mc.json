@@ -8,8 +8,24 @@
   ],
   "album": "The Trio",
   "link": "https://www.youtube.com/watch?v=qL20Wn5Zjuc",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "piano.keys",
+    "virtuoso.performance",
+    "upright-bass.bass",
+    "jazz.genre",
+    "piano-trio.instrumentation",
+    "extended-chords.harmony",
+    "absorbing.mood",
+    "improvisational.performance",
+    "live-recording.production"
+  ],
+  "ratings": {
+    "richness": 5,
+    "cadence": 3,
+    "bass": 2,
+    "mix": 2,
+    "feeling": 1
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-06T03:22:49.805Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

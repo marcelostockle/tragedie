@@ -6,7 +6,33 @@
   ],
   "album": "Eye In The Sky",
   "link": "https://www.youtube.com/watch?v=FDlDKvidYbk",
-  "tags": [],
-  "ratings": {},
-  "pinned": false
+  "tags": [
+    "double-reeds.winds",
+    "string-section.strings",
+    "piano.keys",
+    "male-vocals.vocals",
+    "pipe-organ.keys",
+    "tambourine.percussion",
+    "orchestra.instrumentation",
+    "rock-band.instrumentation",
+    "french-horn.winds",
+    "electric-piano.keys",
+    "cross-stick.percussion",
+    "somber.mood",
+    "introspective.mood",
+    "rock.genre",
+    "saxophone.winds",
+    "roomy.production",
+    "fade-out.form",
+    "gradual-build.form"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 3,
+    "bass": 2,
+    "mix": 2,
+    "feeling": 4
+  },
+  "pinned": false,
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

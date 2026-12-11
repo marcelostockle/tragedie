@@ -9,7 +9,7 @@ interface Props {
   title: string;
   description?: string;
   /** Which nav entry is current. */
-  section?: "library" | "tags";
+  section?: "library" | "tags" | "artists";
 }
 
 const { locale, title, description, section } = Astro.props;
@@ -37,6 +37,7 @@ const pathname = Astro.url.pathname;
         <nav aria-label="Main">
           <a href={localePath(locale)} aria-current={section === "library" ? "page" : undefined}>{t.nav.library}</a>
           <a href={localePath(locale, "tags")} aria-current={section === "tags" ? "page" : undefined}>{t.nav.tags}</a>
+          <a href={localePath(locale, "artists")} aria-current={section === "artists" ? "page" : undefined}>{t.nav.artists}</a>
         </nav>
         <nav class="langs" aria-label={t.nav.language}>
           {

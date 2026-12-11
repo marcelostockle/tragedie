@@ -6,7 +6,18 @@
   ],
   "album": "My one and only thrill",
   "link": "https://www.youtube.com/watch?v=PRkuRF0hmpI",
-  "tags": [],
+  "tags": [
+    "bossa-nova.genre",
+    "timbales.percussion",
+    "female-vocals.vocals",
+    "saxophone.winds",
+    "trombone.winds",
+    "smoky.mood",
+    "sensual.mood",
+    "clave.rhythm",
+    "dry.production",
+    "walking-bass.bass"
+  ],
   "ratings": {
     "bass": 5,
     "richness": 4,
@@ -15,5 +26,5 @@
     "feeling": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-09-23T20:44:12.928Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

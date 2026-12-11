@@ -20,3 +20,4 @@ export const TrackId = z
 export const TagId = SlugId;
 export const FacetId = SlugId;
 export const DimensionId = SlugId;
+export const ArtistId = SlugId;

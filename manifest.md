@@ -278,8 +278,8 @@ From `res-mantra/tracks.json`, carry over only:
 ## 11. Explicitly not carried over
 
 - The whole Mandarin lookup app and progress tracker.
-- **Artist Hubs** (`artists.json`): out of scope, decided. It's easy to layer on top of the
-  track data later, so don't design for it now.
+- **Artist Hubs** as they were in the old repo (`artists.json`). They came back in a new form:
+  see §14.
 - **Old tags and taggings** (§10).
 - The dormant embedding/metric-learning subproject (`judgments.jsonl`, `embeddings/`,
   `scripts/train_embedding.py`, `pca.js`, Label/Explore/Methodology tabs). Discontinued.
@@ -329,6 +329,35 @@ From `res-mantra/tracks.json`, carry over only:
    fallback for small screens. It only becomes useful once tracks are tagged. This reverses
    the earlier "no conceptual-map visualization" call (§5), which was about the curated
    `related` edges, so confirm before building.
+
+## 14. Artist hubs
+
+An **Artists** tab on the public site: one page per artist, made by hand.
+
+- **Manual.** A hub exists because the owner made it, never as a by-product of the library.
+  One file per hub: `content/artists/<id>.json`, with a slug id (`shoji-meguro`).
+- **Also known as.** `aka` is a list of `{name, kind}`, where kind is `name` (another name or
+  script), `pseudonym` or `transliteration`.
+- **Listed tracks.** `tracks` is a list of `{trackId, role?}`, chosen by hand. `role` is free
+  text ("composer", "vocals"...). There is no credits data to derive it from, so it is only
+  ever what the owner typed; the page shows it when present. Whether roles become a fixed
+  vocabulary is **[DECIDE]**, once enough hubs show what is typed.
+- **Name search (admin only).** While editing a hub, `suggestTracks` (in `packages/schema`)
+  proposes unlisted tracks: a *credit* when a credited artist equals one of the hub's names
+  (case, accents and punctuation ignored), a *mention* when a name appears whole inside a
+  credit or the title. It only suggests. Nothing is listed until the owner adds it. The
+  admin also lists credited names that no hub answers to yet, most tracks first, to pick the
+  next hub from.
+- **Profile (computed, never stored).** From the listed tracks: tags grouped by facet with
+  counts, mean rating per dimension (a dimension nobody rated is left out, not averaged in
+  as 0), co-featured artists (other credits on those tracks; a name that belongs to another
+  hub links to it), and the roles in use. Code: `apps/site/src/lib/artist.ts`.
+- **Validation.** Listed tracks must exist and must not be archived (so the admin refuses to
+  delete or archive a listed track, as it does for tag examples); names inside a hub are
+  unique; two hubs cannot share a primary name.
+- **Not translated.** Names are data, like track metadata. Only the page's interface text is.
+- **Not built yet.** Linking from a library track to its artist's hub, a hub-aware search in
+  the library, and per-role breakdowns.
 
 ## 13. Open decisions, in one place
 

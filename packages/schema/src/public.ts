@@ -1,3 +1,4 @@
+import type { ArtistAlias, ArtistTrack } from "./artist.js";
 import type { Content } from "./content.js";
 import { LOCALES, pick, SOURCE_LOCALE, type Locale } from "./locale.js";
 import type { TagFile } from "./tag.js";
@@ -59,8 +60,18 @@ export interface PublicDictionary {
   tags: PublicTag[];
 }
 
+/** An artist hub. Names are data, not copy, so there is one list for every locale. */
+export interface PublicArtist {
+  id: string;
+  name: string;
+  aka: ArtistAlias[];
+  /** Only tracks that are still public, in the owner's order. */
+  tracks: ArtistTrack[];
+}
+
 export interface PublicData {
   tracks: PublicTrack[];
+  artists: PublicArtist[];
   dictionaries: Record<Locale, PublicDictionary>;
 }
 
@@ -126,5 +137,15 @@ export function buildPublicData(content: Content): PublicData {
     }),
   ) as Record<Locale, PublicDictionary>;
 
-  return { tracks, dictionaries };
+  const liveIds = new Set(live.map((t) => t.id));
+  const artists: PublicArtist[] = content.artists
+    .map((a) => ({
+      id: a.id,
+      name: a.name,
+      aka: a.aka,
+      tracks: a.tracks.filter((t) => liveIds.has(t.trackId)),
+    }))
+    .sort((a, b) => a.id.localeCompare(b.id));
+
+  return { tracks, artists, dictionaries };
 }

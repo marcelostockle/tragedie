@@ -7,8 +7,30 @@
   ],
   "album": "VoizNoiz 3: Urban Jazz Escapes",
   "link": "https://www.youtube.com/watch?v=8chK05jAxmw",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "extended-technique.performance",
+    "vocal-samples.vocals",
+    "timbales.percussion",
+    "sampling.production",
+    "absorbing.mood",
+    "trumpet.winds",
+    "filter-sweep.production",
+    "hammond-organ.keys",
+    "electronic.genre",
+    "latin-feel.rhythm",
+    "cynical.mood",
+    "electric-piano.keys",
+    "tremolo.production",
+    "fade-out.form",
+    "afro-cuban.genre"
+  ],
+  "ratings": {
+    "cadence": 2,
+    "richness": 3,
+    "bass": 3,
+    "mix": 4,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-23T03:09:14.835Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

@@ -24,7 +24,8 @@
     "dreamy.mood",
     "melancholic.mood",
     "harp.strings",
-    "electronic.genre"
+    "electronic.genre",
+    "slow-buildup.form"
   ],
   "ratings": {
     "mix": 5,
@@ -34,5 +35,5 @@
     "bass": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-12-02T18:24:14.712Z"
+  "lastUpdated": "2026-12-08T03:54:00.029Z"
 }

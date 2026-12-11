@@ -2,10 +2,11 @@
   import type { Track } from "@tragedie/schema/browser";
   import { deleteTrack, findLink, loadAll, saveTrack, type FoundLink, type Loaded } from "./api";
   import AddTrack from "./AddTrack.svelte";
+  import ArtistsView from "./ArtistsView.svelte";
   import TagsView from "./TagsView.svelte";
   import TrackEditor from "./TrackEditor.svelte";
 
-  let view = $state<"tracks" | "tags">("tracks");
+  let view = $state<"tracks" | "tags" | "artists">("tracks");
 
   let data = $state<Loaded | null>(null);
   let error = $state("");
@@ -130,9 +131,12 @@
   <nav>
     <button class:active={view === "tracks"} onclick={() => (view = "tracks")}>Tracks <small>{data.tracks.length}</small></button>
     <button class:active={view === "tags"} onclick={() => (view = "tags")}>Tags <small>{data.tags.length}</small></button>
+    <button class:active={view === "artists"} onclick={() => (view = "artists")}>Artists <small>{data.artists.length}</small></button>
   </nav>
   {#if view === "tags"}
     <TagsView {data} />
+  {:else if view === "artists"}
+    <ArtistsView {data} />
   {:else}
   <div class="layout">
     <aside>

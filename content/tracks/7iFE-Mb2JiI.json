@@ -6,7 +6,27 @@
   ],
   "album": "Xanadu - Original Motion Picture Soundtrack",
   "link": "https://www.youtube.com/watch?v=7iFE-Mb2JiI",
-  "tags": [],
+  "tags": [
+    "pop.genre",
+    "vocal-harmonies.vocals",
+    "male-vocals.vocals",
+    "electric-piano.keys",
+    "tension-and-release.harmony",
+    "pluck.synth",
+    "backing-vocals.vocals",
+    "rock.genre",
+    "fm-synth.synth",
+    "string-section.strings",
+    "dance.mood",
+    "handclaps.percussion",
+    "piano.keys",
+    "pizzicato.strings",
+    "vocoder.vocals",
+    "synth-brass.synth",
+    "passionate.mood",
+    "slap-bass.bass",
+    "environmental-sounds.production"
+  ],
   "ratings": {
     "richness": 4,
     "bass": 5,
@@ -15,5 +35,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-08-24T02:22:11.642Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

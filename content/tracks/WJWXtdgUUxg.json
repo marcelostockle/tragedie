@@ -6,7 +6,24 @@
   ],
   "album": "Hyper Light Drifter (Original Game Soundtrack)",
   "link": "https://www.youtube.com/watch?v=WJWXtdgUUxg",
-  "tags": [],
+  "tags": [
+    "clave.percussion",
+    "fm-synth.synth",
+    "pad.synth",
+    "bells.percussion",
+    "free-time.rhythm",
+    "slow-buildup.form",
+    "dark.mood",
+    "oppressive.mood",
+    "echo.production",
+    "big-drums.percussion",
+    "synth-bass.bass",
+    "fade-out.form",
+    "peaceful.mood",
+    "tense.mood",
+    "eerie.mood",
+    "electronic.genre"
+  ],
   "ratings": {
     "richness": 4,
     "bass": 4,
@@ -15,5 +32,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-14T18:23:57.870Z"
+  "lastUpdated": "2026-12-11T13:58:53.774Z"
 }

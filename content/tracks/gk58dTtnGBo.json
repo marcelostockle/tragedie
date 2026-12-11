@@ -6,7 +6,21 @@
   ],
   "album": "Hissing Fauna, Are You The Destroyer?",
   "link": "https://www.youtube.com/watch?v=gk58dTtnGBo",
-  "tags": [],
+  "tags": [
+    "electric-guitar.strings",
+    "male-vocals.vocals",
+    "cynical.mood",
+    "introspective.mood",
+    "distorted-bass.bass",
+    "distorted-guitar.strings",
+    "rock-band.instrumentation",
+    "fade-out.form",
+    "echo.production",
+    "breakbeat.rhythm",
+    "piano.keys",
+    "power-chords.harmony",
+    "tremolo.production"
+  ],
   "ratings": {
     "richness": 3,
     "cadence": 3,
@@ -15,5 +29,5 @@
     "feeling": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-09-01T03:59:25.115Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

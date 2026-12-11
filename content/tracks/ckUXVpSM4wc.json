@@ -7,7 +7,20 @@
   ],
   "album": "Poptimism (Side A)",
   "link": "https://www.youtube.com/watch?v=ckUXVpSM4wc",
-  "tags": [],
+  "tags": [
+    "electric-piano.keys",
+    "sub-bass.bass",
+    "vocoder.vocals",
+    "breakbeat.rhythm",
+    "vocal-samples.vocals",
+    "electronic.genre",
+    "pop.genre",
+    "swagger.mood",
+    "absorbing.mood",
+    "reverb-heavy.production",
+    "synth-stab.synth",
+    "drum-machine.percussion"
+  ],
   "ratings": {
     "cadence": 2,
     "richness": 3,
@@ -16,5 +29,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-02T21:28:18.379Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

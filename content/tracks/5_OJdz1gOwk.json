@@ -7,7 +7,26 @@
   ],
   "album": "Upojenie",
   "link": "https://www.youtube.com/watch?v=5_OJdz1gOwk",
-  "tags": [],
+  "tags": [
+    "flute.winds",
+    "female-vocals.vocals",
+    "wordless-vocals.vocals",
+    "pad.synth",
+    "chimes.percussion",
+    "backing-vocals.vocals",
+    "vocal-harmonies.vocals",
+    "electric-guitar.strings",
+    "gradual-build.form",
+    "vocal-samples.vocals",
+    "solo.form",
+    "echo.production",
+    "triangle.percussion",
+    "tension-and-release.harmony",
+    "electronic.genre",
+    "electric-piano.keys",
+    "introspective.mood",
+    "somber.mood"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 4,
@@ -16,5 +35,5 @@
     "richness": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-08-24T13:30:36.169Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

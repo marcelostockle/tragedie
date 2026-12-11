@@ -6,8 +6,29 @@
   ],
   "album": "The Dark Side of the Moon",
   "link": "https://www.youtube.com/watch?v=mPGv8L3a_sY",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "slide-guitar.strings",
+    "piano.keys",
+    "vocal-samples.vocals",
+    "wordless-vocals.vocals",
+    "female-vocals.vocals",
+    "slow-buildup.form",
+    "rock.genre",
+    "pipe-organ.keys",
+    "belting.vocals",
+    "vibrato.production",
+    "tempestuous.mood",
+    "passionate.mood",
+    "peaceful.mood",
+    "extended-chords.harmony"
+  ],
+  "ratings": {
+    "bass": 5,
+    "richness": 4,
+    "cadence": 5,
+    "mix": 4,
+    "feeling": 5
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-13T19:24:54.472Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

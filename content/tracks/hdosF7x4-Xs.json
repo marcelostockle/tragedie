@@ -6,8 +6,28 @@
   ],
   "album": "Up and Away",
   "link": "https://www.youtube.com/watch?v=hdosF7x4-Xs",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "electric-piano.keys",
+    "electric-guitar.strings",
+    "lo-fi.production",
+    "backing-vocals.vocals",
+    "male-vocals.vocals",
+    "handclaps.percussion",
+    "rock.genre",
+    "hammond-organ.keys",
+    "tambourine.percussion",
+    "reverb-heavy.production",
+    "groovy.mood",
+    "linear-pattern.rhythm",
+    "festive.mood"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 2,
+    "bass": 3,
+    "mix": 2,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-28T15:21:15.651Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

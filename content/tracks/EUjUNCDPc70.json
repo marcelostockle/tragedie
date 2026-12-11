@@ -6,7 +6,19 @@
   ],
   "album": "EURO-COUNTRY",
   "link": "https://www.youtube.com/watch?v=EUjUNCDPc70",
-  "tags": [],
+  "tags": [
+    "female-vocals.vocals",
+    "acoustic-guitar.strings",
+    "piano.keys",
+    "passionate.mood",
+    "country.genre",
+    "slide-guitar.strings",
+    "tambourine.percussion",
+    "backing-vocals.vocals",
+    "roomy.production",
+    "pop.genre",
+    "heartfelt.mood"
+  ],
   "ratings": {
     "bass": 2,
     "mix": 2,
@@ -15,5 +27,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-10-14T12:28:35.744Z"
+  "lastUpdated": "2026-12-11T13:58:53.774Z"
 }

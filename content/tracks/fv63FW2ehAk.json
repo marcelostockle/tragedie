@@ -18,7 +18,8 @@
     "dance.mood",
     "somber.mood",
     "energetic.mood",
-    "electric-guitar.strings"
+    "electric-guitar.strings",
+    "vocal-harmonies.vocals"
   ],
   "ratings": {
     "mix": 4,
@@ -28,5 +29,5 @@
     "cadence": 2
   },
   "pinned": true,
-  "lastUpdated": "2026-12-02T14:30:32.810Z"
+  "lastUpdated": "2026-12-08T03:51:41.004Z"
 }

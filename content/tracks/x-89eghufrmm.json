@@ -6,8 +6,28 @@
   ],
   "album": "Ivanhoe",
   "link": "https://music.apple.com/us/song/ivanhoe/47238789",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "distorted-bass.bass",
+    "fretless-bass.bass",
+    "environmental-sounds.production",
+    "harmonics.strings",
+    "moving-pan.production",
+    "shuffle.rhythm",
+    "electric-piano.keys",
+    "fm-synth.synth",
+    "distorted-guitar.strings",
+    "slow-buildup.form",
+    "jam.form",
+    "groovy.mood",
+    "drum-solo.form"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 3,
+    "bass": 5,
+    "mix": 2,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-06T15:26:44.747Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

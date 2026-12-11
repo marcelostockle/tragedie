@@ -1,0 +1,166 @@
+---
+import { ALIAS_KINDS, LOCALES, type Locale } from "@tragedie/schema/browser";
+import Layout from "../../../layouts/Layout.astro";
+import RatingPolygon from "../../../components/RatingPolygon.svelte";
+import { fmt, strings } from "../../../i18n/strings";
+import { localePath } from "../../../i18n/paths";
+import { publicData } from "../../../lib/content";
+import { buildProfile } from "../../../lib/artist";
+
+export function getStaticPaths() {
+  return LOCALES.flatMap((locale) => publicData.artists.map((a) => ({ params: { locale, id: a.id } })));
+}
+
+const locale = Astro.params.locale as Locale;
+const id = Astro.params.id as string;
+const t = strings(locale);
+const dict = publicData.dictionaries[locale];
+const artist = publicData.artists.find((a) => a.id === id)!;
+const profile = buildProfile(artist, publicData.artists, publicData.tracks, dict, locale);
+
+const n = profile.tracks.length;
+const hasRatings = Object.keys(profile.ratings).length > 0;
+// Names grouped by what they are, in a fixed order.
+const aka = ALIAS_KINDS.map((kind) => ({ kind, names: artist.aka.filter((a) => a.kind === kind) })).filter(
+  (g) => g.names.length,
+);
+---
+<Layout locale={locale} title={artist.name} description={fmt(t.artists.profileNote, { n })} section="artists">
+  <p><a href={localePath(locale, "artists")}>← {t.artists.back}</a></p>
+
+  <h1>{artist.name}</h1>
+  <p class="muted count">{n === 1 ? t.artists.countOne : fmt(t.artists.countTracks, { n })}</p>
+
+  {
+    aka.length > 0 && (
+      <section>
+        <h2>{t.artists.aka}</h2>
+        <ul class="names">
+          {aka.flatMap((g) =>
+            g.names.map((x) => (
+              <li>
+                <span class="chip static">{x.name}</span>
+                <small class="muted"> {t.aliasKinds[g.kind]}</small>
+              </li>
+            )),
+          )}
+        </ul>
+      </section>
+    )
+  }
+
+  <section>
+    <h2>{t.artists.profile}</h2>
+    {
+      n === 0 ? (
+        <p class="muted">{t.artists.noProfile}</p>
+      ) : (
+        <>
+          <p class="muted">{fmt(t.artists.profileNote, { n })}</p>
+          <div class="profile">
+            {hasRatings && (
+              <div class="ratings">
+                <h3>{t.artists.ratings}</h3>
+                <RatingPolygon dimensions={dict.dimensions} ratings={profile.ratings} unratedLabel={t.library.unrated} />
+                <p class="muted note">{t.artists.ratingsNote}</p>
+              </div>
+            )}
+            <div class="tags">
+              <h3>{t.artists.tags}</h3>
+              {profile.facets.length === 0 ? (
+                <p class="muted">{t.artists.noTags}</p>
+              ) : (
+                <>
+                  <p class="muted note">{t.artists.tagsNote}</p>
+                  {profile.facets.map((f) => (
+                    <div class="facet">
+                      <strong>{f.name}</strong>
+                      <ul class="chips">
+                        {f.tags.map((tag) => (
+                          <li>
+                            <a class="chip" href={localePath(locale, `tags/${tag.id}`)} title={`${tag.definition} (${fmt(t.artists.of, { n: tag.count, total: profile.taggedCount })})`}>
+                              {tag.name} <small>{tag.count}</small>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </>
+              )}
+            </div>
+          </div>
+        </>
+      )
+    }
+  </section>
+
+  {
+    profile.roles.length > 0 && (
+      <section>
+        <h2>{t.artists.roles}</h2>
+        <ul class="chips">
+          {profile.roles.map((r) => (
+            <li><span class="chip static">{r.role} <small>{r.count}</small></span></li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    profile.coFeatured.length > 0 && (
+      <section>
+        <h2>{t.artists.coFeatured}</h2>
+        <p class="muted note">{t.artists.coFeaturedNote}</p>
+        <ul class="chips">
+          {profile.coFeatured.map((c) => (
+            <li>
+              {c.hub ? (
+                <a class="chip" href={localePath(locale, `artists/${c.hub.id}`)} title={t.artists.withHub}>
+                  {c.name} <small>{c.count}</small>
+                </a>
+              ) : (
+                <span class="chip static">{c.name} <small>{c.count}</small></span>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    n > 0 && (
+      <section>
+        <h2>{t.artists.tracks}</h2>
+        <ul class="plain">
+          {profile.tracks.map(({ track, role }) => (
+            <li>
+              <a href={`${localePath(locale)}?track=${encodeURIComponent(track.id)}`}>{track.title}</a>
+              <span class="muted"> {track.artists.join(", ")}</span>
+              {role && <small class="muted"> · {role}</small>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</Layout>
+
+<style>
+  .count { margin: 0 0 1rem; }
+  .note { font-size: 0.9rem; margin: 0 0 0.5rem; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .names, .chips { display: flex; flex-wrap: wrap; gap: 0.4rem 0.8rem; }
+  .chips { gap: 0.4rem; }
+  .names li { display: flex; align-items: baseline; gap: 0.2rem; }
+  .chip.static { cursor: default; }
+  .chip.static:hover { border-color: color-mix(in srgb, var(--fg) 35%, transparent); }
+  .profile { display: grid; grid-template-columns: minmax(14rem, 22rem) 1fr; gap: 0.5rem 2.5rem; align-items: start; }
+  .profile h3 { margin: 0.2rem 0 0.4rem; font-size: 1rem; }
+  .facet { margin-bottom: 0.8rem; }
+  .facet strong { display: block; font-size: 0.9rem; margin-bottom: 0.2rem; }
+  ul.plain li { margin-bottom: 0.4rem; }
+  @media (max-width: 40rem) { .profile { grid-template-columns: 1fr; } }
+</style>

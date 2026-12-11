@@ -6,7 +6,19 @@
   ],
   "album": "Good Boy",
   "link": "https://www.youtube.com/watch?v=q-qBgVKXF1o",
-  "tags": [],
+  "tags": [
+    "acoustic-guitar.strings",
+    "male-vocals.vocals",
+    "vocal-samples.vocals",
+    "electric-guitar.strings",
+    "piano.keys",
+    "reverb-heavy.production",
+    "drum-machine.percussion",
+    "cross-stick.percussion",
+    "cello.strings",
+    "morose.mood",
+    "vibraphone.keys"
+  ],
   "ratings": {
     "bass": 3,
     "mix": 4,
@@ -15,5 +27,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-01T19:58:27.720Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

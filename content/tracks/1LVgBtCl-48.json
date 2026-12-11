@@ -9,7 +9,30 @@
   ],
   "album": "Second Act",
   "link": "https://www.youtube.com/watch?v=1LVgBtCl-48",
-  "tags": [],
+  "tags": [
+    "oom-pah.rhythm",
+    "vibraphone.keys",
+    "piano.keys",
+    "female-vocals.vocals",
+    "drum-machine.percussion",
+    "accordion.keys",
+    "roomy.production",
+    "fm-synth.synth",
+    "glitch.production",
+    "synth-strings.synth",
+    "tambourine.percussion",
+    "muted-brass.winds",
+    "cynical.mood",
+    "dramatic.mood",
+    "dark.mood",
+    "playful.mood",
+    "breakdown.form",
+    "timpani.percussion",
+    "breakbeat.rhythm",
+    "bleeps.synth",
+    "tension-and-release.harmony",
+    "chromatic.harmony"
+  ],
   "ratings": {
     "richness": 3,
     "cadence": 4,
@@ -18,5 +41,5 @@
     "feeling": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-09-09T18:34:28.699Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

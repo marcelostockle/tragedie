@@ -6,8 +6,30 @@
   ],
   "album": "Días y Flores",
   "link": "https://www.youtube.com/watch?v=oyq77u8-IUk",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "singer-songwriter.genre",
+    "trova.genre",
+    "acoustic-guitar.strings",
+    "fingerpicking.strings",
+    "male-vocals.vocals",
+    "roomy.production",
+    "wide-stereo.production",
+    "piano.keys",
+    "ahead-of-the-beat.performance",
+    "introspective.mood",
+    "heartfelt.mood",
+    "free-time.rhythm",
+    "harpsichord.keys",
+    "pluck.synth",
+    "fade-out.form"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 3,
+    "bass": 3,
+    "mix": 2,
+    "feeling": 5
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-10T13:28:37.747Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }

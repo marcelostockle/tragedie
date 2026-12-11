@@ -1,4 +1,4 @@
-import { RELATION_TYPES, SOURCE_LOCALE, type Locale } from "@tragedie/schema/browser";
+import { ALIAS_KINDS, RELATION_TYPES, SOURCE_LOCALE, type Locale } from "@tragedie/schema/browser";
 
 /**
  * Interface copy. `en` is the source: its shape defines `Strings`, and every other locale
@@ -11,7 +11,7 @@ import { RELATION_TYPES, SOURCE_LOCALE, type Locale } from "@tragedie/schema/bro
  */
 const en = {
   siteTitle: "tragedie",
-  nav: { library: "Library", tags: "Tags", language: "Language" },
+  nav: { library: "Library", tags: "Tags", artists: "Artists", language: "Language" },
 
   library: {
     title: "Library",
@@ -58,6 +58,36 @@ const en = {
     back: "All tags",
   },
 
+  artists: {
+    title: "Artists",
+    intro: "Hand-made pages for artists worth a closer look: the names they go by, their tracks here, and what those tracks have in common.",
+    none: "No artist pages yet.",
+    countTracks: "{n} tracks",
+    countOne: "1 track",
+    aka: "Also known as",
+    back: "All artists",
+    profile: "Profile",
+    profileNote: "Worked out from the {n} listed tracks, not written by hand.",
+    noProfile: "Nothing to profile until tracks are listed.",
+    ratings: "Average ratings",
+    ratingsNote: "Mean of the tracks rated on each dimension.",
+    tags: "What the tracks have in common",
+    tagsNote: "How many of the listed tracks carry each tag.",
+    noTags: "None of the listed tracks is tagged yet.",
+    of: "{n} of {total}",
+    coFeatured: "Also featured with",
+    coFeaturedNote: "Other artists credited on the same tracks.",
+    roles: "Roles",
+    tracks: "Tracks",
+    withHub: "Has its own page",
+  },
+
+  aliasKinds: {
+    name: "Other name",
+    pseudonym: "Pseudonym",
+    transliteration: "Transliteration",
+  } satisfies Record<(typeof ALIAS_KINDS)[number], string>,
+
   relations: {
     contrasts: "Contrasts with",
     "often-with": "Often found with",
@@ -71,7 +101,7 @@ export type Strings = typeof en;
 
 const es: Strings = {
   siteTitle: "tragedie",
-  nav: { library: "Biblioteca", tags: "Etiquetas", language: "Idioma" },
+  nav: { library: "Biblioteca", tags: "Etiquetas", artists: "Artistas", language: "Idioma" },
 
   library: {
     title: "Biblioteca",
@@ -116,6 +146,36 @@ const es: Strings = {
     moreTracks: "…y {n} más",
     shownInSource: "Aún sin traducir: se muestra en inglés.",
     back: "Todas las etiquetas",
+  },
+
+  artists: {
+    title: "Artistas",
+    intro: "Páginas hechas a mano para artistas que merecen una mirada más de cerca: los nombres que usan, sus pistas aquí y lo que esas pistas tienen en común.",
+    none: "Aún no hay páginas de artistas.",
+    countTracks: "{n} pistas",
+    countOne: "1 pista",
+    aka: "También conocido como",
+    back: "Todos los artistas",
+    profile: "Perfil",
+    profileNote: "Calculado a partir de las {n} pistas listadas, no escrito a mano.",
+    noProfile: "No hay perfil hasta que se listen pistas.",
+    ratings: "Valoración promedio",
+    ratingsNote: "Media de las pistas valoradas en cada dimensión.",
+    tags: "Lo que tienen en común sus pistas",
+    tagsNote: "Cuántas de las pistas listadas llevan cada etiqueta.",
+    noTags: "Ninguna de las pistas listadas tiene etiquetas todavía.",
+    of: "{n} de {total}",
+    coFeatured: "También aparece con",
+    coFeaturedNote: "Otros artistas acreditados en las mismas pistas.",
+    roles: "Roles",
+    tracks: "Pistas",
+    withHub: "Tiene su propia página",
+  },
+
+  aliasKinds: {
+    name: "Otro nombre",
+    pseudonym: "Seudónimo",
+    transliteration: "Transliteración",
   },
 
   relations: {

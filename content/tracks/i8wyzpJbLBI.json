@@ -6,8 +6,26 @@
   ],
   "album": "Big Bite",
   "link": "https://www.youtube.com/watch?v=i8wyzpJbLBI",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "electric-guitar.strings",
+    "reverb-heavy.production",
+    "female-vocals.vocals",
+    "rock.genre",
+    "rock-band.instrumentation",
+    "power-chords.harmony",
+    "distorted-guitar.strings",
+    "tremolo.production",
+    "passionate.mood",
+    "introspective.mood",
+    "solo.form"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 1,
+    "bass": 2,
+    "mix": 2,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-02T20:28:25.314Z"
+  "lastUpdated": "2026-12-10T13:42:51.276Z"
 }
