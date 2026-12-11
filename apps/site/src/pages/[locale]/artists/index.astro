@@ -1,0 +1,45 @@
+---
+import { LOCALES, type Locale } from "@tragedie/schema/browser";
+import Layout from "../../../layouts/Layout.astro";
+import { fmt, strings } from "../../../i18n/strings";
+import { localePath } from "../../../i18n/paths";
+import { publicData } from "../../../lib/content";
+
+export function getStaticPaths() {
+  return LOCALES.map((locale) => ({ params: { locale } }));
+}
+
+const locale = Astro.params.locale as Locale;
+const t = strings(locale);
+const artists = [...publicData.artists].sort((a, b) => a.name.localeCompare(b.name, locale));
+---
+<Layout locale={locale} title={t.artists.title} description={t.artists.intro} section="artists">
+  <h1>{t.artists.title}</h1>
+  <p class="muted intro">{t.artists.intro}</p>
+
+  {
+    artists.length === 0 ? (
+      <p class="muted">{t.artists.none}</p>
+    ) : (
+      <ul>
+        {artists.map((a) => (
+          <li>
+            <a class="name" href={localePath(locale, `artists/${a.id}`)}>{a.name}</a>
+            <span class="muted">
+              {a.tracks.length === 1 ? t.artists.countOne : fmt(t.artists.countTracks, { n: a.tracks.length })}
+            </span>
+            {a.aka.length > 0 && <div class="muted aka">{a.aka.map((x) => x.name).join(" · ")}</div>}
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</Layout>
+
+<style>
+  .intro { max-width: 46rem; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0.8rem 1.4rem; }
+  li { padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
+  .name { font-weight: 600; font-size: 1.05rem; margin-right: 0.5rem; }
+  .aka { font-size: 0.9rem; }
+</style>
