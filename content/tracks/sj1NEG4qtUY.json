@@ -6,8 +6,28 @@
   ],
   "album": "Descanso Dominical",
   "link": "https://www.youtube.com/watch?v=sj1NEG4qtUY",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "saxophone.winds",
+    "swing.rhythm",
+    "electric-piano.keys",
+    "female-vocals.vocals",
+    "backing-vocals.vocals",
+    "electric-guitar.strings",
+    "pop.genre",
+    "jazz.genre",
+    "finger-snaps.percussion",
+    "laid-back.mood",
+    "playful.mood",
+    "cross-stick.percussion",
+    "congas-and-bongos.percussion"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 4,
+    "bass": 3,
+    "mix": 2,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-09-18T15:09:35.691Z"
+  "lastUpdated": "2026-12-11T13:58:53.774Z"
 }

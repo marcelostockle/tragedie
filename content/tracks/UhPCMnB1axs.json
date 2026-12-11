@@ -6,7 +6,20 @@
   ],
   "album": "龍が如く5 夢、叶えし者 オリジナルサウンドトラック Vol.2",
   "link": "https://www.youtube.com/watch?v=UhPCMnB1axs",
-  "tags": [],
+  "tags": [
+    "cross-stick.percussion",
+    "upright-bass.bass",
+    "walking-bass.bass",
+    "piano.keys",
+    "trumpet.winds",
+    "saxophone.winds",
+    "swing.rhythm",
+    "jazz.genre",
+    "extended-chords.harmony",
+    "smoky.mood",
+    "absorbing.mood",
+    "dry.production"
+  ],
   "ratings": {
     "richness": 5,
     "cadence": 3,
@@ -15,5 +28,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-10-06T02:44:06.819Z"
+  "lastUpdated": "2026-12-11T13:58:53.774Z"
 }
