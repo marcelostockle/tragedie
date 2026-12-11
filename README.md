@@ -52,6 +52,7 @@ content/          the data, plain files in git
   tracks/<id>.json             one file per track (<videoId>.json, or x-<key>.json)
   tags/<tag-id>/tag.json       facet, relations, examples
   tags/<tag-id>/<locale>.md    name, definition and notes per locale
+  artists/<id>.json            an artist hub: name, also-known-as names, listed tracks
   facets.json                  facet registry
   dimensions.json              rating dimensions
 .claude/skills/   Claude Code skills for this project
@@ -99,6 +100,14 @@ directory `apps/site/dist`, and the same environment variable.
 
 Deploying is then a `git push`. If the build fails with content errors, run `npm run validate`
 locally to see them.
+
+### Artist hubs
+
+The **Artists** tab lists hand-made hubs, one page each (`/en/artists/shoji-meguro/`). Make and
+edit them in the admin's **Artists** view: set the name and its other names, then list tracks.
+Typing a name searches the library for tracks credited to it (or mentioning it) and offers to
+add them; nothing is listed until you add it. The page's profile (tags, average ratings, who
+else is credited) is computed from the listed tracks on every build. See `manifest.md` §14.
 
 ### Tagging away from the admin
 

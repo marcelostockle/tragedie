@@ -5,5 +5,6 @@ export * from "./url.js";
 export * from "./dimension.js";
 export * from "./facet.js";
 export * from "./track.js";
+export * from "./artist.js";
 export * from "./tag.js";
 export * from "./public.js";

@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { ZodType } from "zod";
+import { Artist } from "./artist.js";
 import { DimensionsFile, type Dimension } from "./dimension.js";
 import { FacetsFile, type Facet } from "./facet.js";
 import { LOCALES, type Locale } from "./locale.js";
@@ -25,6 +26,7 @@ export interface Content {
   dimensions: Dimension[];
   tracks: Track[];
   tags: LoadedTag[];
+  artists: Artist[];
 }
 
 /** Parse a `---` frontmatter block of single-line `key: value` pairs, then a body. */
@@ -89,7 +91,7 @@ const files = (p: string, ext: string) =>
 /** Load and shape-validate everything under `root`. Cross-references are checked elsewhere. */
 export function loadContent(root: string): { content: Content; issues: Issue[] } {
   const issues: Issue[] = [];
-  const content: Content = { facets: [], dimensions: [], tracks: [], tags: [] };
+  const content: Content = { facets: [], dimensions: [], tracks: [], tags: [], artists: [] };
 
   if (existsSync(join(root, "facets.json")))
     content.facets = readJson(root, "facets.json", FacetsFile, issues) ?? [];
@@ -104,6 +106,15 @@ export function loadContent(root: string): { content: Content; issues: Issue[] }
       issues.push({ file: `tracks/${f}`, message: `filename must match id (${track.id})` });
     }
     content.tracks.push(track);
+  }
+
+  for (const f of files(join(root, "artists"), ".json")) {
+    const artist = readJson(root, `artists/${f}`, Artist, issues);
+    if (!artist) continue;
+    if (`${artist.id}.json` !== f) {
+      issues.push({ file: `artists/${f}`, message: `filename must match id (${artist.id})` });
+    }
+    content.artists.push(artist);
   }
 
   for (const d of dirs(join(root, "tags"))) {
