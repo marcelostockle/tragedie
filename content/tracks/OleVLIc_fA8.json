@@ -6,8 +6,31 @@
   ],
   "album": "Descanso Dominical",
   "link": "https://www.youtube.com/watch?v=OleVLIc_fA8",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "drum-machine.percussion",
+    "soundfont.synth",
+    "electric-guitar.strings",
+    "female-vocals.vocals",
+    "reverb-heavy.production",
+    "romantic.mood",
+    "synth-brass.synth",
+    "pluck.synth",
+    "backing-vocals.vocals",
+    "synth-strings.synth",
+    "wide-stereo.production",
+    "laid-back.mood",
+    "tambourine.percussion",
+    "pop.genre",
+    "pipe-organ.keys",
+    "fade-out.form"
+  ],
+  "ratings": {
+    "richness": 3,
+    "cadence": 3,
+    "bass": 1,
+    "mix": 2,
+    "feeling": 3
+  },
   "pinned": true,
-  "lastUpdated": "2026-08-17T04:20:23.055Z"
+  "lastUpdated": "2026-12-12T21:42:59.479Z"
 }

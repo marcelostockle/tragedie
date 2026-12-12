@@ -1,0 +1,12 @@
+{
+  "id": "synth-fx.synth",
+  "facet": "synth",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "glitch.production" },
+    { "type": "not-to-be-confused-with", "target": "bleeps.synth" },
+    { "type": "not-to-be-confused-with", "target": "pad.synth" },
+    { "type": "often-with", "target": "filter-sweep.production" },
+    { "type": "often-with", "target": "riser-buildup.form" }
+  ]
+}

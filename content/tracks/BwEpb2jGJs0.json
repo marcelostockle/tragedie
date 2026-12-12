@@ -16,7 +16,8 @@
     "cynical.mood",
     "electronic.genre",
     "drum-machine.percussion",
-    "wordless-vocals.vocals"
+    "wordless-vocals.vocals",
+    "melodic-vocals.vocals"
   ],
   "ratings": {
     "bass": 5,
@@ -26,5 +27,5 @@
     "cadence": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-12-06T20:30:38.785Z"
+  "lastUpdated": "2026-12-12T23:13:16.973Z"
 }

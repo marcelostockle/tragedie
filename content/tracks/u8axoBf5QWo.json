@@ -6,7 +6,20 @@
   ],
   "album": "Discovery",
   "link": "https://www.youtube.com/watch?v=u8axoBf5QWo",
-  "tags": [],
+  "tags": [
+    "envelope-filter.bass",
+    "hammond-organ.keys",
+    "string-section.strings",
+    "funk.genre",
+    "echo.production",
+    "male-vocals.vocals",
+    "backing-vocals.vocals",
+    "dance.mood",
+    "groovy.mood",
+    "electric-piano.keys",
+    "playful.mood",
+    "fade-out.form"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 5,
@@ -15,5 +28,5 @@
     "richness": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-14T18:43:30.765Z"
+  "lastUpdated": "2026-12-12T21:42:59.479Z"
 }

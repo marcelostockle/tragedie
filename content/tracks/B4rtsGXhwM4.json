@@ -6,8 +6,31 @@
   ],
   "album": "Symphony for the Old World",
   "link": "https://www.youtube.com/watch?v=B4rtsGXhwM4",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "virtuoso.performance",
+    "roomy.production",
+    "acoustic-guitar.strings",
+    "female-vocals.vocals",
+    "fingerpicking.strings",
+    "free-time.rhythm",
+    "folk.genre",
+    "bowed-strings.strings",
+    "accordion.keys",
+    "passionate.mood",
+    "wonder.mood",
+    "somber.mood",
+    "folk-ensemble.instrumentation",
+    "flute.winds",
+    "gradual-build.form",
+    "harpsichord.keys"
+  ],
+  "ratings": {
+    "feeling": 5,
+    "mix": 2,
+    "bass": 2,
+    "richness": 4,
+    "cadence": 5
+  },
   "pinned": true,
-  "lastUpdated": "2026-09-06T01:47:40.444Z"
+  "lastUpdated": "2026-12-12T21:42:59.479Z"
 }
