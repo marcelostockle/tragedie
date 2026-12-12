@@ -6,7 +6,23 @@
   ],
   "album": "Sex & Religion",
   "link": "https://www.youtube.com/watch?v=iyQhHm1OEy8",
-  "tags": [],
+  "tags": [
+    "distorted-guitar.strings",
+    "male-vocals.vocals",
+    "harsh-vocals.vocals",
+    "power-chords.harmony",
+    "rock.genre",
+    "backing-vocals.vocals",
+    "synth-strings.synth",
+    "energetic.mood",
+    "aggressive.mood",
+    "synth-brass.synth",
+    "shredding.strings",
+    "solo.form",
+    "tapping.strings",
+    "double-bass-drumming.percussion",
+    "rock-band.instrumentation"
+  ],
   "ratings": {
     "richness": 2,
     "cadence": 4,
@@ -15,5 +31,5 @@
     "feeling": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-09-11T16:47:48.082Z"
+  "lastUpdated": "2026-12-12T21:42:59.479Z"
 }

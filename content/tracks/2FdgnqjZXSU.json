@@ -11,7 +11,17 @@
   ],
   "album": "King Size",
   "link": "https://www.youtube.com/watch?v=2FdgnqjZXSU",
-  "tags": [],
+  "tags": [
+    "folk-ensemble.instrumentation",
+    "piano.keys",
+    "improvised-percussion.percussion",
+    "trumpet.winds",
+    "saxophone.winds",
+    "morose.mood",
+    "compound-meter.rhythm",
+    "solo.form",
+    "counterpoint.harmony"
+  ],
   "ratings": {
     "cadence": 3,
     "richness": 3,
@@ -20,5 +30,5 @@
     "feeling": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-08-30T18:07:48.348Z"
+  "lastUpdated": "2026-12-12T21:42:59.479Z"
 }

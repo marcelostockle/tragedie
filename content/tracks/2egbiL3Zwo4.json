@@ -6,7 +6,27 @@
   ],
   "album": "En Estos Días...",
   "link": "https://www.youtube.com/watch?v=2egbiL3Zwo4",
-  "tags": [],
+  "tags": [
+    "chimes.percussion",
+    "world-percussion.percussion",
+    "flute.winds",
+    "acoustic-guitar.strings",
+    "fingerpicking.strings",
+    "world-strings.strings",
+    "wonder.mood",
+    "cheerful.mood",
+    "vibrato.production",
+    "male-vocals.vocals",
+    "backing-vocals.vocals",
+    "vocal-harmonies.vocals",
+    "andean.genre",
+    "timpani.percussion",
+    "panpipes.winds",
+    "tambourine.percussion",
+    "roomy.production",
+    "folk-ensemble.instrumentation",
+    "saxophone.winds"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 3,
@@ -15,5 +35,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-09-06T01:58:51.343Z"
+  "lastUpdated": "2026-12-12T21:42:59.479Z"
 }

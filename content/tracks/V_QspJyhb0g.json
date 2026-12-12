@@ -6,7 +6,19 @@
   ],
   "album": "DJMAX RESPECT OST vol.1",
   "link": "https://www.youtube.com/watch?v=V_QspJyhb0g",
-  "tags": [],
+  "tags": [
+    "waltz.rhythm",
+    "female-vocals.vocals",
+    "piano.keys",
+    "bowed-strings.strings",
+    "drum-machine.percussion",
+    "french-horn.winds",
+    "celesta.keys",
+    "epic.mood",
+    "whimsy.mood",
+    "soundfont.synth",
+    "horn-section.winds"
+  ],
   "ratings": {
     "richness": 3,
     "cadence": 4,
@@ -15,5 +27,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-08-28T21:00:27.250Z"
+  "lastUpdated": "2026-12-12T21:42:59.479Z"
 }

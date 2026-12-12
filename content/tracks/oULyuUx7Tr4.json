@@ -8,7 +8,16 @@
   ],
   "album": "Ghs3",
   "link": "https://www.youtube.com/watch?v=oULyuUx7Tr4",
-  "tags": [],
+  "tags": [
+    "acoustic-guitar.strings",
+    "changing-meter.rhythm",
+    "fretless-bass.bass",
+    "jam.form",
+    "absorbing.mood",
+    "cross-stick.percussion",
+    "drum-solo.form",
+    "dry.production"
+  ],
   "ratings": {
     "bass": 3,
     "richness": 3,
@@ -17,5 +26,5 @@
     "feeling": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-08-24T03:50:57.358Z"
+  "lastUpdated": "2026-12-12T21:42:59.479Z"
 }

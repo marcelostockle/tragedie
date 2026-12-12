@@ -6,7 +6,17 @@
   ],
   "album": "Bunka",
   "link": "https://www.youtube.com/watch?v=wAUMhHAng5g",
-  "tags": [],
+  "tags": [
+    "distorted-guitar.strings",
+    "electric-guitar.strings",
+    "male-vocals.vocals",
+    "backing-vocals.vocals",
+    "rock.genre",
+    "handclaps.percussion",
+    "muffled.production",
+    "passionate.mood",
+    "vibrato.production"
+  ],
   "ratings": {
     "cadence": 2,
     "richness": 2,
@@ -15,5 +25,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-08-28T18:58:12.702Z"
+  "lastUpdated": "2026-12-12T21:42:59.479Z"
 }

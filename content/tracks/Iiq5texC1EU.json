@@ -6,7 +6,19 @@
   ],
   "album": "High Times: Singles 1992-2006",
   "link": "https://www.youtube.com/watch?v=Iiq5texC1EU",
-  "tags": [],
+  "tags": [
+    "male-vocals.vocals",
+    "backing-vocals.vocals",
+    "electric-guitar.strings",
+    "funk.genre",
+    "electric-piano.keys",
+    "cheerful.mood",
+    "dance.mood",
+    "groovy.mood",
+    "dry.production",
+    "synth-stab.synth",
+    "string-section.strings"
+  ],
   "ratings": {
     "bass": 5,
     "cadence": 4,
@@ -15,5 +27,5 @@
     "richness": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-12T19:55:57.630Z"
+  "lastUpdated": "2026-12-12T21:42:59.479Z"
 }
