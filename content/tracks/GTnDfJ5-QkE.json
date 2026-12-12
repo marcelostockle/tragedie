@@ -20,7 +20,8 @@
     "drum-machine.percussion",
     "electronic.genre",
     "dance.mood",
-    "vocal-samples.vocals"
+    "vocal-samples.vocals",
+    "mechanical.mood"
   ],
   "ratings": {
     "bass": 1,
@@ -30,5 +31,5 @@
     "cadence": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-12-10T13:42:51.276Z"
+  "lastUpdated": "2026-12-12T03:27:12.124Z"
 }
