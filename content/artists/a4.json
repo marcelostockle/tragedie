@@ -1,0 +1,38 @@
+{
+  "id": "a4",
+  "name": "A4。",
+  "aka": [
+    {
+      "name": "只野 楓",
+      "kind": "name"
+    },
+    {
+      "name": "Tadano Kaede",
+      "kind": "name"
+    },
+    {
+      "name": "Kaede Tadano",
+      "kind": "name"
+    }
+  ],
+  "tracks": [
+    {
+      "trackId": "yt:sLBYwUlJxBc"
+    },
+    {
+      "trackId": "yt:60sUQsDL-GY"
+    },
+    {
+      "trackId": "yt:we-ko9AlW5I"
+    },
+    {
+      "trackId": "yt:XgPKENaQ2_8"
+    },
+    {
+      "trackId": "yt:fuDqBHPMLFU"
+    },
+    {
+      "trackId": "yt:MTfXKOer8xI"
+    }
+  ]
+}

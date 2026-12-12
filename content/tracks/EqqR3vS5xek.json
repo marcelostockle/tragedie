@@ -16,7 +16,8 @@
     "dreamy.mood",
     "drum-machine.percussion",
     "shaker.percussion",
-    "laid-back.mood"
+    "laid-back.mood",
+    "neon.mood"
   ],
   "ratings": {
     "richness": 4,
@@ -26,5 +27,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-11-30T19:57:46.257Z"
+  "lastUpdated": "2026-12-12T03:40:02.738Z"
 }

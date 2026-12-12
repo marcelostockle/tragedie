@@ -7,7 +7,22 @@
   ],
   "album": "Love Is Insecurable",
   "link": "https://www.youtube.com/watch?v=JjgG3BnXSYU",
-  "tags": [],
+  "tags": [
+    "synth-bass.bass",
+    "roll-buildup.form",
+    "electronic.genre",
+    "energetic.mood",
+    "mechanical.mood",
+    "drum-machine.percussion",
+    "sliding.performance",
+    "moving-pan.production",
+    "reverb-heavy.production",
+    "echo.production",
+    "fm-synth.synth",
+    "synth-stab.synth",
+    "synthesized-voice.vocals",
+    "loop-based.form"
+  ],
   "ratings": {
     "cadence": 3,
     "richness": 3,
@@ -16,5 +31,5 @@
     "feeling": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-10-07T20:14:39.153Z"
+  "lastUpdated": "2026-12-12T03:26:07.385Z"
 }

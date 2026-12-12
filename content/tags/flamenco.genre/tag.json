@@ -1,0 +1,9 @@
+{
+  "id": "flamenco.genre",
+  "facet": "genre",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "afro-cuban.genre" },
+    { "type": "often-with", "target": "handclaps.percussion" }
+  ]
+}

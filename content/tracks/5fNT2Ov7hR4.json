@@ -6,14 +6,31 @@
   ],
   "album": "Aidalai",
   "link": "https://www.youtube.com/watch?v=5fNT2Ov7hR4",
-  "tags": [],
+  "tags": [
+    "acoustic-guitar.strings",
+    "female-vocals.vocals",
+    "vibrato.production",
+    "flamenco.genre",
+    "handclaps.percussion",
+    "ornamented.performance",
+    "congas-and-bongos.percussion",
+    "shaker.percussion",
+    "passionate.mood",
+    "sensual.mood",
+    "backing-vocals.vocals",
+    "dance.mood",
+    "piano.keys",
+    "timbales.percussion",
+    "dry.production",
+    "fade-out.form"
+  ],
   "ratings": {
-    "feeling": 3,
+    "feeling": 4,
     "mix": 3,
     "bass": 2,
     "richness": 3,
     "cadence": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-10-06T18:21:15.816Z"
+  "lastUpdated": "2026-12-12T03:10:17.747Z"
 }
