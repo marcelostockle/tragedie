@@ -17,10 +17,12 @@
     "pad.synth",
     "dance.mood",
     "dark.mood",
-    "morose.mood",
     "electronic.genre",
     "roll-buildup.form",
-    "cross-stick.percussion"
+    "cross-stick.percussion",
+    "loop-based.form",
+    "mechanical.mood",
+    "sliding.performance"
   ],
   "ratings": {
     "cadence": 3,
@@ -30,5 +32,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-12-07T03:22:15.872Z"
+  "lastUpdated": "2026-12-12T22:40:20.331Z"
 }

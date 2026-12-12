@@ -9,7 +9,6 @@
   "tags": [
     "counterpoint.harmony",
     "extended-chords.harmony",
-    "eerie.mood",
     "somber.mood",
     "fm-synth.synth",
     "synth-strings.synth",
@@ -26,7 +25,8 @@
     "electronic.genre",
     "through-composed.form",
     "descending-bass-line.harmony",
-    "tension-and-release.harmony"
+    "tension-and-release.harmony",
+    "otherworldly.mood"
   ],
   "ratings": {
     "cadence": 5,
@@ -36,5 +36,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-12-07T19:37:09.563Z"
+  "lastUpdated": "2026-12-12T22:47:49.450Z"
 }

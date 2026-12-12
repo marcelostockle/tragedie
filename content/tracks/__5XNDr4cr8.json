@@ -22,7 +22,8 @@
     "absurd.mood",
     "groovy.mood",
     "soundfont.synth",
-    "melodic-bass.bass"
+    "melodic-bass.bass",
+    "moving-pan.production"
   ],
   "ratings": {
     "bass": 5,
@@ -32,5 +33,5 @@
     "cadence": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-12-04T02:08:22.726Z"
+  "lastUpdated": "2026-12-12T22:14:15.955Z"
 }

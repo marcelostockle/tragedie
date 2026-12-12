@@ -16,8 +16,8 @@
     "dance.mood",
     "groovy.mood",
     "dry.production",
-    "synth-stab.synth",
-    "string-section.strings"
+    "string-section.strings",
+    "synth-fx.synth"
   ],
   "ratings": {
     "bass": 5,
@@ -27,5 +27,5 @@
     "richness": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-12-12T21:42:59.479Z"
+  "lastUpdated": "2026-12-12T22:31:10.439Z"
 }

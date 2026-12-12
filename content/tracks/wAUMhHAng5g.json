@@ -15,7 +15,8 @@
     "handclaps.percussion",
     "muffled.production",
     "passionate.mood",
-    "vibrato.production"
+    "vibrato.production",
+    "melodic-vocals.vocals"
   ],
   "ratings": {
     "cadence": 2,
@@ -25,5 +26,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-12-12T21:42:59.479Z"
+  "lastUpdated": "2026-12-12T21:45:17.722Z"
 }

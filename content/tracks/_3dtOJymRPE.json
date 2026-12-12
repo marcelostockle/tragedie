@@ -15,7 +15,6 @@
     "drum-machine.percussion",
     "vocal-samples.vocals",
     "gang-vocals.vocals",
-    "synth-stab.synth",
     "synth-bass.bass",
     "vocoder.vocals",
     "handclaps.percussion",
@@ -27,7 +26,8 @@
     "filter-sweep.production",
     "slide-guitar.strings",
     "electronic.genre",
-    "swagger.mood"
+    "swagger.mood",
+    "synth-fx.synth"
   ],
   "ratings": {
     "cadence": 3,
@@ -37,5 +37,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-12-02T15:31:23.262Z"
+  "lastUpdated": "2026-12-12T23:03:26.854Z"
 }

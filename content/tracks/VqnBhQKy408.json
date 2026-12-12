@@ -18,7 +18,8 @@
     "synth-strings.synth",
     "drone.harmony",
     "electronic.genre",
-    "fm-synth.synth"
+    "fm-synth.synth",
+    "synth-fx.synth"
   ],
   "ratings": {
     "cadence": 1,
@@ -28,5 +29,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-12-06T00:00:02.905Z"
+  "lastUpdated": "2026-12-12T23:08:16.479Z"
 }

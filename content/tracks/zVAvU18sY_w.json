@@ -21,7 +21,8 @@
     "frantic.mood",
     "playful.mood",
     "pad.synth",
-    "backing-vocals.vocals"
+    "backing-vocals.vocals",
+    "melodic-vocals.vocals"
   ],
   "ratings": {
     "richness": 4,
@@ -31,5 +32,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-12-01T14:27:02.016Z"
+  "lastUpdated": "2026-12-12T23:12:36.082Z"
 }
