@@ -6,7 +6,26 @@
   ],
   "album": "Pyramid",
   "link": "https://www.youtube.com/watch?v=dbLqClnid1s",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "roomy.production",
+    "flute.winds",
+    "french-horn.winds",
+    "double-reeds.winds",
+    "timpani.percussion",
+    "string-section.strings",
+    "horn-section.winds",
+    "male-vocals.vocals",
+    "heartfelt.mood",
+    "electric-guitar.strings",
+    "cross-stick.percussion",
+    "tension-and-release.harmony",
+    "choir.vocals",
+    "rock-band.instrumentation",
+    "orchestra.instrumentation",
+    "clarinet.winds",
+    "melancholic.mood"
+  ],
   "ratings": {
     "cadence": 5,
     "bass": 2,
@@ -15,5 +34,5 @@
     "feeling": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-04T15:22:10.851Z"
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }

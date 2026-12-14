@@ -6,8 +6,35 @@
   ],
   "album": "GALAXY HidE And SeeK",
   "link": "https://www.youtube.com/watch?v=lEDZUmmilgA",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "supersaw.synth",
+    "synth-bass.bass",
+    "synth-fx.synth",
+    "bleeps.synth",
+    "vocal-group.vocals",
+    "female-vocals.vocals",
+    "moving-pan.production",
+    "electric-piano.keys",
+    "drum-machine.percussion",
+    "congas-and-bongos.percussion",
+    "electric-guitar.strings",
+    "energetic.mood",
+    "dance.mood",
+    "electronic.genre",
+    "pop.genre",
+    "lead-synth.synth",
+    "synth-stab.synth",
+    "bubbly.mood",
+    "echo.production",
+    "fm-synth.synth"
+  ],
+  "ratings": {
+    "mix": 5,
+    "bass": 5,
+    "richness": 5,
+    "cadence": 5,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-06T03:38:48.778Z"
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }

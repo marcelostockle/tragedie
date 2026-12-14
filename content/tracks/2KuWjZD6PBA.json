@@ -8,7 +8,23 @@
   ],
   "album": "Persona 3 Reload Original Soundtrack",
   "link": "https://www.youtube.com/watch?v=2KuWjZD6PBA",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "male-vocals.vocals",
+    "female-vocals.vocals",
+    "trumpet.winds",
+    "distorted-guitar.strings",
+    "vocal-samples.vocals",
+    "pop.genre",
+    "hammond-organ.keys",
+    "synth-strings.synth",
+    "energetic.mood",
+    "swagger.mood",
+    "groovy.mood",
+    "fade-out.form",
+    "articulation-contrast.rhythm",
+    "palm-muting.strings"
+  ],
   "ratings": {
     "cadence": 3,
     "richness": 5,
@@ -17,5 +33,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-04T21:18:51.090Z"
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }

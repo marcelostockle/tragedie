@@ -7,7 +7,27 @@
   ],
   "album": "Pulse in Flora",
   "link": "https://www.youtube.com/watch?v=I09_nnUrWm8",
-  "tags": [],
+  "tags": [
+    "electric-piano.keys",
+    "synth-fx.synth",
+    "piano.keys",
+    "female-vocals.vocals",
+    "bowed-strings.strings",
+    "pluck.synth",
+    "muffled.production",
+    "electronic.genre",
+    "string-section.strings",
+    "tense.mood",
+    "tender.mood",
+    "cross-stick.percussion",
+    "drum-machine.percussion",
+    "synth-stab.synth",
+    "soundfont.synth",
+    "flute.winds",
+    "reversed-sound.production",
+    "filter-sweep.production",
+    "backing-vocals.vocals"
+  ],
   "ratings": {
     "cadence": 4,
     "feeling": 3,
@@ -16,5 +36,5 @@
     "richness": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-30T20:24:09.546Z"
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }

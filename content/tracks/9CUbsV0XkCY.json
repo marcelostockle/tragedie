@@ -6,8 +6,26 @@
   ],
   "album": "Odyssey",
   "link": "https://www.youtube.com/watch?v=GnTA0XlE2n0",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "pad.synth",
+    "synth-bass.bass",
+    "fm-synth.synth",
+    "echo.production",
+    "808.percussion",
+    "mechanical.mood",
+    "loop-based.form",
+    "synth-strings.synth",
+    "introspective.mood",
+    "electronic.genre",
+    "fade-out.form"
+  ],
+  "ratings": {
+    "cadence": 1,
+    "richness": 1,
+    "bass": 3,
+    "mix": 3,
+    "feeling": 1
+  },
   "pinned": false,
-  "lastUpdated": "2026-09-21T15:06:12.519Z"
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }

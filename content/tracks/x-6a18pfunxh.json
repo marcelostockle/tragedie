@@ -6,8 +6,30 @@
   ],
   "album": "Family Music",
   "link": "https://music.apple.com/us/song/your-quest-is-over/1005312734",
-  "tags": [],
-  "ratings": {},
-  "pinned": false,
-  "lastUpdated": "2026-12-06T14:48:02.942Z"
+  "tags": [
+    "chiptune.synth",
+    "female-vocals.vocals",
+    "echo.production",
+    "arpeggio.synth",
+    "swing.rhythm",
+    "vocal-harmonies.vocals",
+    "vocoder.vocals",
+    "tender.mood",
+    "brushes.percussion",
+    "heartfelt.mood",
+    "cheerful.mood",
+    "playful.mood",
+    "jazz.genre",
+    "electronic.genre",
+    "multi-part.form"
+  ],
+  "ratings": {
+    "feeling": 5,
+    "mix": 3,
+    "bass": 2,
+    "richness": 5,
+    "cadence": 5
+  },
+  "pinned": true,
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }

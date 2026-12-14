@@ -6,7 +6,22 @@
   ],
   "album": "Flower of the soul",
   "link": "https://www.youtube.com/watch?v=QqZAedwzxSs",
-  "tags": [],
+  "tags": [
+    "acoustic-guitar.strings",
+    "piano.keys",
+    "wide-stereo.production",
+    "female-vocals.vocals",
+    "soft-vocals.vocals",
+    "fingerpicking.strings",
+    "bossa-nova.genre",
+    "flute.winds",
+    "brushes.percussion",
+    "cross-stick.percussion",
+    "warm.mood",
+    "backing-vocals.vocals",
+    "dry.production",
+    "melancholic.mood"
+  ],
   "ratings": {
     "richness": 4,
     "cadence": 4,
@@ -15,5 +30,5 @@
     "mix": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-09-02T19:18:44.469Z"
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }
