@@ -7,8 +7,26 @@
   ],
   "album": "Wanda Flaumer",
   "link": "https://www.youtube.com/watch?v=0mv4kxsk_ks",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "acoustic-guitar.strings",
+    "bleeps.synth",
+    "double-reeds.winds",
+    "bowed-strings.strings",
+    "female-vocals.vocals",
+    "compound-meter.rhythm",
+    "folk.genre",
+    "folk-ensemble.instrumentation",
+    "tender.mood",
+    "extended-technique.performance",
+    "improvised-percussion.percussion"
+  ],
+  "ratings": {
+    "feeling": 4,
+    "mix": 2,
+    "bass": 1,
+    "richness": 2,
+    "cadence": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-06T03:39:21.185Z"
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }

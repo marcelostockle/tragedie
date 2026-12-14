@@ -7,7 +7,21 @@
   ],
   "album": "Tranquilize",
   "link": "https://www.youtube.com/watch?v=iHcm7wpJtKM",
-  "tags": [],
+  "tags": [
+    "female-vocals.vocals",
+    "pluck.synth",
+    "drum-machine.percussion",
+    "synth-bass.bass",
+    "echo.production",
+    "reverb-heavy.production",
+    "electronic.genre",
+    "pop.genre",
+    "electric-guitar.strings",
+    "fm-synth.synth",
+    "electric-piano.keys",
+    "introspective.mood",
+    "morose.mood"
+  ],
   "ratings": {
     "cadence": 1,
     "richness": 1,
@@ -16,5 +30,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-14T12:53:25.729Z"
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }

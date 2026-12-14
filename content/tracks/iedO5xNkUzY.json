@@ -6,7 +6,26 @@
   ],
   "album": "Blue Archive 4th Anniversary",
   "link": "https://www.youtube.com/watch?v=iedO5xNkUzY",
-  "tags": [],
+  "tags": [
+    "environmental-sounds.production",
+    "fm-synth.synth",
+    "sliding.performance",
+    "breakbeat.rhythm",
+    "drum-machine.percussion",
+    "electronic.genre",
+    "improvised-percussion.percussion",
+    "drop.form",
+    "roll-buildup.form",
+    "synth-fx.synth",
+    "soundfont.synth",
+    "steelpan.keys",
+    "synth-bass.bass",
+    "absurd.mood",
+    "energetic.mood",
+    "cheerful.mood",
+    "riser-buildup.form",
+    "electric-piano.keys"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 5,
@@ -15,5 +34,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-06T00:48:49.644Z"
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }

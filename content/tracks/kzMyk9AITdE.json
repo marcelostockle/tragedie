@@ -6,7 +6,25 @@
   ],
   "album": "¿Dónde Jugarán Los Niños?",
   "link": "https://www.youtube.com/watch?v=kzMyk9AITdE",
-  "tags": [],
+  "tags": [
+    "electric-guitar.strings",
+    "male-vocals.vocals",
+    "summer.mood",
+    "cross-stick.percussion",
+    "electric-piano.keys",
+    "tambourine.percussion",
+    "gang-vocals.vocals",
+    "hammond-organ.keys",
+    "cheerful.mood",
+    "dance.mood",
+    "sabor.mood",
+    "backing-vocals.vocals",
+    "dry.production",
+    "horn-section.winds",
+    "pop.genre",
+    "fade-out.form",
+    "baritone-sax.winds"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 4,
@@ -15,5 +33,5 @@
     "cadence": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-09-09T20:13:24.713Z"
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }

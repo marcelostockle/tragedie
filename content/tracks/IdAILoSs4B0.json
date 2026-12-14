@@ -6,7 +6,35 @@
   ],
   "album": "cartoom!",
   "link": "https://www.youtube.com/watch?v=IdAILoSs4B0",
-  "tags": [],
+  "tags": [
+    "brushes.percussion",
+    "vibraphone.keys",
+    "flute.winds",
+    "horn-section.winds",
+    "harp.strings",
+    "piano.keys",
+    "upright-bass.bass",
+    "swing.rhythm",
+    "cross-stick.percussion",
+    "female-vocals.vocals",
+    "walking-bass.bass",
+    "trombone.winds",
+    "bowed-strings.strings",
+    "chimes.percussion",
+    "string-section.strings",
+    "pizzicato.strings",
+    "orchestra.instrumentation",
+    "compound-meter.rhythm",
+    "accordion.keys",
+    "jazz.genre",
+    "pop.genre",
+    "roomy.production",
+    "playful.mood",
+    "whimsy.mood",
+    "cheerful.mood",
+    "clarinet.winds",
+    "through-composed.form"
+  ],
   "ratings": {
     "feeling": 3,
     "mix": 2,
@@ -15,5 +43,5 @@
     "cadence": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-09-15T17:48:31.048Z"
+  "lastUpdated": "2026-12-14T23:08:28.968Z"
 }
