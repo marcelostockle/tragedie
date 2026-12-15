@@ -23,6 +23,7 @@
   let query = $state("");
   let show = $state<"all" | "untagged" | "unrated" | "changed">("all");
   let sortBy = $state<"title" | "artist" | "updated">("title");
+  let reverse = $state(false);
   let groupByArtist = $state(false);
   let selectedId = $state<string | null>(null);
   let tagQuery = $state("");
@@ -117,7 +118,7 @@
       if (show === "changed") return t.id in drafts;
       return true;
     });
-    return list.sort((a, b) =>
+    list.sort((a, b) =>
       sortBy === "artist"
         ? primaryArtist(a).localeCompare(primaryArtist(b)) || a.title.localeCompare(b.title)
         : sortBy === "updated"
@@ -125,6 +126,7 @@
             (b.lastUpdated ?? "").localeCompare(a.lastUpdated ?? "") || a.title.localeCompare(b.title)
           : a.title.localeCompare(b.title),
     );
+    return reverse ? list.reverse() : list;
   });
 
   /** The list as shown: tracks, with a header before each artist when grouping. */
@@ -134,7 +136,7 @@
     const groups = new Map<string, PublicTrack[]>();
     for (const t of rows) groups.set(primaryArtist(t), [...(groups.get(primaryArtist(t)) ?? []), t]);
     return [...groups]
-      .sort(([a], [b]) => (a === NO_ARTIST ? 1 : b === NO_ARTIST ? -1 : a.localeCompare(b)))
+      .sort(([a], [b]) => (a === NO_ARTIST ? 1 : b === NO_ARTIST ? -1 : a.localeCompare(b)) * (reverse && sortBy === "artist" ? -1 : 1))
       .flatMap(([artist, list]): Item[] => [
         { kind: "group", artist, count: list.length },
         ...list.map((track): Item => ({ kind: "track", track })),
@@ -262,6 +264,7 @@
           <option value="artist">Sort: artist</option>
           <option value="updated">Sort: last updated</option>
         </select>
+        <label class="inline"><input type="checkbox" bind:checked={reverse} /> Reverse order</label>
         <label class="inline"><input type="checkbox" bind:checked={groupByArtist} /> Group by artist</label>
         <small class="muted">{rows.length} of {tracks.length}</small>
       </div>
