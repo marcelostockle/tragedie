@@ -9,7 +9,6 @@
   "tags": [
     "swing.rhythm",
     "piano.keys",
-    "dry.production",
     "jazz.genre",
     "piano-trio.instrumentation",
     "saxophone.winds",
@@ -17,7 +16,8 @@
     "upright-bass.bass",
     "cross-stick.percussion",
     "laid-back.mood",
-    "counterpoint.harmony"
+    "counterpoint.harmony",
+    "live-recording.production"
   ],
   "ratings": {
     "richness": 4,
@@ -27,5 +27,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-12-06T20:40:59.613Z"
+  "lastUpdated": "2026-12-15T12:06:42.957Z"
 }

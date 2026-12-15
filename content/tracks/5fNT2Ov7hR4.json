@@ -22,7 +22,8 @@
     "piano.keys",
     "timbales.percussion",
     "dry.production",
-    "fade-out.form"
+    "fade-out.form",
+    "rasgueo.strings"
   ],
   "ratings": {
     "feeling": 4,
@@ -32,5 +33,5 @@
     "cadence": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-12-12T03:10:17.747Z"
+  "lastUpdated": "2026-12-15T11:59:12.164Z"
 }

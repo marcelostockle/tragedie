@@ -16,7 +16,8 @@
     "absorbing.mood",
     "cross-stick.percussion",
     "drum-solo.form",
-    "dry.production"
+    "dry.production",
+    "ghost-notes.percussion"
   ],
   "ratings": {
     "bass": 3,
@@ -26,5 +27,5 @@
     "feeling": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-12-12T21:42:59.479Z"
+  "lastUpdated": "2026-12-15T11:46:00.642Z"
 }

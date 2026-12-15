@@ -22,7 +22,8 @@
     "folk-ensemble.instrumentation",
     "flute.winds",
     "gradual-build.form",
-    "harpsichord.keys"
+    "harpsichord.keys",
+    "rasgueo.strings"
   ],
   "ratings": {
     "feeling": 5,
@@ -32,5 +33,5 @@
     "cadence": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-12-12T21:42:59.479Z"
+  "lastUpdated": "2026-12-15T11:54:48.400Z"
 }
