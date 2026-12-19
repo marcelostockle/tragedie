@@ -6,7 +6,26 @@
   ],
   "album": "Cascade",
   "link": "https://www.youtube.com/watch?v=sSjGj3_2Z4o",
-  "tags": [],
+  "tags": [
+    "electric-piano.keys",
+    "reverb-heavy.production",
+    "harp.strings",
+    "acoustic-guitar.strings",
+    "free-time.rhythm",
+    "slow-buildup.form",
+    "arpeggio.synth",
+    "electronic.genre",
+    "rolling-bass.bass",
+    "bleeps.synth",
+    "synth-bass.bass",
+    "mechanical.mood",
+    "introspective.mood",
+    "otherworldly.mood",
+    "moving-pan.production",
+    "pluck.synth",
+    "gradual-build.form",
+    "808.percussion"
+  ],
   "ratings": {
     "mix": 4,
     "feeling": 1,
@@ -15,5 +34,5 @@
     "cadence": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-09-08T17:37:12.043Z"
+  "lastUpdated": "2026-12-19T11:37:48.492Z"
 }

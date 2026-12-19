@@ -6,7 +6,17 @@
   ],
   "album": "Do Not Lay Waste To Homes...",
   "link": "https://www.youtube.com/watch?v=E_38h0A65pc",
-  "tags": [],
+  "tags": [
+    "vocal-samples.vocals",
+    "electric-guitar.strings",
+    "hip-hop.genre",
+    "loop-based.form",
+    "piano.keys",
+    "morose.mood",
+    "introspective.mood",
+    "fade-out.form",
+    "behind-the-beat.performance"
+  ],
   "ratings": {
     "bass": 3,
     "richness": 3,
@@ -15,5 +25,5 @@
     "feeling": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-08-23T02:43:08.884Z"
+  "lastUpdated": "2026-12-19T11:30:09.481Z"
 }

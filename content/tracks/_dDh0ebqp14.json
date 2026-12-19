@@ -6,7 +6,19 @@
   ],
   "album": "Submarine",
   "link": "https://www.youtube.com/watch?v=_dDh0ebqp14",
-  "tags": [],
+  "tags": [
+    "pad.synth",
+    "drum-machine.percussion",
+    "echo.production",
+    "reverb-heavy.production",
+    "dreamy.mood",
+    "female-vocals.vocals",
+    "synth-stab.synth",
+    "electric-guitar.strings",
+    "pop.genre",
+    "melancholic.mood",
+    "morose.mood"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 5,
@@ -15,5 +27,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-08-21T18:36:00.134Z"
+  "lastUpdated": "2026-12-19T11:42:42.609Z"
 }

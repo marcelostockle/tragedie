@@ -6,7 +6,22 @@
   ],
   "album": "The First Seven Days",
   "link": "https://www.youtube.com/watch?v=qSwLLBf2sEI",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "odd-meter.rhythm",
+    "bowed-strings.strings",
+    "behind-the-beat.performance",
+    "fm-synth.synth",
+    "synth-strings.synth",
+    "gradual-build.form",
+    "otherworldly.mood",
+    "dissonance.harmony",
+    "changing-meter.rhythm",
+    "tense.mood",
+    "prog.genre",
+    "envelope-filter.bass",
+    "epic.mood"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 5,
@@ -15,5 +30,5 @@
     "feeling": 2
   },
   "pinned": true,
-  "lastUpdated": "2026-10-05T17:16:31.761Z"
+  "lastUpdated": "2026-12-19T15:25:58.475Z"
 }

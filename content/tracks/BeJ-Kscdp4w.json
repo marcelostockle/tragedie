@@ -7,7 +7,20 @@
   ],
   "album": "Dark Souls 2 (Original Game Soundtrack)",
   "link": "https://www.youtube.com/watch?v=BeJ-Kscdp4w",
-  "tags": [],
+  "tags": [
+    "celesta.keys",
+    "string-section.strings",
+    "roomy.production",
+    "peaceful.mood",
+    "eerie.mood",
+    "melancholic.mood",
+    "harp.strings",
+    "ornamented.performance",
+    "french-horn.winds",
+    "tension-and-release.harmony",
+    "dissonance.harmony"
+  ],
   "ratings": {},
-  "pinned": true
+  "pinned": true,
+  "lastUpdated": "2026-12-19T12:37:05.800Z"
 }
