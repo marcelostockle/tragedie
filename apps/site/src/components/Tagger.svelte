@@ -102,6 +102,8 @@
   });
 
   const effective = (t: PublicTrack): Draft => drafts[t.id] ?? baseline(t);
+  /** Edits made here count at once: the published time is only the fallback. */
+  const updatedAt = (t: PublicTrack) => drafts[t.id]?.editedAt ?? t.lastUpdated ?? "";
   const changedCount = $derived(Object.keys(drafts).length);
 
   const NO_ARTIST = "(no artist)";
@@ -123,7 +125,7 @@
         ? primaryArtist(a).localeCompare(primaryArtist(b)) || a.title.localeCompare(b.title)
         : sortBy === "updated"
           ? // Newest first; timestamps are ISO text, and tracks without one go last.
-            (b.lastUpdated ?? "").localeCompare(a.lastUpdated ?? "") || a.title.localeCompare(b.title)
+            updatedAt(b).localeCompare(updatedAt(a)) || a.title.localeCompare(b.title)
           : a.title.localeCompare(b.title),
     );
     return reverse ? list.reverse() : list;
@@ -150,7 +152,7 @@
 
   function update(t: PublicTrack, next: Draft) {
     if (sameDraft(next, baseline(t))) delete drafts[t.id];
-    else drafts[t.id] = next;
+    else drafts[t.id] = { ...next, editedAt: new Date().toISOString() };
   }
 
   function setRating(dim: string, value: number) {

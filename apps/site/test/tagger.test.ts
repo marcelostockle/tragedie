@@ -98,3 +98,26 @@ describe("zip", () => {
     }
   });
 });
+
+describe("edit time", () => {
+  const dims = new Set(["bass"]);
+  const tags = new Set(["warm.mood"]);
+  const edited = "2026-12-18T10:00:00.000Z";
+
+  it("is not content: it never makes a draft differ from the published state", () => {
+    expect(sameDraft({ ...baseline(track), editedAt: edited }, baseline(track))).toBe(true);
+  });
+
+  it("becomes the saved file's lastUpdated, falling back to the download time", () => {
+    const now = new Date("2026-12-20T00:00:00.000Z");
+    expect(toTrack(track, { ...baseline(track), editedAt: edited }, now).lastUpdated).toBe(edited);
+    expect(toTrack(track, baseline(track), now).lastUpdated).toBe(now.toISOString());
+  });
+
+  it("survives a reload when valid and is dropped when junk", () => {
+    const raw = { tags: [], ratings: {}, pinned: false };
+    expect(sanitize({ ...raw, editedAt: edited }, tags, dims)?.editedAt).toBe(edited);
+    expect(sanitize({ ...raw, editedAt: "yesterday" }, tags, dims)).not.toHaveProperty("editedAt");
+    expect(sanitize({ ...raw, editedAt: 5 }, tags, dims)).not.toHaveProperty("editedAt");
+  });
+});
