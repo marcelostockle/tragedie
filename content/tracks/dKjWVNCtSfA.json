@@ -6,8 +6,16 @@
   ],
   "album": "Tchokola",
   "link": "https://www.youtube.com/watch?v=dKjWVNCtSfA",
-  "tags": [],
+  "tags": [
+    "electric-guitar.strings",
+    "cowbell.percussion",
+    "gang-vocals.vocals",
+    "bowed-strings.strings",
+    "solo.form",
+    "key-change.harmony",
+    "dance.mood"
+  ],
   "ratings": {},
   "pinned": false,
-  "lastUpdated": "2026-09-09T18:11:08.789Z"
+  "lastUpdated": "2026-12-19T15:10:55.004Z"
 }

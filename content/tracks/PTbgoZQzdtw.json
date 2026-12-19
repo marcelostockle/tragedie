@@ -5,8 +5,29 @@
     "siraph"
   ],
   "link": "https://www.youtube.com/watch?v=PTbgoZQzdtw",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "synth-stab.synth",
+    "filter-sweep.production",
+    "muffled.production",
+    "electric-guitar.strings",
+    "electric-piano.keys",
+    "slap-bass.bass",
+    "wide-stereo.production",
+    "female-vocals.vocals",
+    "bleeps.synth",
+    "dramatic.mood",
+    "distorted-guitar.strings",
+    "energetic.mood",
+    "groovy.mood",
+    "backing-vocals.vocals"
+  ],
+  "ratings": {
+    "richness": 4,
+    "cadence": 5,
+    "bass": 5,
+    "mix": 4,
+    "feeling": 3
+  },
   "pinned": true,
-  "lastUpdated": "2026-08-19T20:58:04.685Z"
+  "lastUpdated": "2026-12-19T12:14:26.031Z"
 }

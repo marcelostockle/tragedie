@@ -6,7 +6,18 @@
   ],
   "album": "VA-11 Hall-A: Prologue (Orignal Soundtrack: Sounds from the Future)",
   "link": "https://www.youtube.com/watch?v=qnjdYKzBx_c",
-  "tags": [],
+  "tags": [
+    "synth-bass.bass",
+    "loop-based.form",
+    "sampling.production",
+    "electronic.genre",
+    "neon.mood",
+    "pad.synth",
+    "laid-back.mood",
+    "oppressive.mood",
+    "electric-guitar.strings",
+    "fade-out.form"
+  ],
   "ratings": {
     "bass": 4,
     "richness": 3,
@@ -15,5 +26,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-24T14:31:47.320Z"
+  "lastUpdated": "2026-12-19T12:07:16.187Z"
 }

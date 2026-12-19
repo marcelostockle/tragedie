@@ -3,9 +3,8 @@
   "facet": "mood",
   "examples": [],
   "related": [
-    {
-      "type": "often-with",
-      "target": "orchestra.instrumentation"
-    }
+    { "type": "not-to-be-confused-with", "target": "grandiose.mood" },
+    { "type": "often-with", "target": "multi-part.form" },
+    { "type": "often-with", "target": "prog.genre" }
   ]
 }

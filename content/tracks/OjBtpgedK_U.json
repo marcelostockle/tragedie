@@ -6,8 +6,29 @@
   ],
   "album": "The Broken Hitchhiking",
   "link": "https://www.youtube.com/watch?v=OjBtpgedK_U",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "ahead-of-the-beat.performance",
+    "female-vocals.vocals",
+    "acoustic-guitar.strings",
+    "tambourine.percussion",
+    "pop.genre",
+    "bossa-nova.genre",
+    "electric-piano.keys",
+    "backing-vocals.vocals",
+    "cheerful.mood",
+    "triangle.percussion",
+    "congas-and-bongos.percussion",
+    "electric-guitar.strings",
+    "reverb-heavy.production",
+    "tremolo.production"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 3,
+    "bass": 3,
+    "mix": 3,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-19T00:15:58.093Z"
+  "lastUpdated": "2026-12-19T12:25:53.353Z"
 }

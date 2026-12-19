@@ -6,7 +6,22 @@
   ],
   "album": "Friends",
   "link": "https://www.youtube.com/watch?v=vFJ5sPaEhpg",
-  "tags": [],
+  "tags": [
+    "upright-bass.bass",
+    "electric-piano.keys",
+    "cross-stick.percussion",
+    "shuffle.rhythm",
+    "extended-chords.harmony",
+    "tremolo.production",
+    "soprano-sax.winds",
+    "absorbing.mood",
+    "laid-back.mood",
+    "playful.mood",
+    "jazz.genre",
+    "walking-bass.bass",
+    "tempo-change.rhythm",
+    "swing.rhythm"
+  ],
   "ratings": {
     "cadence": 3,
     "richness": 5,
@@ -15,5 +30,5 @@
     "feeling": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-09-21T13:32:41.831Z"
+  "lastUpdated": "2026-12-19T12:30:02.806Z"
 }
