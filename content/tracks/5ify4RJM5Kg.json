@@ -6,8 +6,27 @@
   ],
   "album": "Walk me home",
   "link": "https://www.youtube.com/watch?v=5ify4RJM5Kg",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "female-vocals.vocals",
+    "backing-vocals.vocals",
+    "cross-stick.percussion",
+    "tambourine.percussion",
+    "electric-guitar.strings",
+    "electric-piano.keys",
+    "lo-fi.production",
+    "pop.genre",
+    "tension-and-release.harmony",
+    "laid-back.mood",
+    "cheerful.mood",
+    "distorted-guitar.strings"
+  ],
+  "ratings": {
+    "richness": 3,
+    "cadence": 4,
+    "bass": 2,
+    "mix": 1,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-30T15:21:34.561Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

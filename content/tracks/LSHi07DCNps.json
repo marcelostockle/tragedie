@@ -7,7 +7,24 @@
   ],
   "album": "All Nighter, Vol. 10",
   "link": "https://www.youtube.com/watch?v=LSHi07DCNps",
-  "tags": [],
+  "tags": [
+    "pitch-drift.production",
+    "fm-synth.synth",
+    "synth-bass.bass",
+    "vocoder.vocals",
+    "female-vocals.vocals",
+    "auto-tune.vocals",
+    "electric-guitar.strings",
+    "electronic.genre",
+    "riser-buildup.form",
+    "drop.form",
+    "lead-synth.synth",
+    "drum-machine.percussion",
+    "muffled.production",
+    "swagger.mood",
+    "energetic.mood",
+    "dramatic.mood"
+  ],
   "ratings": {
     "bass": 4,
     "mix": 5,
@@ -16,5 +33,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-11-03T14:17:25.949Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

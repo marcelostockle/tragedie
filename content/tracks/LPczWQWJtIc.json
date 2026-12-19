@@ -7,8 +7,31 @@
   ],
   "album": "Bad end syndrome",
   "link": "https://www.youtube.com/watch?v=LPczWQWJtIc",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "articulation-contrast.rhythm",
+    "electric-piano.keys",
+    "synthesized-voice.vocals",
+    "fm-synth.synth",
+    "cross-stick.percussion",
+    "envelope-filter.bass",
+    "roll-buildup.form",
+    "electronic.genre",
+    "funk.genre",
+    "synth-stab.synth",
+    "tension-and-release.harmony",
+    "groovy.mood",
+    "synth-strings.synth",
+    "improvised-percussion.percussion",
+    "piano.keys",
+    "handclaps.percussion"
+  ],
+  "ratings": {
+    "bass": 5,
+    "mix": 4,
+    "feeling": 1,
+    "richness": 4,
+    "cadence": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-30T15:17:28.490Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

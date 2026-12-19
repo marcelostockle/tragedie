@@ -6,8 +6,31 @@
   ],
   "album": "LET'SROCKET!!",
   "link": "https://www.youtube.com/watch?v=QUXsgrAJxYM",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "vocal-samples.vocals",
+    "piano.keys",
+    "saxophone.winds",
+    "fm-synth.synth",
+    "lead-synth.synth",
+    "sped-up.production",
+    "melodic-vocals.vocals",
+    "pad.synth",
+    "electronic.genre",
+    "sampling.production",
+    "synth-stab.synth",
+    "synth-fx.synth",
+    "energetic.mood",
+    "swagger.mood",
+    "echo.production",
+    "loop-based.form"
+  ],
+  "ratings": {
+    "richness": 3,
+    "cadence": 3,
+    "bass": 2,
+    "mix": 4,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-30T15:25:08.961Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

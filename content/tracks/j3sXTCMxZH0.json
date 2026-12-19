@@ -6,7 +6,22 @@
   ],
   "album": "아홉가지기분",
   "link": "https://www.youtube.com/watch?v=j3sXTCMxZH0",
-  "tags": [],
+  "tags": [
+    "environmental-sounds.production",
+    "piano.keys",
+    "female-vocals.vocals",
+    "whisper.vocals",
+    "moving-pan.production",
+    "cross-stick.percussion",
+    "cello.strings",
+    "waltz.rhythm",
+    "dark.mood",
+    "introspective.mood",
+    "key-change.harmony",
+    "string-section.strings",
+    "string-quartet.instrumentation",
+    "gradual-build.form"
+  ],
   "ratings": {
     "richness": 3,
     "cadence": 3,
@@ -15,5 +30,5 @@
     "feeling": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-30T19:07:05.901Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

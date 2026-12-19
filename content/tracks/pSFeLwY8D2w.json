@@ -7,7 +7,20 @@
   ],
   "album": "Transistor Original Soundtrack",
   "link": "https://www.youtube.com/watch?v=pSFeLwY8D2w",
-  "tags": [],
+  "tags": [
+    "drum-machine.percussion",
+    "harp.strings",
+    "soundfont.synth",
+    "electric-piano.keys",
+    "female-vocals.vocals",
+    "reverb-heavy.production",
+    "echo.production",
+    "odd-meter.rhythm",
+    "somber.mood",
+    "fm-synth.synth",
+    "distorted-guitar.strings",
+    "hurtful.mood"
+  ],
   "ratings": {
     "bass": 4,
     "richness": 5,
@@ -16,5 +29,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-08-23T21:48:24.664Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

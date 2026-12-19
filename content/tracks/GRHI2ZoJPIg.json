@@ -8,7 +8,32 @@
   ],
   "album": "+1 (UNKNOWN) -NUMBER",
   "link": "https://www.youtube.com/watch?v=GRHI2ZoJPIg",
-  "tags": [],
+  "tags": [
+    "electric-piano.keys",
+    "synth-brass.synth",
+    "synth-stab.synth",
+    "synth-fx.synth",
+    "vocoder.vocals",
+    "female-vocals.vocals",
+    "electronic.genre",
+    "pop.genre",
+    "bleeps.synth",
+    "dissonance.harmony",
+    "odd-meter.rhythm",
+    "absurd.mood",
+    "vocal-samples.vocals",
+    "soundfont.synth",
+    "flute.winds",
+    "vibraphone.keys",
+    "filter-sweep.production",
+    "pitch-drift.production",
+    "sampling.production",
+    "muffled.production",
+    "glitch.production",
+    "pluck.synth",
+    "breakbeat.rhythm",
+    "through-composed.form"
+  ],
   "ratings": {
     "richness": 5,
     "cadence": 3,
@@ -17,5 +42,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-11-02T15:27:55.373Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }
