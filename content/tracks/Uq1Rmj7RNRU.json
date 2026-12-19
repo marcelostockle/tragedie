@@ -6,14 +6,31 @@
   ],
   "album": "Furi (Original Game Soundtrack)",
   "link": "https://www.youtube.com/watch?v=Uq1Rmj7RNRU",
-  "tags": [],
+  "tags": [
+    "vocoder.vocals",
+    "synth-bass.bass",
+    "rolling-bass.bass",
+    "synth-stab.synth",
+    "fm-synth.synth",
+    "electronic.genre",
+    "pluck.synth",
+    "pad.synth",
+    "lead-synth.synth",
+    "tempo-change.rhythm",
+    "synth-brass.synth",
+    "tense.mood",
+    "tension-and-release.harmony",
+    "multi-part.form",
+    "energetic.mood",
+    "loop-based.form"
+  ],
   "ratings": {
     "bass": 5,
     "cadence": 4,
-    "richness": 2,
+    "richness": 3,
     "mix": 5,
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-13T00:21:26.504Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

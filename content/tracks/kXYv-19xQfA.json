@@ -7,8 +7,21 @@
   ],
   "album": "Jardin",
   "link": "https://www.youtube.com/watch?v=kXYv-19xQfA",
-  "tags": [],
+  "tags": [
+    "fm-synth.synth",
+    "tambourine.percussion",
+    "female-vocals.vocals",
+    "backing-vocals.vocals",
+    "electric-guitar.strings",
+    "reverb-heavy.production",
+    "synth-strings.synth",
+    "electric-piano.keys",
+    "fade-out.form",
+    "pop.genre",
+    "laid-back.mood",
+    "sensual.mood"
+  ],
   "ratings": {},
   "pinned": true,
-  "lastUpdated": "2026-08-19T20:21:51.557Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

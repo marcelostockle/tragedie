@@ -15,6 +15,7 @@
   let query = $state("");
   let show = $state<"all" | "tagged" | "untagged" | "unrated" | "nolink" | "pinned" | "archived">("all");
   let sortBy = $state<string>("title");
+  let reverse = $state(false);
   let groupByArtist = $state(false);
   let adding = $state(false);
 
@@ -53,7 +54,7 @@
               (b.lastUpdated ?? "").localeCompare(a.lastUpdated ?? "") || a.title.localeCompare(b.title)
             : (b.ratings[dim] ?? -1) - (a.ratings[dim] ?? -1),
     );
-    return list;
+    return reverse ? list.reverse() : list;
   });
 
   /** The list as shown: tracks, with a header before each artist when grouping. */
@@ -63,7 +64,7 @@
     const groups = new Map<string, Track[]>();
     for (const t of rows) groups.set(primaryArtist(t), [...(groups.get(primaryArtist(t)) ?? []), t]);
     return [...groups]
-      .sort(([a], [b]) => (a === NO_ARTIST ? 1 : b === NO_ARTIST ? -1 : a.localeCompare(b)))
+      .sort(([a], [b]) => (a === NO_ARTIST ? 1 : b === NO_ARTIST ? -1 : a.localeCompare(b)) * (reverse && sortBy === "artist" ? -1 : 1))
       .flatMap(([artist, tracks]): Item[] => [
         { kind: "group", artist, count: tracks.length },
         ...tracks.map((track): Item => ({ kind: "track", track })),
@@ -159,6 +160,7 @@
             <option value={d.id}>Sort: {d.name.en}</option>
           {/each}
         </select>
+        <label class="inline"><input type="checkbox" bind:checked={reverse} /> Reverse order</label>
         <label class="inline"><input type="checkbox" bind:checked={groupByArtist} /> Group by artist</label>
         {#if show === "nolink" && rows.length}
           <span class="row">

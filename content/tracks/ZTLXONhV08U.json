@@ -6,7 +6,17 @@
   ],
   "album": "Night in the Woods (Original Soundtrack, Vol. 2) (Hold onto Anything)",
   "link": "https://www.youtube.com/watch?v=ZTLXONhV08U",
-  "tags": [],
+  "tags": [
+    "tremolo.production",
+    "electric-piano.keys",
+    "soundfont.synth",
+    "cello.strings",
+    "warm.mood",
+    "peaceful.mood",
+    "piano.keys",
+    "bells.percussion",
+    "improvised-percussion.percussion"
+  ],
   "ratings": {
     "bass": 2,
     "feeling": 5,
@@ -15,5 +25,5 @@
     "cadence": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-10-06T19:18:00.365Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

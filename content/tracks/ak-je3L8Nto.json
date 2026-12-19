@@ -6,7 +6,18 @@
   ],
   "album": "Katawa Shoujo Enigmatic Box of Sound (Original Game Soundtrack Selections)",
   "link": "https://www.youtube.com/watch?v=ak-je3L8Nto",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "odd-meter.rhythm",
+    "soundfont.synth",
+    "acoustic-guitar.strings",
+    "clave.percussion",
+    "vibraphone.keys",
+    "dissonance.harmony",
+    "peaceful.mood",
+    "warm.mood",
+    "whimsy.mood"
+  ],
   "ratings": {
     "bass": 2,
     "richness": 2,
@@ -15,5 +26,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-09T13:33:34.272Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

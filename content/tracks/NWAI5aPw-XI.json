@@ -8,8 +8,36 @@
   ],
   "album": "Ruins Record",
   "link": "https://www.youtube.com/watch?v=NWAI5aPw-XI",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "roll-buildup.form",
+    "synthesized-voice.vocals",
+    "synth-bass.bass",
+    "electric-guitar.strings",
+    "slap-bass.bass",
+    "piano.keys",
+    "synth-fx.synth",
+    "chiptune.synth",
+    "electric-piano.keys",
+    "filter-sweep.production",
+    "drum-machine.percussion",
+    "synth-stab.synth",
+    "through-composed.form",
+    "muffled.production",
+    "extended-chords.harmony",
+    "echo.production",
+    "groovy.mood",
+    "energetic.mood",
+    "electronic.genre",
+    "pop.genre",
+    "dramatic.mood"
+  ],
+  "ratings": {
+    "feeling": 2,
+    "mix": 5,
+    "bass": 5,
+    "richness": 5,
+    "cadence": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-30T15:08:21.763Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

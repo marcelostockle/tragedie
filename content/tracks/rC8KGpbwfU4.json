@@ -6,7 +6,24 @@
   ],
   "album": "First Circle",
   "link": "https://www.youtube.com/watch?v=rC8KGpbwfU4",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "fm-synth.synth",
+    "pitch-drift.production",
+    "electric-guitar.strings",
+    "electric-piano.keys",
+    "vibraphone.keys",
+    "straight-hat.rhythm",
+    "handclaps.percussion",
+    "backing-vocals.vocals",
+    "wordless-vocals.vocals",
+    "melodic-vocals.vocals",
+    "synth-brass.synth",
+    "cheerful.mood",
+    "absorbing.mood",
+    "solo.form",
+    "fade-out.form"
+  ],
   "ratings": {
     "richness": 3,
     "cadence": 5,
@@ -15,5 +32,5 @@
     "feeling": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-09-29T14:54:58.035Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

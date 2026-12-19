@@ -7,8 +7,26 @@
   ],
   "album": "The Velvet Underground & Nico",
   "link": "https://www.youtube.com/watch?v=kSC_IoD-Bxw",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "music-box.keys",
+    "tambourine.percussion",
+    "male-vocals.vocals",
+    "electric-guitar.strings",
+    "rock.genre",
+    "tender.mood",
+    "wide-stereo.production",
+    "lo-fi.production",
+    "backing-vocals.vocals",
+    "dreamy.mood",
+    "fade-out.form"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 2,
+    "bass": 4,
+    "mix": 2,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-23T03:01:51.091Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

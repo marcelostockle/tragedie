@@ -6,7 +6,22 @@
   ],
   "album": "manimani",
   "link": "https://www.youtube.com/watch?v=uV4Wr7FneUQ",
-  "tags": [],
+  "tags": [
+    "synth-stab.synth",
+    "roll-buildup.form",
+    "slap-bass.bass",
+    "pad.synth",
+    "synthesized-voice.vocals",
+    "world-strings.strings",
+    "electronic.genre",
+    "loop-based.form",
+    "improvised-percussion.percussion",
+    "fm-synth.synth",
+    "muffled.production",
+    "filter-sweep.production",
+    "electric-piano.keys",
+    "handclaps.percussion"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 4,
@@ -15,5 +30,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-08-23T17:15:52.483Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

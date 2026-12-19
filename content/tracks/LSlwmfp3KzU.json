@@ -6,7 +6,22 @@
   ],
   "album": "Inigo",
   "link": "https://www.youtube.com/watch?v=LSlwmfp3KzU",
-  "tags": [],
+  "tags": [
+    "echo.production",
+    "reverb-heavy.production",
+    "male-vocals.vocals",
+    "falsetto.vocals",
+    "pluck.synth",
+    "cowbell.percussion",
+    "electric-guitar.strings",
+    "dreamy.mood",
+    "drum-roll-lead-in.form",
+    "backing-vocals.vocals",
+    "pop.genre",
+    "introspective.mood",
+    "synth-stab.synth",
+    "pad.synth"
+  ],
   "ratings": {
     "richness": 2,
     "cadence": 2,
@@ -15,5 +30,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-29T17:36:00.631Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

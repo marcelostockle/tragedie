@@ -8,7 +8,20 @@
   ],
   "album": "PERSONA5 ORIGINAL SOUNDTRACK",
   "link": "https://www.youtube.com/watch?v=lvuHvXsZPrk",
-  "tags": [],
+  "tags": [
+    "distorted-guitar.strings",
+    "distorted-bass.bass",
+    "big-drums.percussion",
+    "backing-vocals.vocals",
+    "female-vocals.vocals",
+    "tense.mood",
+    "groovy.mood",
+    "piano.keys",
+    "string-section.strings",
+    "electronic.genre",
+    "mechanical.mood",
+    "dramatic.mood"
+  ],
   "ratings": {
     "cadence": 4,
     "bass": 5,
@@ -17,5 +30,5 @@
     "feeling": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-09-21T19:00:10.910Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

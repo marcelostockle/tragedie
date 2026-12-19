@@ -6,8 +6,27 @@
   ],
   "album": "don't wait",
   "link": "https://www.youtube.com/watch?v=fBSiXgDOw6A",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "vibrato.production",
+    "female-vocals.vocals",
+    "electric-guitar.strings",
+    "wide-stereo.production",
+    "laid-back.mood",
+    "piano.keys",
+    "synth-stab.synth",
+    "pop.genre",
+    "slide-guitar.strings",
+    "pipe-organ.keys",
+    "backing-vocals.vocals",
+    "fade-out.form"
+  ],
+  "ratings": {
+    "richness": 3,
+    "bass": 1,
+    "mix": 4,
+    "feeling": 3,
+    "cadence": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-30T12:57:36.217Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

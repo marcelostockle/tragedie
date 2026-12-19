@@ -6,8 +6,25 @@
   ],
   "album": "Enema Of The State",
   "link": "https://www.youtube.com/watch?v=SB3wAJjJP6c",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "rock.genre",
+    "rock-band.instrumentation",
+    "male-vocals.vocals",
+    "electric-guitar.strings",
+    "palm-muting.strings",
+    "introspective.mood",
+    "linear-pattern.rhythm",
+    "backing-vocals.vocals",
+    "dramatic.mood",
+    "dry.production"
+  ],
+  "ratings": {
+    "richness": 3,
+    "cadence": 5,
+    "bass": 1,
+    "mix": 2,
+    "feeling": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-09-02T21:27:50.719Z"
+  "lastUpdated": "2026-12-19T00:12:34.001Z"
 }

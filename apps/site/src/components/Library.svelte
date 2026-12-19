@@ -19,6 +19,7 @@
 
   let query = $state("");
   let sortBy = $state("title");
+  let reverse = $state(false);
   let selectedTags = $state<string[]>([]);
   /** Hover previews a track; click locks it. A locked track wins over the preview. */
   let previewId = $state<string | null>(null);
@@ -83,7 +84,7 @@
       if (!q) return true;
       return `${t.title} ${t.artists.join(" ")} ${t.album ?? ""}`.toLowerCase().includes(q);
     });
-    return list.sort((a, b) => {
+    list.sort((a, b) => {
       if (sortBy !== "title") {
         // Highest first; tracks that were not rated on this dimension go last.
         const d = (b.ratings[sortBy] ?? -1) - (a.ratings[sortBy] ?? -1);
@@ -91,6 +92,7 @@
       }
       return a.title.localeCompare(b.title, locale);
     });
+    return reverse ? list.reverse() : list;
   });
 
   const activeId = $derived(lockedId ?? previewId);
@@ -147,6 +149,9 @@
             {#each dict.dimensions as d (d.id)}<option value={d.id}>{d.name}</option>{/each}
           </select>
         </label>
+        <button type="button" class="reverse" aria-pressed={reverse} title={ui.sortReverse} aria-label={ui.sortReverse} onclick={() => (reverse = !reverse)}>
+          {reverse ? "↑" : "↓"}
+        </button>
       </div>
 
       <details class="filter">
@@ -260,6 +265,8 @@
   .controls { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-bottom: 0.6rem; }
   .controls input { flex: 1; min-width: 14rem; padding: 0.4rem 0.6rem; border: 1px solid var(--line); border-radius: 0.4rem; background: var(--chip-bg); }
   .controls label { display: flex; gap: 0.4rem; align-items: center; }
+  .reverse { padding: 0.3rem 0.6rem; border: 1px solid var(--line); border-radius: 0.4rem; background: var(--chip-bg); cursor: pointer; }
+  .reverse[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
   select { padding: 0.35rem 0.4rem; border: 1px solid var(--line); border-radius: 0.4rem; background: var(--chip-bg); }
 
   .filter { margin-bottom: 0.6rem; }

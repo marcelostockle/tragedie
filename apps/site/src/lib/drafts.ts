@@ -6,11 +6,13 @@ export interface Draft {
   tags: string[];
   ratings: Record<string, number>;
   pinned: boolean;
+  /** When this draft was last edited here (ISO). Absent on a track's published state. */
+  editedAt?: string;
 }
 
 export const baseline = (t: PublicTrack): Draft => ({ tags: t.tags, ratings: t.ratings, pinned: t.pinned });
 
-/** Tags compare as a set (order is not a change); ratings compare key by key. */
+/** Tags compare as a set (order is not a change); ratings compare key by key. `editedAt` is not content. */
 export function sameDraft(a: Draft, b: Draft): boolean {
   if (a.pinned !== b.pinned) return false;
   if (a.tags.length !== b.tags.length || !a.tags.every((t) => b.tags.includes(t))) return false;
@@ -31,7 +33,8 @@ export function toTrack(t: PublicTrack, d: Draft, now: Date): Track {
     pinned: d.pinned,
     // Archived tracks are not in the public data, so nothing here is ever archived.
     archived: false,
-    lastUpdated: now.toISOString(),
+    // The moment of the edit, not of the download, so the order of edits survives a batch.
+    lastUpdated: d.editedAt ?? now.toISOString(),
   };
 }
 
@@ -50,7 +53,12 @@ export function sanitize(
   pinnedFallback = false,
 ): Draft | null {
   if (typeof raw !== "object" || raw === null) return null;
-  const { tags, ratings, pinned } = raw as { tags?: unknown; ratings?: unknown; pinned?: unknown };
+  const { tags, ratings, pinned, editedAt } = raw as {
+    tags?: unknown;
+    ratings?: unknown;
+    pinned?: unknown;
+    editedAt?: unknown;
+  };
   if (!Array.isArray(tags) || typeof ratings !== "object" || ratings === null) return null;
   const cleanTags = [...new Set(tags.filter((x): x is string => typeof x === "string" && knownTags.has(x)))];
   const cleanRatings: Record<string, number> = {};
@@ -59,5 +67,12 @@ export function sanitize(
       cleanRatings[dim] = v as number;
     }
   }
-  return { tags: cleanTags, ratings: cleanRatings, pinned: typeof pinned === "boolean" ? pinned : pinnedFallback };
+  // Re-serialised, so only a real date survives and the file always gets a valid timestamp.
+  const when = typeof editedAt === "string" && !Number.isNaN(Date.parse(editedAt)) ? new Date(editedAt).toISOString() : null;
+  return {
+    tags: cleanTags,
+    ratings: cleanRatings,
+    pinned: typeof pinned === "boolean" ? pinned : pinnedFallback,
+    ...(when ? { editedAt: when } : {}),
+  };
 }
