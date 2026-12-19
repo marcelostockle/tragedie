@@ -408,7 +408,7 @@
   aside li button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 0.35rem 0.7rem; cursor: pointer; }
   aside li button:hover { background: var(--band); }
   aside li button.active { background: color-mix(in srgb, var(--accent) 18%, transparent); }
-  .group { position: sticky; top: 0; padding: 0.3rem 0.7rem; font-weight: 600; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .group { position: sticky; top: 0; display: flex; justify-content: end; gap: 0.4rem; padding: 0.3rem 0.7rem; font-weight: 600; background: var(--bg); border-bottom: 1px solid var(--line); }
   .inline { display: flex; gap: 0.4rem; align-items: center; }
   .artist { display: block; color: var(--muted); font-size: 0.9em; }
   .dot, .star { color: var(--accent); }

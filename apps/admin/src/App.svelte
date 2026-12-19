@@ -228,7 +228,7 @@
   li button.archived.active, li button.archived:hover { opacity: 0.8; }
   .artist { display: block; opacity: 0.65; font-size: 0.9em; }
   main { padding: 1rem 1.5rem; overflow-y: auto; }
-  .group { position: sticky; top: 0; padding: 0.3rem 0.7rem; font-weight: 600; background: Canvas; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+  .group { position: sticky; top: 0; display: flex; justify-content: end; gap: 0.4rem; padding: 0.3rem 0.7rem; font-weight: 600; background: Canvas; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
   .inline { display: flex; gap: 0.4rem; align-items: center; }
   .row { display: flex; justify-content: space-between; align-items: center; }
   .hint { opacity: 0.6; }
