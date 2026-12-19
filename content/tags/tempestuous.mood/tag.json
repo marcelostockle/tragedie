@@ -5,7 +5,7 @@
   "related": [
     { "type": "not-to-be-confused-with", "target": "aggressive.mood" },
     { "type": "not-to-be-confused-with", "target": "dramatic.mood" },
-    { "type": "not-to-be-confused-with", "target": "epic.mood" },
+    { "type": "not-to-be-confused-with", "target": "grandiose.mood" },
     { "type": "contrasts", "target": "peaceful.mood" },
     { "type": "often-with", "target": "classical.genre" }
   ]
