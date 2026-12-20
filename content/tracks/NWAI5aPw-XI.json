@@ -26,10 +26,11 @@
     "extended-chords.harmony",
     "echo.production",
     "groovy.mood",
-    "energetic.mood",
+    "euphoric.mood",
     "electronic.genre",
     "pop.genre",
-    "dramatic.mood"
+    "dramatic.mood",
+    "energetic.mood"
   ],
   "ratings": {
     "feeling": 2,
@@ -39,5 +40,5 @@
     "cadence": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-12-19T00:12:34.001Z"
+  "lastUpdated": "2026-12-20T00:59:25.926Z"
 }

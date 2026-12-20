@@ -13,9 +13,10 @@
     "power-chords.harmony",
     "rock-band.instrumentation",
     "backing-vocals.vocals",
-    "aggressive.mood",
     "passionate.mood",
-    "echo.production"
+    "echo.production",
+    "energetic.mood",
+    "aggressive.mood"
   ],
   "ratings": {
     "cadence": 3,
@@ -25,5 +26,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-12-19T00:12:34.001Z"
+  "lastUpdated": "2026-12-20T01:02:39.238Z"
 }

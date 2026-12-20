@@ -16,7 +16,8 @@
     "muffled.production",
     "passionate.mood",
     "vibrato.production",
-    "melodic-vocals.vocals"
+    "melodic-vocals.vocals",
+    "energetic.mood"
   ],
   "ratings": {
     "cadence": 2,
@@ -26,5 +27,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-12-12T21:45:17.722Z"
+  "lastUpdated": "2026-12-20T01:04:32.989Z"
 }

@@ -15,7 +15,7 @@
     "chiptune.synth",
     "world-strings.strings",
     "synth-bass.bass",
-    "energetic.mood",
+    "euphoric.mood",
     "cheerful.mood",
     "synth-stab.synth",
     "drum-machine.percussion",
@@ -25,7 +25,8 @@
     "electronic.genre",
     "tresillo.rhythm",
     "four-on-the-floor.rhythm",
-    "world-percussion.percussion"
+    "world-percussion.percussion",
+    "energetic.mood"
   ],
   "ratings": {
     "mix": 5,
@@ -35,5 +36,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-12-06T00:00:02.905Z"
+  "lastUpdated": "2026-12-20T00:56:15.809Z"
 }

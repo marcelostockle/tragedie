@@ -17,13 +17,13 @@
     "backing-vocals.vocals",
     "playful.mood",
     "passionate.mood",
-    "energetic.mood",
     "choir.vocals",
     "tapping.strings",
     "palm-muting.strings",
     "chromatic.harmony",
     "solo.form",
-    "power-chords.harmony"
+    "power-chords.harmony",
+    "energetic.mood"
   ],
   "ratings": {
     "richness": 1,
@@ -33,5 +33,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-12-10T13:42:51.276Z"
+  "lastUpdated": "2026-12-20T00:52:50.637Z"
 }

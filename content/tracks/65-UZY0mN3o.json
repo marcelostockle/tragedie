@@ -19,14 +19,14 @@
     "horn-section.winds",
     "vibraphone.keys",
     "pizzicato.strings",
-    "energetic.mood",
     "dance.mood",
     "playful.mood",
     "flute.winds",
     "muted-brass.winds",
     "swing.rhythm",
     "ornamented.performance",
-    "ahead-of-the-beat.performance"
+    "ahead-of-the-beat.performance",
+    "energetic.mood"
   ],
   "ratings": {
     "richness": 5,
@@ -36,5 +36,5 @@
     "bass": 2
   },
   "pinned": true,
-  "lastUpdated": "2026-12-04T22:29:19.902Z"
+  "lastUpdated": "2026-12-20T00:52:35.016Z"
 }

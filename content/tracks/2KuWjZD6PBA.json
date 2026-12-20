@@ -18,12 +18,12 @@
     "pop.genre",
     "hammond-organ.keys",
     "synth-strings.synth",
-    "energetic.mood",
     "swagger.mood",
     "groovy.mood",
     "fade-out.form",
     "articulation-contrast.rhythm",
-    "palm-muting.strings"
+    "palm-muting.strings",
+    "energetic.mood"
   ],
   "ratings": {
     "cadence": 3,
@@ -33,5 +33,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-12-14T23:08:28.968Z"
+  "lastUpdated": "2026-12-20T00:49:25.713Z"
 }

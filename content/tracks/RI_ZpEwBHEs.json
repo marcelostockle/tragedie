@@ -14,7 +14,7 @@
     "riser-buildup.form",
     "roll-buildup.form",
     "electronic.genre",
-    "energetic.mood",
+    "euphoric.mood",
     "swagger.mood",
     "drum-machine.percussion",
     "sidechain-compression.production",
@@ -27,7 +27,8 @@
     "vocal-samples.vocals",
     "frantic.mood",
     "melodic-vocals.vocals",
-    "synth-fx.synth"
+    "synth-fx.synth",
+    "energetic.mood"
   ],
   "ratings": {
     "mix": 5,
@@ -37,5 +38,5 @@
     "cadence": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-12-12T22:17:44.483Z"
+  "lastUpdated": "2026-12-20T00:44:57.823Z"
 }

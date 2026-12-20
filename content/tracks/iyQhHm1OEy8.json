@@ -14,14 +14,14 @@
     "rock.genre",
     "backing-vocals.vocals",
     "synth-strings.synth",
-    "energetic.mood",
     "aggressive.mood",
     "synth-brass.synth",
     "shredding.strings",
     "solo.form",
     "tapping.strings",
     "double-bass-drumming.percussion",
-    "rock-band.instrumentation"
+    "rock-band.instrumentation",
+    "energetic.mood"
   ],
   "ratings": {
     "richness": 2,
@@ -31,5 +31,5 @@
     "feeling": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-12-12T21:42:59.479Z"
+  "lastUpdated": "2026-12-20T00:48:28.947Z"
 }

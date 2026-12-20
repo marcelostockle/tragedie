@@ -17,9 +17,9 @@
     "muted-brass.winds",
     "dance.mood",
     "somber.mood",
-    "energetic.mood",
     "electric-guitar.strings",
-    "vocal-harmonies.vocals"
+    "vocal-harmonies.vocals",
+    "energetic.mood"
   ],
   "ratings": {
     "mix": 4,
@@ -29,5 +29,5 @@
     "cadence": 2
   },
   "pinned": true,
-  "lastUpdated": "2026-12-08T03:51:41.004Z"
+  "lastUpdated": "2026-12-20T00:53:10.179Z"
 }
