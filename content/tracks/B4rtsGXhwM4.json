@@ -23,7 +23,8 @@
     "flute.winds",
     "gradual-build.form",
     "harpsichord.keys",
-    "rasgueo.strings"
+    "rasgueo.strings",
+    "tempestuous.mood"
   ],
   "ratings": {
     "feeling": 5,
@@ -33,5 +34,5 @@
     "cadence": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-12-15T11:54:48.400Z"
+  "lastUpdated": "2026-12-20T22:11:47.328Z"
 }

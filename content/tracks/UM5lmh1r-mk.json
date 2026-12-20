@@ -7,8 +7,32 @@
     "鏡音リン"
   ],
   "link": "https://www.youtube.com/watch?v=UM5lmh1r-mk",
-  "tags": [],
-  "ratings": {},
-  "pinned": false,
-  "lastUpdated": "2026-12-14T23:06:49.003Z"
+  "tags": [
+    "breakdown.form",
+    "pop.genre",
+    "rock.genre",
+    "electric-piano.keys",
+    "piano.keys",
+    "dramatic.mood",
+    "cheerful.mood",
+    "passionate.mood",
+    "handclaps.percussion",
+    "ahead-of-the-beat.performance",
+    "sampling.production",
+    "glitch.production",
+    "electric-guitar.strings",
+    "backing-vocals.vocals",
+    "vocal-samples.vocals",
+    "synthesized-voice.vocals",
+    "horn-stabs.winds"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 4,
+    "bass": 2,
+    "mix": 5,
+    "feeling": 5
+  },
+  "pinned": true,
+  "lastUpdated": "2026-12-20T21:24:58.668Z"
 }

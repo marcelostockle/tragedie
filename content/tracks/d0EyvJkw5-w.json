@@ -6,7 +6,22 @@
   ],
   "album": "EURO-COUNTRY",
   "link": "https://www.youtube.com/watch?v=d0EyvJkw5-w",
-  "tags": [],
+  "tags": [
+    "electric-guitar.strings",
+    "piano.keys",
+    "extended-technique.performance",
+    "wide-stereo.production",
+    "female-vocals.vocals",
+    "roomy.production",
+    "slide-guitar.strings",
+    "country.genre",
+    "pop.genre",
+    "linear-pattern.rhythm",
+    "passionate.mood",
+    "hurtful.mood",
+    "breakdown.form",
+    "bowed-strings.strings"
+  ],
   "ratings": {
     "feeling": 5,
     "mix": 2,
@@ -15,5 +30,5 @@
     "bass": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-10-14T18:20:12.515Z"
+  "lastUpdated": "2026-12-20T21:29:23.770Z"
 }

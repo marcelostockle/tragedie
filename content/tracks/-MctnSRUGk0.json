@@ -6,8 +6,26 @@
   ],
   "album": "e-COMMERCE GODDESS OF CYBER MONDAY",
   "link": "https://www.youtube.com/watch?v=-MctnSRUGk0",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "fretless-bass.bass",
+    "electronic.genre",
+    "extended-chords.harmony",
+    "electric-piano.keys",
+    "laid-back.mood",
+    "cynical.mood",
+    "drum-machine.percussion",
+    "ahead-of-the-beat.performance",
+    "sampling.production",
+    "fm-synth.synth",
+    "vocal-samples.vocals"
+  ],
+  "ratings": {
+    "cadence": 2,
+    "richness": 5,
+    "bass": 2,
+    "mix": 4,
+    "feeling": 1
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-14T23:07:39.387Z"
+  "lastUpdated": "2026-12-20T21:23:41.688Z"
 }

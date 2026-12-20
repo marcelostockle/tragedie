@@ -6,7 +6,22 @@
   ],
   "album": "Six Degrees of Inner Turbulence",
   "link": "https://www.youtube.com/watch?v=W2uuu5YRi18",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "odd-meter.rhythm",
+    "distorted-guitar.strings",
+    "epic.mood",
+    "lead-synth.synth",
+    "male-vocals.vocals",
+    "prog.genre",
+    "rock.genre",
+    "backing-vocals.vocals",
+    "changing-meter.rhythm",
+    "cheerful.mood",
+    "double-bass-drumming.percussion",
+    "tense.mood",
+    "solo.form"
+  ],
   "ratings": {
     "richness": 2,
     "cadence": 3,
@@ -15,5 +30,5 @@
     "feeling": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-10-06T14:58:41.512Z"
+  "lastUpdated": "2026-12-20T21:52:53.165Z"
 }
