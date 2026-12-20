@@ -1,0 +1,12 @@
+{
+  "id": "euphoric.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "energetic.mood" },
+    { "type": "not-to-be-confused-with", "target": "cheerful.mood" },
+    { "type": "often-with", "target": "drop.form" },
+    { "type": "often-with", "target": "riser-buildup.form" },
+    { "type": "often-with", "target": "rolling-bass.bass" }
+  ]
+}

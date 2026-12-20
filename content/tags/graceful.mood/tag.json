@@ -1,0 +1,11 @@
+{
+  "id": "graceful.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "somber.mood" },
+    { "type": "not-to-be-confused-with", "target": "playful.mood" },
+    { "type": "not-to-be-confused-with", "target": "smooth.mood" },
+    { "type": "not-to-be-confused-with", "target": "tender.mood" }
+  ]
+}

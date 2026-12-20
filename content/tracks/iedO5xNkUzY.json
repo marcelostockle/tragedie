@@ -21,10 +21,11 @@
     "steelpan.keys",
     "synth-bass.bass",
     "absurd.mood",
-    "energetic.mood",
+    "euphoric.mood",
     "cheerful.mood",
     "riser-buildup.form",
-    "electric-piano.keys"
+    "electric-piano.keys",
+    "energetic.mood"
   ],
   "ratings": {
     "bass": 5,
@@ -34,5 +35,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-12-14T23:08:28.968Z"
+  "lastUpdated": "2026-12-20T00:54:58.682Z"
 }

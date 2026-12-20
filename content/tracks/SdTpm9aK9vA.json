@@ -19,7 +19,8 @@
     "pop.genre",
     "horn-section.winds",
     "passionate.mood",
-    "tension-and-release.harmony"
+    "tension-and-release.harmony",
+    "energetic.mood"
   ],
   "ratings": {
     "richness": 4,
@@ -29,5 +30,5 @@
     "bass": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-12-07T19:50:40.621Z"
+  "lastUpdated": "2026-12-20T01:07:46.153Z"
 }

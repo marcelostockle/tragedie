@@ -17,9 +17,9 @@
     "bleeps.synth",
     "dramatic.mood",
     "distorted-guitar.strings",
-    "energetic.mood",
     "groovy.mood",
-    "backing-vocals.vocals"
+    "backing-vocals.vocals",
+    "energetic.mood"
   ],
   "ratings": {
     "richness": 4,
@@ -29,5 +29,5 @@
     "feeling": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-12-19T12:14:26.031Z"
+  "lastUpdated": "2026-12-20T00:53:21.960Z"
 }
