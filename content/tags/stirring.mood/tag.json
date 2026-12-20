@@ -1,0 +1,11 @@
+{
+  "id": "stirring.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "grandiose.mood" },
+    { "type": "not-to-be-confused-with", "target": "heartfelt.mood" },
+    { "type": "not-to-be-confused-with", "target": "euphoric.mood" },
+    { "type": "not-to-be-confused-with", "target": "passionate.mood" }
+  ]
+}
