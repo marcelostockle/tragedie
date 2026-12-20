@@ -18,7 +18,8 @@
     "vocal-call-and-response.form",
     "melancholic.mood",
     "heartfelt.mood",
-    "tension-and-release.harmony"
+    "tension-and-release.harmony",
+    "stirring.mood"
   ],
   "ratings": {
     "bass": 3,
@@ -28,5 +29,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-12-14T23:08:28.968Z"
+  "lastUpdated": "2026-12-20T22:35:45.503Z"
 }

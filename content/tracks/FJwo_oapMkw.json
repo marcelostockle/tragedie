@@ -18,7 +18,8 @@
     "compound-meter.rhythm",
     "bowed-strings.strings",
     "pizzicato.strings",
-    "roomy.production"
+    "roomy.production",
+    "stirring.mood"
   ],
   "ratings": {
     "bass": 3,
@@ -28,5 +29,5 @@
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-12-03T04:09:40.420Z"
+  "lastUpdated": "2026-12-20T22:20:31.713Z"
 }

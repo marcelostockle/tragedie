@@ -35,7 +35,8 @@
     "fade-out.form",
     "breakdown.form",
     "growl-bass.bass",
-    "vibraphone.keys"
+    "vibraphone.keys",
+    "stirring.mood"
   ],
   "ratings": {
     "mix": 5,
@@ -45,5 +46,5 @@
     "bass": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-12-02T18:00:22.520Z"
+  "lastUpdated": "2026-12-20T22:13:31.937Z"
 }
