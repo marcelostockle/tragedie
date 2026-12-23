@@ -6,7 +6,22 @@
   ],
   "album": "Lumière",
   "link": "https://www.youtube.com/watch?v=vL4piAmiaoQ",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "vibraphone.keys",
+    "female-vocals.vocals",
+    "hammond-organ.keys",
+    "tambourine.percussion",
+    "synth-stab.synth",
+    "changing-meter.rhythm",
+    "melodic-bass.bass",
+    "backing-vocals.vocals",
+    "laid-back.mood",
+    "cheerful.mood",
+    "playful.mood",
+    "dry.production",
+    "pop.genre"
+  ],
   "ratings": {
     "bass": 3,
     "mix": 3,
@@ -15,5 +30,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-04T19:13:00.075Z"
+  "lastUpdated": "2026-12-23T03:37:05.607Z"
 }

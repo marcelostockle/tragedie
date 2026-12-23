@@ -6,8 +6,23 @@
   ],
   "album": "A Hat in Time (Original Game Soundtrack)",
   "link": "https://www.youtube.com/watch?v=drT1uOViuz4",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "piano.keys",
+    "electric-piano.keys",
+    "echo.production",
+    "synth-strings.synth",
+    "environmental-sounds.production",
+    "marimba.keys",
+    "peaceful.mood",
+    "introspective.mood"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 3,
+    "bass": 3,
+    "mix": 5,
+    "feeling": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-14T14:39:41.746Z"
+  "lastUpdated": "2026-12-23T01:56:23.491Z"
 }

@@ -6,8 +6,24 @@
   ],
   "album": "Peanut",
   "link": "https://www.youtube.com/watch?v=v1MkGkuP2ag",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "acoustic-guitar.strings",
+    "male-vocals.vocals",
+    "warm.mood",
+    "fingerpicking.strings",
+    "voice-and-guitar.instrumentation",
+    "morose.mood",
+    "electric-piano.keys",
+    "dissonance.harmony",
+    "peaceful.mood"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 2,
+    "bass": 1,
+    "mix": 3,
+    "feeling": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-14T23:05:00.880Z"
+  "lastUpdated": "2026-12-21T05:21:02.398Z"
 }

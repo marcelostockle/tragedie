@@ -6,7 +6,28 @@
   ],
   "album": "Sparks",
   "link": "https://www.youtube.com/watch?v=hyiar53Q8tw",
-  "tags": [],
+  "tags": [
+    "tremolo.production",
+    "slowed-down.production",
+    "synth-bass.bass",
+    "vocal-samples.vocals",
+    "synth-fx.synth",
+    "electronic.genre",
+    "fm-synth.synth",
+    "finger-snaps.percussion",
+    "handclaps.percussion",
+    "shaker.percussion",
+    "filter-sweep.production",
+    "electric-guitar.strings",
+    "moving-pan.production",
+    "drum-machine.percussion",
+    "dark.mood",
+    "cynical.mood",
+    "arpeggio.synth",
+    "sampling.production",
+    "harp.strings",
+    "oppressive.mood"
+  ],
   "ratings": {
     "bass": 3,
     "mix": 5,
@@ -15,5 +36,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-10-08T13:40:08.522Z"
+  "lastUpdated": "2026-12-21T23:33:19.248Z"
 }

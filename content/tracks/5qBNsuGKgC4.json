@@ -7,8 +7,28 @@
   ],
   "album": "About That... Paradise Killer B-Sides",
   "link": "https://www.youtube.com/watch?v=5qBNsuGKgC4",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "electric-piano.keys",
+    "triangle.percussion",
+    "congas-and-bongos.percussion",
+    "chimes.percussion",
+    "smooth.mood",
+    "horn-stabs.winds",
+    "slap-bass.bass",
+    "horn-section.winds",
+    "laid-back.mood",
+    "groovy.mood",
+    "saxophone.winds",
+    "tension-and-release.harmony",
+    "pop.genre"
+  ],
+  "ratings": {
+    "bass": 3,
+    "mix": 3,
+    "feeling": 3,
+    "richness": 4,
+    "cadence": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-09-04T14:52:56.713Z"
+  "lastUpdated": "2026-12-21T23:13:49.027Z"
 }

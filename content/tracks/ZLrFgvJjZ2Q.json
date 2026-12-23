@@ -6,8 +6,27 @@
   ],
   "album": "should have been",
   "link": "https://www.youtube.com/watch?v=ZLrFgvJjZ2Q",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "pad.synth",
+    "felt-piano.keys",
+    "breakbeat.rhythm",
+    "synth-fx.synth",
+    "lead-synth.synth",
+    "synth-stab.synth",
+    "tempo-change.rhythm",
+    "changing-meter.rhythm",
+    "aggressive.mood",
+    "electronic.genre",
+    "roomy.production",
+    "dark.mood"
+  ],
+  "ratings": {
+    "richness": 2,
+    "cadence": 2,
+    "bass": 1,
+    "mix": 4,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-13T17:02:08.861Z"
+  "lastUpdated": "2026-12-22T11:27:03.155Z"
 }

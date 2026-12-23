@@ -6,7 +6,19 @@
   ],
   "album": "Silvio",
   "link": "https://www.youtube.com/watch?v=HtPPT1islj0",
-  "tags": [],
+  "tags": [
+    "acoustic-guitar.strings",
+    "fingerpicking.strings",
+    "male-vocals.vocals",
+    "roomy.production",
+    "voice-and-guitar.instrumentation",
+    "singer-songwriter.genre",
+    "trova.genre",
+    "tender.mood",
+    "cheerful.mood",
+    "tension-and-release.harmony",
+    "a-cappella.vocals"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 4,
@@ -15,5 +27,5 @@
     "mix": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-13T11:59:20.733Z"
+  "lastUpdated": "2026-12-23T04:41:21.886Z"
 }

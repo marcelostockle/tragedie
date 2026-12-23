@@ -6,8 +6,35 @@
   ],
   "album": "Astronomy",
   "link": "https://www.youtube.com/watch?v=WEPyG5KG9hw",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "synth-stab.synth",
+    "piano.keys",
+    "electric-piano.keys",
+    "synth-fx.synth",
+    "female-vocals.vocals",
+    "backing-vocals.vocals",
+    "compound-meter.rhythm",
+    "electric-guitar.strings",
+    "synth-strings.synth",
+    "electronic.genre",
+    "pop.genre",
+    "reversed-sound.production",
+    "odd-meter.rhythm",
+    "heartfelt.mood",
+    "introspective.mood",
+    "stirring.mood",
+    "wonder.mood",
+    "echo.production",
+    "tension-and-release.harmony",
+    "synth-bass.bass"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 3,
+    "bass": 5,
+    "mix": 5,
+    "feeling": 5
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-17T20:32:08.657Z"
+  "lastUpdated": "2026-12-22T02:43:45.125Z"
 }

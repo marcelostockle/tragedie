@@ -6,7 +6,20 @@
   ],
   "album": "Nearness Of You: The Ballad Book",
   "link": "https://www.youtube.com/watch?v=Orxg1MnH7ZA",
-  "tags": [],
+  "tags": [
+    "saxophone.winds",
+    "brushes.percussion",
+    "electric-guitar.strings",
+    "male-vocals.vocals",
+    "fingerpicking.strings",
+    "piano.keys",
+    "solo.form",
+    "romantic.mood",
+    "tender.mood",
+    "singer-songwriter.genre",
+    "fade-out.form",
+    "peaceful.mood"
+  ],
   "ratings": {
     "bass": 4,
     "richness": 5,
@@ -15,5 +28,5 @@
     "mix": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-08-29T21:40:56.351Z"
+  "lastUpdated": "2026-12-22T11:20:05.867Z"
 }

@@ -6,8 +6,24 @@
   ],
   "album": "Metal Wolf Chaos XD OST",
   "link": "https://www.youtube.com/watch?v=ubGKlCYS9W8",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "absurd.mood",
+    "wide-stereo.production",
+    "electric-guitar.strings",
+    "saxophone.winds",
+    "wordless-vocals.vocals",
+    "sampling.production",
+    "shaker.percussion",
+    "handclaps.percussion",
+    "ahead-of-the-beat.performance"
+  ],
+  "ratings": {
+    "bass": 5,
+    "mix": 4,
+    "feeling": 2,
+    "richness": 3,
+    "cadence": 1
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-06T14:04:24.533Z"
+  "lastUpdated": "2026-12-22T02:31:00.126Z"
 }

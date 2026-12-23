@@ -6,14 +6,34 @@
   ],
   "album": "METRO JAMMERS 2",
   "link": "https://www.youtube.com/watch?v=kOge5fX35ck",
-  "tags": [],
+  "tags": [
+    "cross-stick.percussion",
+    "vocal-samples.vocals",
+    "arpeggio.synth",
+    "electric-piano.keys",
+    "riser-buildup.form",
+    "lead-synth.synth",
+    "synth-bass.bass",
+    "scratching.synth",
+    "filter-sweep.production",
+    "articulation-contrast.rhythm",
+    "synth-stab.synth",
+    "euphoric.mood",
+    "energetic.mood",
+    "groovy.mood",
+    "roll-buildup.form",
+    "shaker.percussion",
+    "electronic.genre",
+    "fm-synth.synth",
+    "chimes.percussion"
+  ],
   "ratings": {
-    "richness": 5,
+    "richness": 4,
     "cadence": 4,
     "bass": 5,
     "mix": 4,
     "feeling": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-11-02T14:57:02.836Z"
+  "lastUpdated": "2026-12-21T18:02:58.980Z"
 }

@@ -6,7 +6,22 @@
   ],
   "album": "El silencio de las 4",
   "link": "https://www.youtube.com/watch?v=tPsvobjjKZM",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "lo-fi.production",
+    "vibraphone.keys",
+    "female-vocals.vocals",
+    "soft-vocals.vocals",
+    "cross-stick.percussion",
+    "smoky.mood",
+    "morose.mood",
+    "romantic.mood",
+    "tender.mood",
+    "muted-brass.winds",
+    "trumpet.winds",
+    "pop.genre",
+    "backing-vocals.vocals"
+  ],
   "ratings": {
     "cadence": 3,
     "richness": 5,
@@ -14,6 +29,6 @@
     "mix": 4,
     "feeling": 3
   },
-  "pinned": false,
-  "lastUpdated": "2026-08-30T18:02:40.804Z"
+  "pinned": true,
+  "lastUpdated": "2026-12-22T12:44:31.388Z"
 }

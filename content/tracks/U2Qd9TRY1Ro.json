@@ -8,7 +8,18 @@
   ],
   "album": "PERSONA5 ORIGINAL SOUNDTRACK",
   "link": "https://www.youtube.com/watch?v=U2Qd9TRY1Ro",
-  "tags": [],
+  "tags": [
+    "electric-guitar.strings",
+    "electric-piano.keys",
+    "moving-pan.production",
+    "echo.production",
+    "female-vocals.vocals",
+    "heartfelt.mood",
+    "morose.mood",
+    "peaceful.mood",
+    "key-change.harmony",
+    "fade-out.form"
+  ],
   "ratings": {
     "cadence": 4,
     "richness": 4,
@@ -17,5 +28,5 @@
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-09-21T19:10:38.136Z"
+  "lastUpdated": "2026-12-21T04:47:04.828Z"
 }

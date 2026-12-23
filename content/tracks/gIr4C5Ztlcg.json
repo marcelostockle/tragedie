@@ -6,7 +6,20 @@
   ],
   "album": "Crypt of the Necrodancer OST",
   "link": "https://www.youtube.com/watch?v=gIr4C5Ztlcg",
-  "tags": [],
+  "tags": [
+    "shuffle.rhythm",
+    "fm-synth.synth",
+    "synth-bass.bass",
+    "synth-strings.synth",
+    "lead-synth.synth",
+    "electronic.genre",
+    "rock.genre",
+    "wide-stereo.production",
+    "synth-stab.synth",
+    "swagger.mood",
+    "groovy.mood",
+    "breakbeat.rhythm"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 4,
@@ -15,5 +28,5 @@
     "cadence": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-10-05T03:27:16.196Z"
+  "lastUpdated": "2026-12-22T02:09:30.861Z"
 }

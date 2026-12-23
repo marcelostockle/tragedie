@@ -7,7 +7,25 @@
   ],
   "album": "Upojenie",
   "link": "https://www.youtube.com/watch?v=wKuOV7qwa0E",
-  "tags": [],
+  "tags": [
+    "soprano-sax.winds",
+    "female-vocals.vocals",
+    "acoustic-guitar.strings",
+    "bossa-nova.genre",
+    "brushes.percussion",
+    "piano.keys",
+    "roomy.production",
+    "solo.form",
+    "cross-stick.percussion",
+    "wide-stereo.production",
+    "extended-chords.harmony",
+    "jazz.genre",
+    "upright-bass.bass",
+    "electric-guitar.strings",
+    "laid-back.mood",
+    "smoky.mood",
+    "heartfelt.mood"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 5,
@@ -16,5 +34,5 @@
     "mix": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-08-23T22:36:29.339Z"
+  "lastUpdated": "2026-12-23T04:25:56.913Z"
 }

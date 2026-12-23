@@ -6,14 +6,28 @@
   ],
   "album": "Canción De Lejos",
   "link": "https://www.youtube.com/watch?v=hsO1pXcAtWU",
-  "tags": [],
+  "tags": [
+    "picked-bass.bass",
+    "electric-guitar.strings",
+    "male-vocals.vocals",
+    "backing-vocals.vocals",
+    "rock.genre",
+    "tambourine.percussion",
+    "key-change.harmony",
+    "passionate.mood",
+    "heartfelt.mood",
+    "energetic.mood",
+    "rock-band.instrumentation",
+    "tension-and-release.harmony",
+    "fade-out.form"
+  ],
   "ratings": {
     "bass": 3,
-    "richness": 3,
-    "cadence": 4,
+    "richness": 4,
+    "cadence": 5,
     "mix": 1,
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-08-28T18:50:34.136Z"
+  "lastUpdated": "2026-12-21T15:24:00.020Z"
 }

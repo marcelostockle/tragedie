@@ -6,8 +6,30 @@
   ],
   "album": "Tetris Effect (Original Soundtrack)",
   "link": "https://www.youtube.com/watch?v=1vtnzPgrLD4",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "moving-pan.production",
+    "fm-synth.synth",
+    "pad.synth",
+    "electric-piano.keys",
+    "echo.production",
+    "big-drums.percussion",
+    "female-vocals.vocals",
+    "electric-guitar.strings",
+    "handclaps.percussion",
+    "backing-vocals.vocals",
+    "supersaw.synth",
+    "dramatic.mood",
+    "introspective.mood",
+    "slow-buildup.form",
+    "electronic.genre"
+  ],
+  "ratings": {
+    "mix": 5,
+    "feeling": 4,
+    "bass": 1,
+    "richness": 2,
+    "cadence": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-07T20:22:06.245Z"
+  "lastUpdated": "2026-12-22T05:20:16.468Z"
 }

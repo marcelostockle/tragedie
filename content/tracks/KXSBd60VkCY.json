@@ -6,7 +6,21 @@
   ],
   "album": "Your Life",
   "link": "https://www.youtube.com/watch?v=KXSBd60VkCY",
-  "tags": [],
+  "tags": [
+    "picked-bass.bass",
+    "pad.synth",
+    "male-vocals.vocals",
+    "echo.production",
+    "electric-guitar.strings",
+    "reverb-heavy.production",
+    "laid-back.mood",
+    "dreamy.mood",
+    "pop.genre",
+    "key-change.harmony",
+    "acoustic-guitar.strings",
+    "backing-vocals.vocals",
+    "melodic-bass.bass"
+  ],
   "ratings": {
     "mix": 5,
     "feeling": 3,
@@ -15,5 +29,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-10-19T01:04:55.386Z"
+  "lastUpdated": "2026-12-23T04:10:13.381Z"
 }
