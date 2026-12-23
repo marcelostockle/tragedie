@@ -7,8 +7,30 @@
   ],
   "album": "The Wheat Ship",
   "link": "https://www.youtube.com/watch?v=WVKI4IhZUIM",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "fm-synth.synth",
+    "synthesized-voice.vocals",
+    "marimba.keys",
+    "piano.keys",
+    "slap-bass.bass",
+    "reverb-heavy.production",
+    "roll-buildup.form",
+    "soundfont.synth",
+    "accordion.keys",
+    "chimes.percussion",
+    "staccato.performance",
+    "flute.winds",
+    "cheerful.mood",
+    "dramatic.mood",
+    "energetic.mood"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 3,
+    "bass": 1,
+    "mix": 3,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-02T14:14:45.565Z"
+  "lastUpdated": "2026-12-22T11:35:02.904Z"
 }

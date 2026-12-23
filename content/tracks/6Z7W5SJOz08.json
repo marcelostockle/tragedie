@@ -6,8 +6,31 @@
   ],
   "album": "臙脂",
   "link": "https://www.youtube.com/watch?v=6Z7W5SJOz08",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "melodic-bass.bass",
+    "piano.keys",
+    "fm-synth.synth",
+    "soundfont.synth",
+    "synthesized-voice.vocals",
+    "absurd.mood",
+    "environmental-sounds.production",
+    "distorted-guitar.strings",
+    "synth-bass.bass",
+    "sampling.production",
+    "synth-fx.synth",
+    "truck-driver-modulation.harmony",
+    "electronic.genre",
+    "breakbeat.rhythm",
+    "electric-guitar.strings",
+    "dissonance.harmony"
+  ],
+  "ratings": {
+    "richness": 4,
+    "cadence": 3,
+    "bass": 4,
+    "mix": 5,
+    "feeling": 1
+  },
   "pinned": true,
-  "lastUpdated": "2026-08-10T19:53:25.423Z"
+  "lastUpdated": "2026-12-23T03:31:52.685Z"
 }

@@ -6,7 +6,18 @@
   ],
   "album": "There Is Nothing Left To Lose",
   "link": "https://www.youtube.com/watch?v=yhERrxABD5o",
-  "tags": [],
+  "tags": [
+    "wah-guitar.strings",
+    "distorted-guitar.strings",
+    "electric-guitar.strings",
+    "rock-band.instrumentation",
+    "male-vocals.vocals",
+    "tension-and-release.harmony",
+    "power-chords.harmony",
+    "energetic.mood",
+    "passionate.mood",
+    "rock.genre"
+  ],
   "ratings": {
     "cadence": 4,
     "richness": 2,
@@ -15,5 +26,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-29T17:59:02.124Z"
+  "lastUpdated": "2026-12-22T11:00:18.321Z"
 }

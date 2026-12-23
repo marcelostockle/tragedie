@@ -6,7 +6,23 @@
   ],
   "album": "Pillars of Eternity (Official Soundtrack)",
   "link": "https://www.youtube.com/watch?v=og9tOISqMFk",
-  "tags": [],
+  "tags": [
+    "harp.strings",
+    "soundfont.synth",
+    "triangle.percussion",
+    "odd-meter.rhythm",
+    "flute.winds",
+    "string-section.strings",
+    "double-reeds.winds",
+    "clarinet.winds",
+    "upright-bass.bass",
+    "orchestra.instrumentation",
+    "choir.vocals",
+    "acoustic-guitar.strings",
+    "introspective.mood",
+    "classical.genre",
+    "wonder.mood"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 3,
@@ -15,5 +31,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-12T20:22:09.351Z"
+  "lastUpdated": "2026-12-23T04:46:05.018Z"
 }

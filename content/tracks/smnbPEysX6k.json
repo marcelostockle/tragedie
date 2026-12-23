@@ -6,7 +6,24 @@
   ],
   "album": "NieR:Automata Original Soundtrack",
   "link": "https://www.youtube.com/watch?v=smnbPEysX6k",
-  "tags": [],
+  "tags": [
+    "pad.synth",
+    "female-vocals.vocals",
+    "vocal-harmonies.vocals",
+    "somber.mood",
+    "tense.mood",
+    "tension-and-release.harmony",
+    "a-cappella.vocals",
+    "pluck.synth",
+    "piano.keys",
+    "timpani.percussion",
+    "arpeggio.synth",
+    "bleeps.synth",
+    "oppressive.mood",
+    "bells.percussion",
+    "gradual-build.form",
+    "fade-out.form"
+  ],
   "ratings": {
     "cadence": 4,
     "feeling": 5,
@@ -15,5 +32,5 @@
     "richness": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-08-24T02:19:12.393Z"
+  "lastUpdated": "2026-12-23T04:17:53.789Z"
 }

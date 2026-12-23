@@ -6,7 +6,20 @@
   ],
   "album": "Office of Strategic Influence",
   "link": "https://www.youtube.com/watch?v=J1n6cPYYq8Y",
-  "tags": [],
+  "tags": [
+    "acoustic-guitar.strings",
+    "electric-guitar.strings",
+    "male-vocals.vocals",
+    "backing-vocals.vocals",
+    "morose.mood",
+    "muffled.production",
+    "electric-piano.keys",
+    "synth-fx.synth",
+    "rock.genre",
+    "reversed-sound.production",
+    "lo-fi.production",
+    "sampling.production"
+  ],
   "ratings": {
     "richness": 1,
     "bass": 2,
@@ -15,5 +28,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-21T18:36:03.923Z"
+  "lastUpdated": "2026-12-21T23:42:18.751Z"
 }

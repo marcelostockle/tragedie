@@ -6,7 +6,24 @@
   ],
   "album": "安",
   "link": "https://www.youtube.com/watch?v=n9Q6BAEM37w",
-  "tags": [],
+  "tags": [
+    "electric-guitar.strings",
+    "female-vocals.vocals",
+    "backing-vocals.vocals",
+    "rock.genre",
+    "distorted-guitar.strings",
+    "rock-band.instrumentation",
+    "cross-stick.percussion",
+    "passionate.mood",
+    "melancholic.mood",
+    "hurtful.mood",
+    "sliding.performance",
+    "echo.production",
+    "roomy.production",
+    "tempo-change.rhythm",
+    "compound-meter.rhythm",
+    "soft-vocals.vocals"
+  ],
   "ratings": {
     "mix": 5,
     "feeling": 5,
@@ -15,5 +32,5 @@
     "bass": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-10-19T00:56:31.069Z"
+  "lastUpdated": "2026-12-22T10:42:40.366Z"
 }

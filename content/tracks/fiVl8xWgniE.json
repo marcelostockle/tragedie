@@ -5,14 +5,35 @@
     "MasonCMusic"
   ],
   "link": "https://www.youtube.com/watch?v=fiVl8xWgniE",
-  "tags": [],
+  "tags": [
+    "chiptune.synth",
+    "trumpet.winds",
+    "riser-buildup.form",
+    "fm-synth.synth",
+    "synthesized-voice.vocals",
+    "roomy.production",
+    "backing-vocals.vocals",
+    "saxophone.winds",
+    "solo.form",
+    "synth-fx.synth",
+    "synth-brass.synth",
+    "energetic.mood",
+    "euphoric.mood",
+    "synth-bass.bass",
+    "cheerful.mood",
+    "groovy.mood",
+    "electronic.genre",
+    "pop.genre",
+    "marimba.keys",
+    "electric-piano.keys"
+  ],
   "ratings": {
     "mix": 5,
     "bass": 5,
     "feeling": 3,
-    "richness": 3,
-    "cadence": 4
+    "richness": 4,
+    "cadence": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-10-02T19:39:31.255Z"
+  "lastUpdated": "2026-12-21T19:01:27.600Z"
 }

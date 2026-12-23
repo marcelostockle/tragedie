@@ -7,7 +7,15 @@
   ],
   "album": "Liszt: Dreams of Love; Consolations; Sonnets of Petrarca; Rigoletto Paraphrase",
   "link": "https://www.youtube.com/watch?v=461pErH8ce0",
-  "tags": [],
+  "tags": [
+    "graceful.mood",
+    "piano.keys",
+    "free-time.rhythm",
+    "classical.genre",
+    "tender.mood",
+    "peaceful.mood",
+    "tension-and-release.harmony"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 5,
@@ -16,5 +24,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-10-02T19:00:48.013Z"
+  "lastUpdated": "2026-12-23T04:33:16.788Z"
 }

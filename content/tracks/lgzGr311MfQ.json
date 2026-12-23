@@ -6,7 +6,25 @@
   ],
   "album": "Asking you",
   "link": "https://www.youtube.com/watch?v=lgzGr311MfQ",
-  "tags": [],
+  "tags": [
+    "synth-stab.synth",
+    "improvised-percussion.percussion",
+    "synthesized-voice.vocals",
+    "sidechain-compression.production",
+    "synth-bass.bass",
+    "synth-fx.synth",
+    "fm-synth.synth",
+    "arpeggio.synth",
+    "cynical.mood",
+    "electronic.genre",
+    "breakbeat.rhythm",
+    "absurd.mood",
+    "otherworldly.mood",
+    "fade-out.form",
+    "tense.mood",
+    "electric-piano.keys",
+    "dissonance.harmony"
+  ],
   "ratings": {
     "richness": 3,
     "bass": 4,
@@ -15,5 +33,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-07T18:28:21.744Z"
+  "lastUpdated": "2026-12-22T02:15:35.680Z"
 }

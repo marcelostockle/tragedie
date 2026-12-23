@@ -7,8 +7,32 @@
   ],
   "album": "Château de cartes",
   "link": "https://www.youtube.com/watch?v=UfarOJ7mLh0",
-  "tags": [],
-  "ratings": {},
-  "pinned": false,
-  "lastUpdated": "2026-12-11T13:20:59.605Z"
+  "tags": [
+    "piano.keys",
+    "compound-meter.rhythm",
+    "horn-section.winds",
+    "vibraphone.keys",
+    "female-vocals.vocals",
+    "string-section.strings",
+    "synth-stab.synth",
+    "ghost-notes.percussion",
+    "prog.genre",
+    "pop.genre",
+    "dramatic.mood",
+    "frantic.mood",
+    "energetic.mood",
+    "absurd.mood",
+    "electric-piano.keys",
+    "upright-bass.bass",
+    "melodic-bass.bass"
+  ],
+  "ratings": {
+    "richness": 5,
+    "cadence": 5,
+    "bass": 5,
+    "mix": 5,
+    "feeling": 5
+  },
+  "pinned": true,
+  "lastUpdated": "2026-12-21T15:07:44.747Z"
 }

@@ -6,7 +6,23 @@
   ],
   "album": "Discover Who I Am: Blossom Dearie In London (The Fontana Years: 1966-1970)",
   "link": "https://www.youtube.com/watch?v=MfG6QYTFwQs",
-  "tags": [],
+  "tags": [
+    "female-vocals.vocals",
+    "piano.keys",
+    "jazz.genre",
+    "dance.mood",
+    "shuffle.rhythm",
+    "upright-bass.bass",
+    "extended-chords.harmony",
+    "cross-stick.percussion",
+    "swagger.mood",
+    "smoky.mood",
+    "live-recording.production",
+    "piano-trio.instrumentation",
+    "walking-bass.bass",
+    "laid-back.mood",
+    "drum-roll-lead-in.form"
+  ],
   "ratings": {
     "bass": 5,
     "richness": 5,
@@ -15,5 +31,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-10-02T18:47:25.743Z"
+  "lastUpdated": "2026-12-21T23:24:19.411Z"
 }

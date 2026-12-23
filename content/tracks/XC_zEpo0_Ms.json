@@ -7,7 +7,26 @@
   ],
   "album": "NeoDreamTraveler",
   "link": "https://www.youtube.com/watch?v=XC_zEpo0_Ms",
-  "tags": [],
+  "tags": [
+    "electric-guitar.strings",
+    "distorted-guitar.strings",
+    "synth-strings.synth",
+    "synthesized-voice.vocals",
+    "echo.production",
+    "backing-vocals.vocals",
+    "pop.genre",
+    "soundfont.synth",
+    "reversed-sound.production",
+    "handclaps.percussion",
+    "wide-stereo.production",
+    "piano.keys",
+    "fm-synth.synth",
+    "synth-fx.synth",
+    "heartfelt.mood",
+    "synth-stab.synth",
+    "energetic.mood",
+    "fade-out.form"
+  ],
   "ratings": {
     "cadence": 4,
     "richness": 3,
@@ -16,5 +35,5 @@
     "mix": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-10T20:42:31.128Z"
+  "lastUpdated": "2026-12-21T04:42:39.727Z"
 }

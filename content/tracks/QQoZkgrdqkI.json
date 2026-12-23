@@ -6,8 +6,26 @@
   ],
   "album": "Peanut",
   "link": "https://www.youtube.com/watch?v=QQoZkgrdqkI",
-  "tags": [],
-  "ratings": {},
-  "pinned": false,
-  "lastUpdated": "2026-11-23T02:55:39.525Z"
+  "tags": [
+    "acoustic-guitar.strings",
+    "pitch-drift.production",
+    "electric-guitar.strings",
+    "male-vocals.vocals",
+    "soft-vocals.vocals",
+    "reverb-heavy.production",
+    "wordless-vocals.vocals",
+    "morose.mood",
+    "warm.mood",
+    "peaceful.mood",
+    "voice-and-guitar.instrumentation"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 3,
+    "bass": 3,
+    "mix": 4,
+    "feeling": 5
+  },
+  "pinned": true,
+  "lastUpdated": "2026-12-21T14:55:13.437Z"
 }

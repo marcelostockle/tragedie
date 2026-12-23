@@ -7,7 +7,21 @@
   ],
   "album": "NeoDreamTraveler",
   "link": "https://www.youtube.com/watch?v=r7S7L0Wy0_0",
-  "tags": [],
+  "tags": [
+    "echo.production",
+    "electric-guitar.strings",
+    "drum-machine.percussion",
+    "synthesized-voice.vocals",
+    "fm-synth.synth",
+    "pop.genre",
+    "heartfelt.mood",
+    "piano.keys",
+    "acoustic-guitar.strings",
+    "vinyl-crackle.production",
+    "dramatic.mood",
+    "melancholic.mood",
+    "wide-stereo.production"
+  ],
   "ratings": {
     "mix": 5,
     "bass": 4,
@@ -16,5 +30,5 @@
     "feeling": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-09-12T20:26:51.080Z"
+  "lastUpdated": "2026-12-21T18:06:51.209Z"
 }

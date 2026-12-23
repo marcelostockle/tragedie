@@ -6,7 +6,20 @@
   ],
   "album": "Happy As I Am",
   "link": "https://www.youtube.com/watch?v=XO8P5RhwTXU",
-  "tags": [],
+  "tags": [
+    "female-vocals.vocals",
+    "slap-bass.bass",
+    "electric-guitar.strings",
+    "synth-strings.synth",
+    "pad.synth",
+    "electric-piano.keys",
+    "pop.genre",
+    "backing-vocals.vocals",
+    "soul.genre",
+    "synth-stab.synth",
+    "groovy.mood",
+    "swagger.mood"
+  ],
   "ratings": {
     "bass": 5,
     "feeling": 3,
@@ -15,5 +28,5 @@
     "mix": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-08-25T14:01:10.591Z"
+  "lastUpdated": "2026-12-23T04:37:18.002Z"
 }

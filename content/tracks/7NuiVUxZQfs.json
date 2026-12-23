@@ -6,7 +6,32 @@
   ],
   "album": "Metropolis, Pt. 2: Scenes from a Memory",
   "link": "https://www.youtube.com/watch?v=7NuiVUxZQfs",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "male-vocals.vocals",
+    "compound-meter.rhythm",
+    "acoustic-guitar.strings",
+    "melodic-bass.bass",
+    "rock.genre",
+    "ghost-notes.percussion",
+    "electric-guitar.strings",
+    "tambourine.percussion",
+    "descending-bass-line.harmony",
+    "wide-stereo.production",
+    "pipe-organ.keys",
+    "distorted-guitar.strings",
+    "dramatic.mood",
+    "passionate.mood",
+    "solo.form",
+    "gradual-build.form",
+    "choir.vocals",
+    "introspective.mood",
+    "hurtful.mood",
+    "grandiose.mood",
+    "rock-band.instrumentation",
+    "power-chords.harmony",
+    "sliding.performance"
+  ],
   "ratings": {
     "richness": 4,
     "cadence": 5,
@@ -15,5 +40,5 @@
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-10-06T15:05:52.516Z"
+  "lastUpdated": "2026-12-21T23:20:57.520Z"
 }

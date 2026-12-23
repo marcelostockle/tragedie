@@ -6,8 +6,25 @@
   ],
   "album": "Hymne à la môme",
   "link": "https://www.youtube.com/watch?v=3sCiKkBL-nY",
-  "tags": [],
+  "tags": [
+    "oom-pah.rhythm",
+    "improvised-percussion.percussion",
+    "female-vocals.vocals",
+    "honky-tonk-piano.keys",
+    "string-section.strings",
+    "upright-bass.bass",
+    "wide-stereo.production",
+    "trombone.winds",
+    "horn-stabs.winds",
+    "big-band.instrumentation",
+    "playful.mood",
+    "romantic.mood",
+    "passionate.mood",
+    "cheerful.mood",
+    "festive.mood",
+    "dance.mood"
+  ],
   "ratings": {},
   "pinned": false,
-  "lastUpdated": "2026-11-02T14:16:20.913Z"
+  "lastUpdated": "2026-12-21T23:29:34.301Z"
 }

@@ -6,7 +6,22 @@
   ],
   "album": "spring things",
   "link": "https://www.youtube.com/watch?v=-7njqN75KjA",
-  "tags": [],
+  "tags": [
+    "electric-piano.keys",
+    "fm-synth.synth",
+    "compound-meter.rhythm",
+    "tempo-change.rhythm",
+    "lead-synth.synth",
+    "walking-bass.bass",
+    "swing.rhythm",
+    "fade-out.form",
+    "electronic.genre",
+    "jazz.genre",
+    "playful.mood",
+    "chromatic.harmony",
+    "congas-and-bongos.percussion",
+    "handclaps.percussion"
+  ],
   "ratings": {
     "richness": 5,
     "cadence": 4,
@@ -15,5 +30,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-30T18:22:17.122Z"
+  "lastUpdated": "2026-12-22T02:28:06.609Z"
 }
