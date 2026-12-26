@@ -6,8 +6,24 @@
   ],
   "album": "Family Music",
   "link": "https://music.apple.com/us/song/yellow-magenta-cyan-and-black-ymck-no-theme/1005312725",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "chiptune.synth",
+    "female-vocals.vocals",
+    "straight-hat.rhythm",
+    "walking-bass.bass",
+    "backing-vocals.vocals",
+    "cheerful.mood",
+    "arpeggio.synth",
+    "brushes.percussion",
+    "jazz.genre"
+  ],
+  "ratings": {
+    "bass": 4,
+    "mix": 3,
+    "feeling": 3,
+    "richness": 4,
+    "cadence": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-06T14:53:09.132Z"
+  "lastUpdated": "2026-12-24T20:22:31.571Z"
 }
