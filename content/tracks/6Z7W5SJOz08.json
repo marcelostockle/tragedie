@@ -22,7 +22,8 @@
     "electronic.genre",
     "breakbeat.rhythm",
     "electric-guitar.strings",
-    "dissonance.harmony"
+    "dissonance.harmony",
+    "sliding.performance"
   ],
   "ratings": {
     "richness": 4,
@@ -32,5 +33,5 @@
     "feeling": 1
   },
   "pinned": true,
-  "lastUpdated": "2026-12-23T03:31:52.685Z"
+  "lastUpdated": "2026-12-26T21:04:23.591Z"
 }
