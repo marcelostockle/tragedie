@@ -1,0 +1,10 @@
+{
+  "id": "awkward.performance",
+  "facet": "performance",
+  "examples": [],
+  "related": [
+    { "type": "contrasts", "target": "virtuoso.performance" },
+    { "type": "not-to-be-confused-with", "target": "improvisational.performance" },
+    { "type": "not-to-be-confused-with", "target": "extended-technique.performance" }
+  ]
+}
