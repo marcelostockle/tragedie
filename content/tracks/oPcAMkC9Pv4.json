@@ -19,7 +19,8 @@
     "wonder.mood",
     "peaceful.mood",
     "gradual-build.form",
-    "stirring.mood"
+    "stirring.mood",
+    "bowed-bass.bass"
   ],
   "ratings": {
     "cadence": 5,
@@ -29,5 +30,5 @@
     "richness": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-12-20T22:00:26.569Z"
+  "lastUpdated": "2026-12-27T19:47:58.659Z"
 }

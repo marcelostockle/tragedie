@@ -6,7 +6,22 @@
   ],
   "album": "Only Trust Your Heart",
   "link": "https://www.youtube.com/watch?v=tv-hkbX766s",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "upright-bass.bass",
+    "blues.genre",
+    "brushes.percussion",
+    "female-vocals.vocals",
+    "extended-chords.harmony",
+    "smoky.mood",
+    "romantic.mood",
+    "jazz.genre",
+    "solo.form",
+    "laid-back.mood",
+    "walking-bass.bass",
+    "dry.production",
+    "piano-trio.instrumentation"
+  ],
   "ratings": {
     "richness": 5,
     "bass": 5,
@@ -15,5 +30,5 @@
     "cadence": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-09-03T04:34:53.526Z"
+  "lastUpdated": "2026-12-27T17:36:45.704Z"
 }

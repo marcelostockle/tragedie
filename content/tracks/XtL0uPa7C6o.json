@@ -6,8 +6,22 @@
   ],
   "album": "Mutazione (Original Game Soundtrack)",
   "link": "https://www.youtube.com/watch?v=XtL0uPa7C6o",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "electric-guitar.strings",
+    "reverb-heavy.production",
+    "electric-piano.keys",
+    "awkward.performance",
+    "warm.mood",
+    "playful.mood",
+    "fade-out.form"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 3,
+    "bass": 2,
+    "mix": 3,
+    "feeling": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-13T19:36:49.408Z"
+  "lastUpdated": "2026-12-26T20:54:04.479Z"
 }

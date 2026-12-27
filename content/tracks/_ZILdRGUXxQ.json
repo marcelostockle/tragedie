@@ -7,7 +7,28 @@
   ],
   "album": "A Million Miles Away",
   "link": "https://www.youtube.com/watch?v=_ZILdRGUXxQ",
-  "tags": [],
+  "tags": [
+    "sampling.production",
+    "slap-bass.bass",
+    "synth-stab.synth",
+    "electric-guitar.strings",
+    "wide-stereo.production",
+    "horn-section.winds",
+    "filter-sweep.production",
+    "moving-pan.production",
+    "saxophone.winds",
+    "male-vocals.vocals",
+    "vocal-samples.vocals",
+    "four-on-the-floor.rhythm",
+    "electronic.genre",
+    "pop.genre",
+    "piano.keys",
+    "muffled.production",
+    "energetic.mood",
+    "dance.mood",
+    "sensual.mood",
+    "neon.mood"
+  ],
   "ratings": {
     "feeling": 2,
     "mix": 5,
@@ -16,5 +37,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-16T13:07:42.027Z"
+  "lastUpdated": "2026-12-24T20:28:23.997Z"
 }

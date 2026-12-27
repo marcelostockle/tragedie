@@ -4,9 +4,34 @@
   "artists": [
     "Phil Collins"
   ],
+  "album": "Face Value",
   "link": "https://www.youtube.com/watch?v=NX39p_UMJ_0",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "drum-machine.percussion",
+    "distorted-guitar.strings",
+    "male-vocals.vocals",
+    "electric-piano.keys",
+    "rock-band.instrumentation",
+    "rock.genre",
+    "echo.production",
+    "tense.mood",
+    "somber.mood",
+    "big-drums.percussion",
+    "backing-vocals.vocals",
+    "synth-fx.synth",
+    "passionate.mood",
+    "fade-out.form",
+    "bowed-strings.strings",
+    "pizzicato.strings",
+    "extended-technique.performance"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 3,
+    "bass": 2,
+    "mix": 5,
+    "feeling": 5
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-13T14:01:43.948Z"
+  "lastUpdated": "2026-12-27T17:56:12.391Z"
 }

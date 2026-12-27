@@ -6,8 +6,26 @@
   ],
   "album": "Kessoku Band",
   "link": "https://www.youtube.com/watch?v=RWFW1OSlMkM",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "distorted-guitar.strings",
+    "rock-band.instrumentation",
+    "rock.genre",
+    "female-vocals.vocals",
+    "passionate.mood",
+    "backing-vocals.vocals",
+    "energetic.mood",
+    "solo.form",
+    "power-chords.harmony",
+    "truck-driver-modulation.harmony",
+    "picked-bass.bass"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 2,
+    "bass": 4,
+    "mix": 3,
+    "feeling": 5
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-10T21:25:56.791Z"
+  "lastUpdated": "2026-12-26T22:24:29.803Z"
 }

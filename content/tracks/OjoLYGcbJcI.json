@@ -6,7 +6,24 @@
   ],
   "album": "モニタリング",
   "link": "https://www.youtube.com/watch?v=OjoLYGcbJcI",
-  "tags": [],
+  "tags": [
+    "synthesized-voice.vocals",
+    "synth-bass.bass",
+    "muffled.production",
+    "four-on-the-floor.rhythm",
+    "acoustic-guitar.strings",
+    "soundfont.synth",
+    "accordion.keys",
+    "moving-pan.production",
+    "electric-guitar.strings",
+    "pop.genre",
+    "drone.harmony",
+    "riser-buildup.form",
+    "horn-stabs.winds",
+    "bubbly.mood",
+    "groovy.mood",
+    "wide-stereo.production"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 4,
@@ -15,5 +32,5 @@
     "richness": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-08T07:54:01.183Z"
+  "lastUpdated": "2026-12-27T17:03:29.864Z"
 }

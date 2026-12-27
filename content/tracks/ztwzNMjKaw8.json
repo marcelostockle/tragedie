@@ -7,8 +7,23 @@
   ],
   "album": "Letter from Home",
   "link": "https://www.youtube.com/watch?v=EbPHqNBlRqY",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "piano.keys",
+    "electric-guitar.strings",
+    "free-time.rhythm",
+    "roomy.production",
+    "string-section.strings",
+    "introspective.mood",
+    "peaceful.mood",
+    "upright-bass.bass"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 4,
+    "bass": 3,
+    "mix": 3,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-10T19:50:10.666Z"
+  "lastUpdated": "2026-12-24T20:49:06.350Z"
 }

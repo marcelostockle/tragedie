@@ -6,8 +6,34 @@
   ],
   "album": "Ni no Kuni: Wrath of the White Witch (Original Soundtrack)",
   "link": "https://www.youtube.com/watch?v=6jaaUt4Vfpo",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "string-section.strings",
+    "timpani.percussion",
+    "marimba.keys",
+    "flute.winds",
+    "horn-section.winds",
+    "french-horn.winds",
+    "staccato.performance",
+    "orchestra.instrumentation",
+    "grandiose.mood",
+    "tempestuous.mood",
+    "harp.strings",
+    "double-reeds.winds",
+    "trombone.winds",
+    "through-composed.form",
+    "classical.genre",
+    "bells.percussion",
+    "live-recording.production",
+    "tuba.winds",
+    "bowed-bass.bass"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 5,
+    "bass": 5,
+    "mix": 3,
+    "feeling": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-09-09T18:14:50.645Z"
+  "lastUpdated": "2026-12-27T19:40:44.475Z"
 }

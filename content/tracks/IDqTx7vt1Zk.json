@@ -2,11 +2,28 @@
   "id": "yt:IDqTx7vt1Zk",
   "title": "flos",
   "artists": [
-    "MORE MORE JUMP!"
+    "MORE MORE JUMP！"
   ],
   "album": "MORE MORE JUMP！ SEKAI ALBUM vol.3",
   "link": "https://www.youtube.com/watch?v=IDqTx7vt1Zk",
-  "tags": [],
+  "tags": [
+    "soundfont.synth",
+    "acoustic-guitar.strings",
+    "vocal-group.vocals",
+    "synthesized-voice.vocals",
+    "piano.keys",
+    "swing.rhythm",
+    "electric-piano.keys",
+    "female-vocals.vocals",
+    "distorted-guitar.strings",
+    "electric-guitar.strings",
+    "environmental-sounds.production",
+    "cheerful.mood",
+    "synth-strings.synth",
+    "spoken-word.vocals",
+    "dance.mood",
+    "pop.genre"
+  ],
   "ratings": {
     "mix": 2,
     "feeling": 2,
@@ -15,5 +32,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-08-30T17:59:58.197Z"
+  "lastUpdated": "2026-12-27T19:51:16.438Z"
 }

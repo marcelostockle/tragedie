@@ -6,8 +6,28 @@
   ],
   "album": "Domínguez",
   "link": "https://www.youtube.com/watch?v=dKDtEzglIfg",
-  "tags": [],
-  "ratings": {},
-  "pinned": false,
-  "lastUpdated": "2026-08-10T14:15:28.598Z"
+  "tags": [
+    "acoustic-guitar.strings",
+    "compound-meter.rhythm",
+    "male-vocals.vocals",
+    "vocal-harmonies.vocals",
+    "roomy.production",
+    "heartfelt.mood",
+    "tender.mood",
+    "tension-and-release.harmony",
+    "a-cappella.vocals",
+    "singer-songwriter.genre",
+    "trova.genre",
+    "voice-and-guitar.instrumentation",
+    "fingerpicking.strings"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 4,
+    "bass": 3,
+    "mix": 4,
+    "feeling": 5
+  },
+  "pinned": true,
+  "lastUpdated": "2026-12-26T19:48:53.622Z"
 }

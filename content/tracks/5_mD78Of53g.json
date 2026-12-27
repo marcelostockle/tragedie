@@ -6,8 +6,27 @@
   ],
   "album": "A Call from My Dream",
   "link": "https://www.youtube.com/watch?v=5_mD78Of53g",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "acoustic-guitar.strings",
+    "electric-guitar.strings",
+    "tambourine.percussion",
+    "female-vocals.vocals",
+    "compound-meter.rhythm",
+    "electric-piano.keys",
+    "backing-vocals.vocals",
+    "pop.genre",
+    "linear-pattern.rhythm",
+    "tension-and-release.harmony",
+    "wide-stereo.production",
+    "dry.production"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 2,
+    "bass": 2,
+    "mix": 3,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-02T14:13:46.085Z"
+  "lastUpdated": "2026-12-24T20:44:28.912Z"
 }
