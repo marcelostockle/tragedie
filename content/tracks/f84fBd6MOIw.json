@@ -6,14 +6,32 @@
   ],
   "album": "I Love You",
   "link": "https://www.youtube.com/watch?v=f84fBd6MOIw",
-  "tags": [],
+  "tags": [
+    "electric-guitar.strings",
+    "female-vocals.vocals",
+    "sensual.mood",
+    "upright-bass.bass",
+    "congas-and-bongos.percussion",
+    "shaker.percussion",
+    "tambourine.percussion",
+    "laid-back.mood",
+    "smoky.mood",
+    "bolero.genre",
+    "world-percussion.percussion",
+    "solo.form",
+    "piano.keys",
+    "roomy.production",
+    "latin-feel.rhythm",
+    "scat.vocals",
+    "fade-out.form"
+  ],
   "ratings": {
-    "richness": 4,
+    "richness": 5,
     "cadence": 4,
     "bass": 3,
     "mix": 3,
-    "feeling": 2
+    "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-30T18:14:39.971Z"
+  "lastUpdated": "2026-12-27T17:41:05.472Z"
 }

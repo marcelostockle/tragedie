@@ -6,8 +6,27 @@
   ],
   "album": "Mood Swings",
   "link": "https://www.youtube.com/watch?v=wlPDI1OmkTY",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "electric-guitar.strings",
+    "wide-stereo.production",
+    "female-vocals.vocals",
+    "pop.genre",
+    "pluck.synth",
+    "backing-vocals.vocals",
+    "vocoder.vocals",
+    "reversed-sound.production",
+    "fm-synth.synth",
+    "dreamy.mood",
+    "laid-back.mood",
+    "envelope-filter.bass"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 2,
+    "bass": 2,
+    "mix": 4,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-19T00:15:13.716Z"
+  "lastUpdated": "2026-12-27T17:19:27.617Z"
 }

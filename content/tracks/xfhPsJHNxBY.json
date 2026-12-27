@@ -6,8 +6,26 @@
   ],
   "album": "Karru",
   "link": "https://www.youtube.com/watch?v=xfhPsJHNxBY",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "lo-fi.production",
+    "piano.keys",
+    "cross-stick.percussion",
+    "synth-strings.synth",
+    "hip-hop.genre",
+    "trumpet.winds",
+    "saxophone.winds",
+    "muffled.production",
+    "loop-based.form",
+    "laid-back.mood",
+    "introspective.mood"
+  ],
+  "ratings": {
+    "cadence": 1,
+    "richness": 3,
+    "bass": 3,
+    "mix": 3,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-19T20:13:52.770Z"
+  "lastUpdated": "2026-12-26T22:19:46.445Z"
 }

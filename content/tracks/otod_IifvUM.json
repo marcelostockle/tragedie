@@ -6,8 +6,28 @@
   ],
   "album": "Forza Horizon 6 (Original Soundtrack)",
   "link": "https://www.youtube.com/watch?v=otod_IifvUM",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "pluck.synth",
+    "slap-bass.bass",
+    "fm-synth.synth",
+    "female-vocals.vocals",
+    "electric-guitar.strings",
+    "envelope-filter.bass",
+    "funk.genre",
+    "electric-piano.keys",
+    "groovy.mood",
+    "reverb-heavy.production",
+    "backing-vocals.vocals",
+    "whisper.vocals",
+    "pop.genre"
+  ],
+  "ratings": {
+    "mix": 5,
+    "feeling": 2,
+    "cadence": 3,
+    "richness": 3,
+    "bass": 5
+  },
   "pinned": false,
-  "lastUpdated": "2026-11-23T03:02:43.705Z"
+  "lastUpdated": "2026-12-26T19:57:12.292Z"
 }

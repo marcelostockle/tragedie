@@ -6,7 +6,21 @@
   ],
   "album": "Works 誘惑の導",
   "link": "https://www.youtube.com/watch?v=SiUi4nWAdQU",
-  "tags": [],
+  "tags": [
+    "female-vocals.vocals",
+    "playful.mood",
+    "finger-snaps.percussion",
+    "fm-synth.synth",
+    "scat.vocals",
+    "electric-piano.keys",
+    "backing-vocals.vocals",
+    "pop.genre",
+    "handclaps.percussion",
+    "triangle.percussion",
+    "drum-machine.percussion",
+    "dry.production",
+    "piano.keys"
+  ],
   "ratings": {
     "richness": 4,
     "cadence": 3,
@@ -15,5 +29,5 @@
     "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-21T20:06:31.223Z"
+  "lastUpdated": "2026-12-27T19:03:22.723Z"
 }

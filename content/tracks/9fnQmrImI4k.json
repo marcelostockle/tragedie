@@ -7,7 +7,26 @@
   ],
   "album": "At Last...The Duets Album",
   "link": "https://www.youtube.com/watch?v=9fnQmrImI4k",
-  "tags": [],
+  "tags": [
+    "string-section.strings",
+    "orchestra.instrumentation",
+    "french-horn.winds",
+    "female-vocals.vocals",
+    "upright-bass.bass",
+    "brushes.percussion",
+    "saxophone.winds",
+    "piano.keys",
+    "roomy.production",
+    "smoky.mood",
+    "romantic.mood",
+    "extended-chords.harmony",
+    "swing.rhythm",
+    "stirring.mood",
+    "passionate.mood",
+    "belting.vocals",
+    "harp.strings",
+    "timpani.percussion"
+  ],
   "ratings": {
     "feeling": 5,
     "mix": 2,
@@ -16,5 +35,5 @@
     "cadence": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-10-11T02:59:25.588Z"
+  "lastUpdated": "2026-12-27T17:14:34.901Z"
 }

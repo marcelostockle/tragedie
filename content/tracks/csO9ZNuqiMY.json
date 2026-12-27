@@ -6,14 +6,25 @@
   ],
   "album": "Take Off Your Pants And Jacket",
   "link": "https://www.youtube.com/watch?v=csO9ZNuqiMY",
-  "tags": [],
+  "tags": [
+    "rock.genre",
+    "male-vocals.vocals",
+    "electric-guitar.strings",
+    "rock-band.instrumentation",
+    "power-chords.harmony",
+    "distorted-guitar.strings",
+    "aggressive.mood",
+    "energetic.mood",
+    "passionate.mood",
+    "backing-vocals.vocals"
+  ],
   "ratings": {
     "bass": 1,
     "mix": 2,
     "feeling": 4,
-    "richness": 1,
+    "richness": 2,
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-09T15:06:32.943Z"
+  "lastUpdated": "2026-12-26T20:00:57.288Z"
 }

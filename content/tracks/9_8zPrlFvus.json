@@ -7,14 +7,30 @@
   ],
   "album": "Works 囁く言葉",
   "link": "https://www.youtube.com/watch?v=9_8zPrlFvus",
-  "tags": [],
+  "tags": [
+    "handclaps.percussion",
+    "moving-pan.production",
+    "female-vocals.vocals",
+    "electric-piano.keys",
+    "reverb-heavy.production",
+    "tension-and-release.harmony",
+    "fm-synth.synth",
+    "synth-fx.synth",
+    "wide-stereo.production",
+    "electronic.genre",
+    "introspective.mood",
+    "sliding.performance",
+    "backing-vocals.vocals",
+    "dreamy.mood",
+    "celesta.keys"
+  ],
   "ratings": {
     "mix": 5,
     "richness": 5,
-    "bass": 4,
-    "feeling": 3,
-    "cadence": 5
+    "cadence": 5,
+    "bass": 5,
+    "feeling": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-08-20T20:48:45.845Z"
+  "lastUpdated": "2026-12-26T20:58:39.847Z"
 }

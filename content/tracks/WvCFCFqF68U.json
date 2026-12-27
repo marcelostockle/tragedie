@@ -6,7 +6,24 @@
   ],
   "album": "Hitotsubu No Umi",
   "link": "https://www.youtube.com/watch?v=WvCFCFqF68U",
-  "tags": [],
+  "tags": [
+    "pluck.synth",
+    "waltz.rhythm",
+    "electric-piano.keys",
+    "mellotron.keys",
+    "accordion.keys",
+    "multi-part.form",
+    "fade-out.form",
+    "pizzicato.strings",
+    "bowed-strings.strings",
+    "chimes.percussion",
+    "pad.synth",
+    "melancholic.mood",
+    "warm.mood",
+    "peaceful.mood",
+    "dreamy.mood",
+    "upright-bass.bass"
+  ],
   "ratings": {
     "richness": 2,
     "cadence": 3,
@@ -15,5 +32,5 @@
     "feeling": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-09-30T20:27:43.314Z"
+  "lastUpdated": "2026-12-27T13:23:53.375Z"
 }

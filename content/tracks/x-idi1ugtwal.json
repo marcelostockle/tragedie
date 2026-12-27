@@ -5,8 +5,23 @@
     "Hideki Sakamoto"
   ],
   "album": "Toukiden Original Soundtrack",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "world-strings.strings",
+    "string-section.strings",
+    "world-winds.winds",
+    "piano.keys",
+    "whimsy.mood",
+    "wonder.mood",
+    "orchestra.instrumentation",
+    "tension-and-release.harmony"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 4,
+    "mix": 3,
+    "feeling": 5,
+    "bass": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-06T12:40:05.978Z"
+  "lastUpdated": "2026-12-27T13:14:27.957Z"
 }

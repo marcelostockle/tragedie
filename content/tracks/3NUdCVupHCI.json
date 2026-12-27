@@ -6,7 +6,15 @@
   ],
   "album": "Hidden Sky",
   "link": "https://www.youtube.com/watch?v=3NUdCVupHCI",
-  "tags": [],
+  "tags": [
+    "bells.percussion",
+    "improvisational.performance",
+    "cello.strings",
+    "introspective.mood",
+    "peaceful.mood",
+    "improvised-percussion.percussion",
+    "free-time.rhythm"
+  ],
   "ratings": {
     "bass": 4,
     "mix": 4,
@@ -15,5 +23,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-29T13:41:20.595Z"
+  "lastUpdated": "2026-12-26T22:15:35.142Z"
 }

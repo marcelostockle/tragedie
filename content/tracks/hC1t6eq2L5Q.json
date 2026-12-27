@@ -7,7 +7,22 @@
   ],
   "album": "Eternelle",
   "link": "https://www.youtube.com/watch?v=hC1t6eq2L5Q",
-  "tags": [],
+  "tags": [
+    "upright-bass.bass",
+    "oom-pah.rhythm",
+    "female-vocals.vocals",
+    "roomy.production",
+    "acoustic-guitar.strings",
+    "celesta.keys",
+    "accordion.keys",
+    "marimba.keys",
+    "string-section.strings",
+    "horn-section.winds",
+    "tambourine.percussion",
+    "cheerful.mood",
+    "orchestra.instrumentation",
+    "romantic.mood"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 3,
@@ -16,5 +31,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-09-09T17:01:23.185Z"
+  "lastUpdated": "2026-12-26T19:37:57.087Z"
 }
