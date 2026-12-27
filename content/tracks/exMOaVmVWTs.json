@@ -24,7 +24,8 @@
     "tense.mood",
     "pizzicato.strings",
     "through-composed.form",
-    "grandiose.mood"
+    "grandiose.mood",
+    "bowed-bass.bass"
   ],
   "ratings": {
     "cadence": 5,
@@ -34,5 +35,5 @@
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-12-01T13:15:35.373Z"
+  "lastUpdated": "2026-12-27T19:31:03.523Z"
 }

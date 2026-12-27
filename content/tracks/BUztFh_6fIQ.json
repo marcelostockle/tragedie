@@ -12,7 +12,6 @@
     "double-reeds.winds",
     "clarinet.winds",
     "harp.strings",
-    "upright-bass.bass",
     "roomy.production",
     "pizzicato.strings",
     "flute.winds",
@@ -24,7 +23,8 @@
     "staccato.performance",
     "piano.keys",
     "timpani.percussion",
-    "stirring.mood"
+    "stirring.mood",
+    "bowed-bass.bass"
   ],
   "ratings": {
     "feeling": 3,
@@ -34,5 +34,5 @@
     "bass": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-12-20T22:43:52.770Z"
+  "lastUpdated": "2026-12-27T19:48:36.811Z"
 }

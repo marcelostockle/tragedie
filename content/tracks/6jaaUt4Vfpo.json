@@ -24,7 +24,8 @@
     "classical.genre",
     "bells.percussion",
     "live-recording.production",
-    "tuba.winds"
+    "tuba.winds",
+    "bowed-bass.bass"
   ],
   "ratings": {
     "cadence": 5,
@@ -34,5 +35,5 @@
     "feeling": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-12-27T13:20:20.074Z"
+  "lastUpdated": "2026-12-27T19:40:44.475Z"
 }

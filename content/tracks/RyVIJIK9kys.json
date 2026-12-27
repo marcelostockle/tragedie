@@ -18,7 +18,8 @@
     "peaceful.mood",
     "warm.mood",
     "ornamented.performance",
-    "tension-and-release.harmony"
+    "tension-and-release.harmony",
+    "bowed-bass.bass"
   ],
   "ratings": {
     "cadence": 4,
@@ -28,5 +29,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-12-14T23:08:28.968Z"
+  "lastUpdated": "2026-12-27T19:47:50.419Z"
 }
