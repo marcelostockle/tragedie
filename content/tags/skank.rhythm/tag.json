@@ -1,0 +1,10 @@
+{
+  "id": "skank.rhythm",
+  "facet": "rhythm",
+  "examples": [],
+  "related": [
+    { "type": "often-with", "target": "reggae.genre" },
+    { "type": "often-with", "target": "staccato.performance" },
+    { "type": "not-to-be-confused-with", "target": "oom-pah.rhythm" }
+  ]
+}
