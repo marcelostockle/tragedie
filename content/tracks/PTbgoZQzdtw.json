@@ -19,15 +19,16 @@
     "distorted-guitar.strings",
     "groovy.mood",
     "backing-vocals.vocals",
-    "energetic.mood"
+    "energetic.mood",
+    "tension-and-release.harmony"
   ],
   "ratings": {
-    "richness": 4,
     "cadence": 5,
     "bass": 5,
     "mix": 4,
-    "feeling": 3
+    "feeling": 3,
+    "richness": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-12-20T00:53:21.960Z"
+  "lastUpdated": "2026-12-28T03:21:25.757Z"
 }
