@@ -22,11 +22,11 @@
     "moving-pan.production",
     "drum-machine.percussion",
     "dark.mood",
-    "cynical.mood",
     "arpeggio.synth",
     "sampling.production",
     "harp.strings",
-    "oppressive.mood"
+    "oppressive.mood",
+    "psychedelic.mood"
   ],
   "ratings": {
     "bass": 3,
@@ -36,5 +36,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-12-21T23:33:19.248Z"
+  "lastUpdated": "2026-12-28T23:14:37.991Z"
 }
