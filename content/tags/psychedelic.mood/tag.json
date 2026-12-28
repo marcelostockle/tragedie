@@ -1,0 +1,12 @@
+{
+  "id": "psychedelic.mood",
+  "facet": "mood",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "dreamy.mood" },
+    { "type": "not-to-be-confused-with", "target": "otherworldly.mood" },
+    { "type": "often-with", "target": "rock.genre" },
+    { "type": "often-with", "target": "reverb-heavy.production" },
+    { "type": "often-with", "target": "reversed-sound.production" }
+  ]
+}
