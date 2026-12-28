@@ -7,7 +7,28 @@
   ],
   "album": "Beautiful Katamari (Original Soundtrack) -Katamari Suteki Damacy",
   "link": "https://www.youtube.com/watch?v=7aQfqo_Ts-M",
-  "tags": [],
+  "tags": [
+    "electric-guitar.strings",
+    "fingerpicking.strings",
+    "electric-piano.keys",
+    "flute.winds",
+    "backing-vocals.vocals",
+    "female-vocals.vocals",
+    "walking-bass.bass",
+    "swing.rhythm",
+    "extended-chords.harmony",
+    "dissonance.harmony",
+    "brushes.percussion",
+    "cheerful.mood",
+    "playful.mood",
+    "dry.production",
+    "solo.form",
+    "skank.rhythm",
+    "dance.mood",
+    "cross-stick.percussion",
+    "synth-brass.synth",
+    "scat.vocals"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 5,
@@ -16,5 +37,5 @@
     "cadence": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-08-23T03:33:02.209Z"
+  "lastUpdated": "2026-12-28T02:29:07.097Z"
 }

@@ -6,8 +6,28 @@
   ],
   "album": "Madame Crooner",
   "link": "https://www.youtube.com/watch?v=0_NYNJbgPgs",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "accordion.keys",
+    "piano.keys",
+    "clarinet.winds",
+    "female-vocals.vocals",
+    "celesta.keys",
+    "oom-pah.rhythm",
+    "staccato.performance",
+    "tempo-change.rhythm",
+    "dry.production",
+    "vibrato.production",
+    "playful.mood",
+    "romantic.mood",
+    "chromatic.harmony"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 4,
+    "bass": 1,
+    "mix": 1,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-02T19:49:11.450Z"
+  "lastUpdated": "2026-12-28T03:48:41.169Z"
 }
