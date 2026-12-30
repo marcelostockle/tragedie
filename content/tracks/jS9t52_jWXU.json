@@ -6,7 +6,21 @@
   ],
   "album": "These Times",
   "link": "https://www.youtube.com/watch?v=jS9t52_jWXU",
-  "tags": [],
+  "tags": [
+    "chimes.percussion",
+    "banjo.strings",
+    "piano.keys",
+    "wordless-vocals.vocals",
+    "brushes.percussion",
+    "electric-guitar.strings",
+    "introspective.mood",
+    "shaker.percussion",
+    "male-vocals.vocals",
+    "synth-strings.synth",
+    "melancholic.mood",
+    "melodic-bass.bass",
+    "peaceful.mood"
+  ],
   "ratings": {
     "richness": 5,
     "cadence": 5,
@@ -15,5 +29,5 @@
     "bass": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-08-20T21:13:04.864Z"
+  "lastUpdated": "2026-12-29T16:31:56.575Z"
 }

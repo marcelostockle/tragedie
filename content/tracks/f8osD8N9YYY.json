@@ -6,8 +6,32 @@
   ],
   "album": "Confesiones De Invierno",
   "link": "https://www.youtube.com/watch?v=f8osD8N9YYY",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "moving-pan.production",
+    "honky-tonk-piano.keys",
+    "rock.genre",
+    "male-vocals.vocals",
+    "duet.vocals",
+    "acoustic-guitar.strings",
+    "rock-band.instrumentation",
+    "vocal-harmonies.vocals",
+    "compound-meter.rhythm",
+    "slide-guitar.strings",
+    "harmonica.winds",
+    "gang-vocals.vocals",
+    "passionate.mood",
+    "cheerful.mood",
+    "blues.genre",
+    "backing-vocals.vocals",
+    "tension-and-release.harmony"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 3,
+    "bass": 3,
+    "mix": 3,
+    "feeling": 5
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-29T17:43:12.623Z"
+  "lastUpdated": "2026-12-29T23:35:00.156Z"
 }

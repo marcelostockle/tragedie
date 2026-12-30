@@ -6,7 +6,19 @@
   ],
   "album": "Rhythm of Soul",
   "link": "https://www.youtube.com/watch?v=dWanTPJB2fw",
-  "tags": [],
+  "tags": [
+    "shuffle.rhythm",
+    "saxophone.winds",
+    "electric-guitar.strings",
+    "jam.form",
+    "hammond-organ.keys",
+    "rock.genre",
+    "wah-guitar.strings",
+    "distorted-guitar.strings",
+    "energetic.mood",
+    "dry.production",
+    "smooth.mood"
+  ],
   "ratings": {
     "feeling": 1,
     "mix": 2,
@@ -15,5 +27,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-09T16:41:30.085Z"
+  "lastUpdated": "2026-12-29T17:45:54.198Z"
 }

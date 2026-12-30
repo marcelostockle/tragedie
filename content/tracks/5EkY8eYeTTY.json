@@ -7,7 +7,32 @@
   ],
   "album": "Euphoria",
   "link": "https://www.youtube.com/watch?v=5EkY8eYeTTY",
-  "tags": [],
+  "tags": [
+    "roll-buildup.form",
+    "synthesized-voice.vocals",
+    "vocal-samples.vocals",
+    "synth-stab.synth",
+    "synth-fx.synth",
+    "pop.genre",
+    "electronic.genre",
+    "piano.keys",
+    "synth-strings.synth",
+    "timpani.percussion",
+    "synth-bass.bass",
+    "rolling-bass.bass",
+    "euphoric.mood",
+    "female-vocals.vocals",
+    "pizzicato.strings",
+    "echo.production",
+    "roomy.production",
+    "drum-machine.percussion",
+    "riser-buildup.form",
+    "drop.form",
+    "energetic.mood",
+    "mechanical.mood",
+    "melodic-vocals.vocals",
+    "electric-piano.keys"
+  ],
   "ratings": {
     "richness": 4,
     "mix": 5,
@@ -16,5 +41,5 @@
     "bass": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-12-28T04:42:33.670Z"
+  "lastUpdated": "2026-12-29T18:25:03.135Z"
 }

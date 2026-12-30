@@ -6,8 +6,29 @@
   ],
   "album": "De Optocht",
   "link": "https://www.youtube.com/watch?v=I2sGo-7fywk",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "marching-band.instrumentation",
+    "wide-stereo.production",
+    "banjo.strings",
+    "linear-pattern.rhythm",
+    "world-winds.winds",
+    "glockenspiel.keys",
+    "bowed-strings.strings",
+    "upright-bass.bass",
+    "acoustic-guitar.strings",
+    "flute.winds",
+    "playful.mood",
+    "festive.mood",
+    "whimsy.mood",
+    "folk.genre"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 3,
+    "bass": 3,
+    "mix": 3,
+    "feeling": 3
+  },
   "pinned": true,
-  "lastUpdated": "2026-08-13T14:51:03.377Z"
+  "lastUpdated": "2026-12-29T23:28:29.154Z"
 }

@@ -6,14 +6,40 @@
   ],
   "album": "Sway",
   "link": "https://www.youtube.com/watch?v=STlmbIAttew",
-  "tags": [],
+  "tags": [
+    "chimes.percussion",
+    "piano.keys",
+    "vinyl-crackle.production",
+    "string-section.strings",
+    "harp.strings",
+    "timpani.percussion",
+    "pizzicato.strings",
+    "female-vocals.vocals",
+    "lo-fi.production",
+    "cross-stick.percussion",
+    "electric-piano.keys",
+    "backing-vocals.vocals",
+    "marimba.keys",
+    "brushes.percussion",
+    "muffled.production",
+    "vocoder.vocals",
+    "wah-guitar.strings",
+    "environmental-sounds.production",
+    "echo.production",
+    "drum-machine.percussion",
+    "laid-back.mood",
+    "playful.mood",
+    "through-composed.form",
+    "soul.genre",
+    "sub-bass.bass"
+  ],
   "ratings": {
     "richness": 5,
     "bass": 2,
     "mix": 5,
-    "feeling": 1,
-    "cadence": 4
+    "cadence": 4,
+    "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-09T17:32:48.508Z"
+  "lastUpdated": "2026-12-29T15:47:41.665Z"
 }
