@@ -6,7 +6,31 @@
   ],
   "album": "Cuchito",
   "link": "https://www.youtube.com/watch?v=SYYuHcq0ZOY",
-  "tags": [],
+  "tags": [
+    "hemiola.rhythm",
+    "odd-meter.rhythm",
+    "pitch-drift.production",
+    "electric-guitar.strings",
+    "environmental-sounds.production",
+    "wide-stereo.production",
+    "acoustic-guitar.strings",
+    "male-vocals.vocals",
+    "vocal-samples.vocals",
+    "extended-technique.performance",
+    "key-change.harmony",
+    "reverb-heavy.production",
+    "echo.production",
+    "dreamy.mood",
+    "andean.genre",
+    "linear-pattern.rhythm",
+    "eerie.mood",
+    "somber.mood",
+    "handclaps.percussion",
+    "improvised-percussion.percussion",
+    "drum-machine.percussion",
+    "electronic.genre",
+    "psychedelic.mood"
+  ],
   "ratings": {
     "mix": 4,
     "bass": 5,
@@ -15,5 +39,5 @@
     "cadence": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-08-24T20:57:39.993Z"
+  "lastUpdated": "2026-12-28T23:20:07.642Z"
 }

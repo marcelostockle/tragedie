@@ -6,8 +6,33 @@
   ],
   "album": "CARDCAPTOR SAKURA SONG COLLECTION 1998.4-1999.2",
   "link": "https://www.youtube.com/watch?v=zQqg5dL-x8w",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "horn-section.winds",
+    "electric-guitar.strings",
+    "piano.keys",
+    "tension-and-release.harmony",
+    "synth-strings.synth",
+    "female-vocals.vocals",
+    "muffled.production",
+    "trombone.winds",
+    "bubbly.mood",
+    "cheerful.mood",
+    "electric-piano.keys",
+    "pop.genre",
+    "shaker.percussion",
+    "solo.form",
+    "bells.percussion",
+    "passionate.mood",
+    "saxophone.winds",
+    "fade-out.form"
+  ],
+  "ratings": {
+    "cadence": 5,
+    "richness": 3,
+    "bass": 5,
+    "mix": 4,
+    "feeling": 5
+  },
   "pinned": false,
-  "lastUpdated": "2026-09-09T17:44:16.838Z"
+  "lastUpdated": "2026-12-28T03:39:23.073Z"
 }

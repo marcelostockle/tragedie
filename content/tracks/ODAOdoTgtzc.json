@@ -6,7 +6,19 @@
   ],
   "album": "Halos & Lassos",
   "link": "https://www.youtube.com/watch?v=ODAOdoTgtzc",
-  "tags": [],
+  "tags": [
+    "fm-synth.synth",
+    "drum-machine.percussion",
+    "male-vocals.vocals",
+    "trombone.winds",
+    "staccato.performance",
+    "tambourine.percussion",
+    "playful.mood",
+    "morose.mood",
+    "dry.production",
+    "glockenspiel.keys",
+    "makeshift.instrumentation"
+  ],
   "ratings": {
     "richness": 3,
     "cadence": 4,
@@ -15,5 +27,5 @@
     "feeling": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-09-14T18:47:41.095Z"
+  "lastUpdated": "2026-12-30T02:14:35.606Z"
 }

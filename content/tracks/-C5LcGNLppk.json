@@ -7,14 +7,27 @@
   ],
   "album": "Animals as Leaders",
   "link": "https://www.youtube.com/watch?v=-C5LcGNLppk",
-  "tags": [],
+  "tags": [
+    "odd-meter.rhythm",
+    "electric-guitar.strings",
+    "double-bass-drumming.percussion",
+    "metal.genre",
+    "shredding.strings",
+    "distorted-guitar.strings",
+    "power-chords.harmony",
+    "changing-meter.rhythm",
+    "rock-band.instrumentation",
+    "aggressive.mood",
+    "dark.mood",
+    "dissonance.harmony"
+  ],
   "ratings": {
     "cadence": 1,
     "richness": 1,
     "bass": 1,
     "mix": 2,
-    "feeling": 1
+    "feeling": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-05T01:47:59.927Z"
+  "lastUpdated": "2026-12-28T04:30:02.374Z"
 }

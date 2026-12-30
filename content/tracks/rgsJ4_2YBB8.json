@@ -7,8 +7,30 @@
   ],
   "album": "Mint Choco Days (Blue Archive)",
   "link": "https://www.youtube.com/watch?v=rgsJ4_2YBB8",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "piano.keys",
+    "celesta.keys",
+    "female-vocals.vocals",
+    "triangle.percussion",
+    "bubbly.mood",
+    "fm-synth.synth",
+    "finger-snaps.percussion",
+    "hammond-organ.keys",
+    "bowed-strings.strings",
+    "cheerful.mood",
+    "soundfont.synth",
+    "accordion.keys",
+    "electric-piano.keys",
+    "dry.production",
+    "pop.genre"
+  ],
+  "ratings": {
+    "richness": 3,
+    "bass": 2,
+    "mix": 3,
+    "feeling": 3,
+    "cadence": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-19T20:44:02.937Z"
+  "lastUpdated": "2026-12-30T12:42:34.738Z"
 }

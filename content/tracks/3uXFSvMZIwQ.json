@@ -6,7 +6,22 @@
   ],
   "album": "Timely!!",
   "link": "https://www.youtube.com/watch?v=3uXFSvMZIwQ",
-  "tags": [],
+  "tags": [
+    "slap-bass.bass",
+    "synth-stab.synth",
+    "electric-guitar.strings",
+    "electric-piano.keys",
+    "female-vocals.vocals",
+    "pop.genre",
+    "smooth.mood",
+    "horn-section.winds",
+    "backing-vocals.vocals",
+    "synth-brass.synth",
+    "cheerful.mood",
+    "dance.mood",
+    "fade-out.form",
+    "handclaps.percussion"
+  ],
   "ratings": {
     "feeling": 4,
     "richness": 4,
@@ -15,5 +30,5 @@
     "cadence": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-09-09T14:52:04.284Z"
+  "lastUpdated": "2026-12-28T04:09:41.693Z"
 }

@@ -6,8 +6,25 @@
   ],
   "album": "Night in the Woods (Original Soundtrack, Vol. 2) (Hold onto Anything)",
   "link": "https://www.youtube.com/watch?v=l2bLjZwqvgw",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "soundfont.synth",
+    "electric-guitar.strings",
+    "pipe-organ.keys",
+    "brushes.percussion",
+    "peaceful.mood",
+    "warm.mood",
+    "flute.winds",
+    "double-reeds.winds",
+    "piano.keys",
+    "acoustic-guitar.strings"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 2,
+    "bass": 2,
+    "mix": 3,
+    "feeling": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-18T20:52:15.238Z"
+  "lastUpdated": "2026-12-30T14:00:52.214Z"
 }

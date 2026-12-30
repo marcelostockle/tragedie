@@ -6,7 +6,23 @@
   ],
   "album": "Vasos Vacíos",
   "link": "https://www.youtube.com/watch?v=dKJM2ux3bF8",
-  "tags": [],
+  "tags": [
+    "marching-band.instrumentation",
+    "clave.percussion",
+    "batucada.rhythm",
+    "timpani.percussion",
+    "male-vocals.vocals",
+    "horn-section.winds",
+    "gang-vocals.vocals",
+    "clave.rhythm",
+    "hammond-organ.keys",
+    "afro-cuban.genre",
+    "synth-strings.synth",
+    "world-percussion.percussion",
+    "energetic.mood",
+    "dramatic.mood",
+    "grandiose.mood"
+  ],
   "ratings": {
     "richness": 2,
     "feeling": 2,
@@ -15,5 +31,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-09-16T14:03:16.703Z"
+  "lastUpdated": "2026-12-30T13:29:17.371Z"
 }

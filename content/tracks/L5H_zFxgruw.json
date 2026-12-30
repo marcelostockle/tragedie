@@ -6,8 +6,26 @@
   ],
   "album": "Toukiden Original Soundtrack",
   "link": "https://www.youtube.com/watch?v=L5H_zFxgruw",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "orchestra.instrumentation",
+    "world-percussion.percussion",
+    "string-section.strings",
+    "world-strings.strings",
+    "timpani.percussion",
+    "shaker.percussion",
+    "world-winds.winds",
+    "french-horn.winds",
+    "bowed-bass.bass",
+    "tense.mood",
+    "grandiose.mood"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 3,
+    "bass": 3,
+    "mix": 2,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-06T12:30:00.194Z"
+  "lastUpdated": "2026-12-30T23:33:52.134Z"
 }

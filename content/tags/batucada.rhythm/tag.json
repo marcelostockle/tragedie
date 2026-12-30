@@ -1,0 +1,11 @@
+{
+  "id": "batucada.rhythm",
+  "facet": "rhythm",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "latin-feel.rhythm" },
+    { "type": "not-to-be-confused-with", "target": "clave.rhythm" },
+    { "type": "often-with", "target": "world-percussion.percussion" },
+    { "type": "often-with", "target": "festive.mood" }
+  ]
+}

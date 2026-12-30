@@ -6,7 +6,18 @@
   ],
   "album": "Book of Silk",
   "link": "https://www.youtube.com/watch?v=k-el27ccBkM",
-  "tags": [],
+  "tags": [
+    "bowed-strings.strings",
+    "eerie.mood",
+    "pizzicato.strings",
+    "accordion.keys",
+    "folk.genre",
+    "extended-technique.performance",
+    "wide-stereo.production",
+    "free-time.rhythm",
+    "tense.mood",
+    "chamber-ensemble.instrumentation"
+  ],
   "ratings": {
     "cadence": 1,
     "richness": 2,
@@ -15,5 +26,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-10-08T13:19:33.243Z"
+  "lastUpdated": "2026-12-30T04:13:59.398Z"
 }

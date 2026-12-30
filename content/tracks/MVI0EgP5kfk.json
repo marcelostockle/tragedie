@@ -7,8 +7,40 @@
   ],
   "album": "In My Heart (Part 1)",
   "link": "https://www.youtube.com/watch?v=MVI0EgP5kfk",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "bleeps.synth",
+    "male-vocals.vocals",
+    "dissonance.harmony",
+    "wide-stereo.production",
+    "synth-brass.synth",
+    "vibraphone.keys",
+    "frantic.mood",
+    "piano.keys",
+    "synth-fx.synth",
+    "fm-synth.synth",
+    "chromatic.harmony",
+    "lead-synth.synth",
+    "solo.form",
+    "synth-bass.bass",
+    "triangle.percussion",
+    "chiptune.synth",
+    "timbales.percussion",
+    "absurd.mood",
+    "through-composed.form",
+    "extended-chords.harmony",
+    "electronic.genre",
+    "cross-stick.percussion",
+    "synth-stab.synth",
+    "trumpet.winds",
+    "cynical.mood"
+  ],
+  "ratings": {
+    "bass": 5,
+    "mix": 5,
+    "feeling": 2,
+    "cadence": 3,
+    "richness": 5
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-02T19:48:31.164Z"
+  "lastUpdated": "2026-12-29T17:31:04.069Z"
 }

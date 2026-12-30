@@ -6,8 +6,32 @@
   ],
   "album": "To The Stars",
   "link": "https://www.youtube.com/watch?v=ihfj56XiPgQ",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "latin-feel.rhythm",
+    "cowbell.percussion",
+    "piano.keys",
+    "distorted-guitar.strings",
+    "saxophone.winds",
+    "duet-solo.form",
+    "jam.form",
+    "electric-piano.keys",
+    "extended-chords.harmony",
+    "fade-out.form",
+    "timbales.percussion",
+    "absorbing.mood",
+    "festive.mood",
+    "dance.mood",
+    "frantic.mood",
+    "afro-cuban.genre",
+    "tension-and-release.harmony"
+  ],
+  "ratings": {
+    "richness": 5,
+    "cadence": 5,
+    "bass": 2,
+    "mix": 2,
+    "feeling": 3
+  },
   "pinned": true,
-  "lastUpdated": "2026-08-24T03:08:41.422Z"
+  "lastUpdated": "2026-12-28T04:02:33.390Z"
 }

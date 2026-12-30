@@ -6,7 +6,27 @@
   ],
   "album": "あの子をなんにも知らない",
   "link": "https://www.youtube.com/watch?v=KRv4bkUwYFo",
-  "tags": [],
+  "tags": [
+    "handclaps.percussion",
+    "fm-synth.synth",
+    "tambourine.percussion",
+    "electric-guitar.strings",
+    "wah-guitar.strings",
+    "clave.percussion",
+    "wide-stereo.production",
+    "synthesized-voice.vocals",
+    "celesta.keys",
+    "pop.genre",
+    "bubbly.mood",
+    "congas-and-bongos.percussion",
+    "tension-and-release.harmony",
+    "chimes.percussion",
+    "muffled.production",
+    "flute.winds",
+    "truck-driver-modulation.harmony",
+    "electric-piano.keys",
+    "groovy.mood"
+  ],
   "ratings": {
     "cadence": 5,
     "richness": 4,
@@ -15,5 +35,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-09-30T19:39:54.704Z"
+  "lastUpdated": "2026-12-29T15:23:23.945Z"
 }

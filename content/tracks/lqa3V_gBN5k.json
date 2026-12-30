@@ -6,8 +6,35 @@
   ],
   "album": "Almost Remembering",
   "link": "https://www.youtube.com/watch?v=lqa3V_gBN5k",
-  "tags": [],
-  "ratings": {},
-  "pinned": false,
-  "lastUpdated": "2026-12-27T19:55:42.651Z"
+  "tags": [
+    "fm-synth.synth",
+    "electric-guitar.strings",
+    "cowbell.percussion",
+    "shaker.percussion",
+    "slap-bass.bass",
+    "funk.genre",
+    "pop.genre",
+    "female-vocals.vocals",
+    "backing-vocals.vocals",
+    "pitch-drift.production",
+    "vocal-call-and-response.form",
+    "synth-stab.synth",
+    "solo.form",
+    "echo.production",
+    "breakdown.form",
+    "pluck.synth",
+    "dance.mood",
+    "energetic.mood",
+    "cheerful.mood",
+    "roomy.production"
+  ],
+  "ratings": {
+    "bass": 5,
+    "mix": 4,
+    "richness": 4,
+    "cadence": 5,
+    "feeling": 3
+  },
+  "pinned": true,
+  "lastUpdated": "2026-12-28T03:55:03.481Z"
 }

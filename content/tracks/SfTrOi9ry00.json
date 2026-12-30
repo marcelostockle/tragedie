@@ -9,8 +9,25 @@
   ],
   "album": "Maiden Voyage",
   "link": "https://www.youtube.com/watch?v=SfTrOi9ry00",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "jazz.genre",
+    "piano.keys",
+    "cross-stick.percussion",
+    "smoky.mood",
+    "laid-back.mood",
+    "upright-bass.bass",
+    "piano-trio.instrumentation",
+    "extended-chords.harmony",
+    "live-recording.production",
+    "ghost-notes.percussion"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 5,
+    "bass": 3,
+    "mix": 2,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-10T15:06:33.510Z"
+  "lastUpdated": "2026-12-29T17:36:17.014Z"
 }

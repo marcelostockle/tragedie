@@ -6,14 +6,28 @@
   ],
   "album": "Dog Party",
   "link": "https://www.youtube.com/watch?v=DD76UvbNwcQ",
-  "tags": [],
+  "tags": [
+    "slide-guitar.strings",
+    "blues.genre",
+    "shuffle.rhythm",
+    "female-vocals.vocals",
+    "harmonica.winds",
+    "raspy.vocals",
+    "wide-stereo.production",
+    "acoustic-guitar.strings",
+    "swagger.mood",
+    "piano.keys",
+    "tension-and-release.harmony",
+    "sliding.performance",
+    "fade-out.form"
+  ],
   "ratings": {
     "cadence": 3,
     "bass": 2,
     "mix": 2,
-    "feeling": 2,
-    "richness": 2
+    "richness": 2,
+    "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-10-09T18:08:45.413Z"
+  "lastUpdated": "2026-12-30T23:28:51.512Z"
 }

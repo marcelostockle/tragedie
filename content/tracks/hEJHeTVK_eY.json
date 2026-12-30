@@ -8,8 +8,26 @@
   ],
   "album": "Lignes de Fuite",
   "link": "https://www.youtube.com/watch?v=hEJHeTVK_eY",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "tuba.winds",
+    "accordion.keys",
+    "upright-bass.bass",
+    "staccato.performance",
+    "improvisational.performance",
+    "tango.genre",
+    "bowed-strings.strings",
+    "chromatic.harmony",
+    "folk-ensemble.instrumentation",
+    "absorbing.mood",
+    "playful.mood"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "bass": 3,
+    "richness": 3,
+    "mix": 2,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-09-15T20:45:25.330Z"
+  "lastUpdated": "2026-12-29T16:10:46.290Z"
 }

@@ -6,8 +6,35 @@
   ],
   "album": "Melty Dawn Original Soundtrack",
   "link": "https://www.youtube.com/watch?v=v3WYJzmTapo",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "chimes.percussion",
+    "cross-stick.percussion",
+    "female-vocals.vocals",
+    "synth-bass.bass",
+    "electric-piano.keys",
+    "spoken-word.vocals",
+    "echo.production",
+    "extended-chords.harmony",
+    "dramatic.mood",
+    "laid-back.mood",
+    "somber.mood",
+    "tremolo.production",
+    "electric-guitar.strings",
+    "muffled.production",
+    "synth-strings.synth",
+    "tension-and-release.harmony",
+    "neon.mood",
+    "behind-the-beat.performance",
+    "backing-vocals.vocals",
+    "fade-out.form"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 5,
+    "bass": 3,
+    "mix": 4,
+    "feeling": 4
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-06T01:56:16.963Z"
+  "lastUpdated": "2026-12-29T23:15:06.116Z"
 }

@@ -9,7 +9,20 @@
   ],
   "album": "Back to Earth",
   "link": "https://www.youtube.com/watch?v=tetZ-VdAgKY",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "upright-bass.bass",
+    "brushes.percussion",
+    "female-vocals.vocals",
+    "piano-trio.instrumentation",
+    "jazz.genre",
+    "extended-chords.harmony",
+    "blues.genre",
+    "smoky.mood",
+    "roomy.production",
+    "solo.form",
+    "absorbing.mood"
+  ],
   "ratings": {
     "richness": 5,
     "cadence": 4,
@@ -18,5 +31,5 @@
     "feeling": 2
   },
   "pinned": true,
-  "lastUpdated": "2026-09-29T12:34:21.655Z"
+  "lastUpdated": "2026-12-29T23:45:06.745Z"
 }

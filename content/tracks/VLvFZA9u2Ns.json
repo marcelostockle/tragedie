@@ -6,7 +6,24 @@
   ],
   "album": "DANGER! DANGER! DANGER!",
   "link": "https://www.youtube.com/watch?v=VLvFZA9u2Ns",
-  "tags": [],
+  "tags": [
+    "acid-bass.bass",
+    "vocal-samples.vocals",
+    "breakbeat.rhythm",
+    "sampling.production",
+    "filter-sweep.production",
+    "synth-bass.bass",
+    "bleeps.synth",
+    "muffled.production",
+    "roll-buildup.form",
+    "drop.form",
+    "fm-synth.synth",
+    "lead-synth.synth",
+    "sidechain-compression.production",
+    "electronic.genre",
+    "euphoric.mood",
+    "energetic.mood"
+  ],
   "ratings": {
     "bass": 5,
     "mix": 4,
@@ -15,5 +32,5 @@
     "cadence": 2
   },
   "pinned": false,
-  "lastUpdated": "2026-11-02T14:59:27.631Z"
+  "lastUpdated": "2026-12-28T04:24:51.902Z"
 }
