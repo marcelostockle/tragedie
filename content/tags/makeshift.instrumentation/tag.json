@@ -1,0 +1,14 @@
+{
+  "id": "makeshift.instrumentation",
+  "facet": "instrumentation",
+  "examples": [],
+  "related": [
+    { "type": "not-to-be-confused-with", "target": "improvisational.performance" },
+    { "type": "not-to-be-confused-with", "target": "lo-fi.production" },
+    { "type": "contrasts", "target": "orchestra.instrumentation" },
+    { "type": "contrasts", "target": "chamber-ensemble.instrumentation" },
+    { "type": "contrasts", "target": "rock-band.instrumentation" },
+    { "type": "often-with", "target": "absurd.mood" },
+    { "type": "often-with", "target": "playful.mood" }
+  ]
+}
