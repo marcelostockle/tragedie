@@ -6,8 +6,35 @@
   ],
   "album": "New PANTY & STOCKING with GARTERBELT The Soundtrack",
   "link": "https://www.youtube.com/watch?v=Yb6tMW6b200",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "female-vocals.vocals",
+    "backing-vocals.vocals",
+    "roll-buildup.form",
+    "electric-guitar.strings",
+    "synth-fx.synth",
+    "synth-bass.bass",
+    "sidechain-compression.production",
+    "arpeggio.synth",
+    "pipe-organ.keys",
+    "pop.genre",
+    "electronic.genre",
+    "drop.form",
+    "euphoric.mood",
+    "energetic.mood",
+    "slap-bass.bass",
+    "synth-stab.synth",
+    "vocal-samples.vocals",
+    "breakdown.form",
+    "echo.production",
+    "drum-machine.percussion"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "bass": 4,
+    "mix": 5,
+    "feeling": 2,
+    "richness": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-08-16T15:11:42.166Z"
+  "lastUpdated": "2026-12-30T13:35:24.887Z"
 }

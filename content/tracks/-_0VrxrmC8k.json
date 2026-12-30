@@ -6,7 +6,28 @@
   ],
   "album": "Deloused in the Comatorium",
   "link": "https://www.youtube.com/watch?v=-_0VrxrmC8k",
-  "tags": [],
+  "tags": [
+    "rock-band.instrumentation",
+    "rock.genre",
+    "electric-guitar.strings",
+    "aggressive.mood",
+    "male-vocals.vocals",
+    "dissonance.harmony",
+    "backing-vocals.vocals",
+    "dry.production",
+    "dark.mood",
+    "mellotron.keys",
+    "lo-fi.production",
+    "synth-strings.synth",
+    "awkward.performance",
+    "distorted-guitar.strings",
+    "echo.production",
+    "melodic-bass.bass",
+    "multi-part.form",
+    "cowbell.percussion",
+    "congas-and-bongos.percussion",
+    "prog.genre"
+  ],
   "ratings": {
     "bass": 5,
     "richness": 3,
@@ -15,5 +36,5 @@
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-10-11T03:06:32.389Z"
+  "lastUpdated": "2026-12-30T13:49:43.490Z"
 }

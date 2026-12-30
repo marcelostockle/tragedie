@@ -6,8 +6,27 @@
   ],
   "album": "Vivo",
   "link": "https://www.youtube.com/watch?v=rE0iVzV8Ygo",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "timbales.percussion",
+    "live-recording.production",
+    "distorted-guitar.strings",
+    "male-vocals.vocals",
+    "batucada.rhythm",
+    "funk.genre",
+    "rock.genre",
+    "electric-guitar.strings",
+    "gang-vocals.vocals",
+    "energetic.mood",
+    "cheerful.mood",
+    "aggressive.mood"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 3,
+    "bass": 3,
+    "mix": 3,
+    "feeling": 5
+  },
   "pinned": true,
-  "lastUpdated": "2026-09-09T18:16:51.058Z"
+  "lastUpdated": "2026-12-30T13:16:34.710Z"
 }

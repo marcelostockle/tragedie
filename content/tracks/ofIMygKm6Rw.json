@@ -7,8 +7,28 @@
   ],
   "album": "shame of know",
   "link": "https://www.youtube.com/watch?v=ofIMygKm6Rw",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "male-vocals.vocals",
+    "sampling.production",
+    "synth-fx.synth",
+    "echo.production",
+    "synth-stab.synth",
+    "moving-pan.production",
+    "cross-stick.percussion",
+    "sliding.performance",
+    "electronic.genre",
+    "acoustic-guitar.strings",
+    "otherworldly.mood",
+    "improvised-percussion.percussion",
+    "electric-piano.keys"
+  ],
+  "ratings": {
+    "richness": 3,
+    "cadence": 3,
+    "bass": 4,
+    "mix": 5,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-09-04T20:18:59.501Z"
+  "lastUpdated": "2026-12-30T12:51:33.268Z"
 }

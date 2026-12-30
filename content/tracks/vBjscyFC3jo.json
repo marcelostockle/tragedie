@@ -8,7 +8,20 @@
   ],
   "album": "DELTARUNE Chapter 2 (Original Game Soundtrack)",
   "link": "https://www.youtube.com/watch?v=vBjscyFC3jo",
-  "tags": [],
+  "tags": [
+    "soundfont.synth",
+    "harpsichord.keys",
+    "chiptune.synth",
+    "tension-and-release.harmony",
+    "descending-bass-line.harmony",
+    "lead-synth.synth",
+    "energetic.mood",
+    "sliding.performance",
+    "tense.mood",
+    "upright-bass.bass",
+    "counterpoint.harmony",
+    "graceful.mood"
+  ],
   "ratings": {
     "cadence": 5,
     "bass": 5,
@@ -17,5 +30,5 @@
     "feeling": 3
   },
   "pinned": false,
-  "lastUpdated": "2026-08-23T22:16:23.642Z"
+  "lastUpdated": "2026-12-30T14:09:10.846Z"
 }

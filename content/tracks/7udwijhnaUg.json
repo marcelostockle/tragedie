@@ -7,14 +7,27 @@
   ],
   "album": "Beauty",
   "link": "https://www.youtube.com/watch?v=7udwijhnaUg",
-  "tags": [],
+  "tags": [
+    "clave.percussion",
+    "world-percussion.percussion",
+    "congas-and-bongos.percussion",
+    "electric-guitar.strings",
+    "piano.keys",
+    "cross-stick.percussion",
+    "lo-fi.production",
+    "peaceful.mood",
+    "sliding.performance",
+    "electric-piano.keys",
+    "tremolo.production",
+    "laid-back.mood"
+  ],
   "ratings": {
-    "richness": 4,
     "cadence": 3,
     "bass": 4,
     "mix": 5,
-    "feeling": 4
+    "feeling": 4,
+    "richness": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-09-29T12:45:33.397Z"
+  "lastUpdated": "2026-12-30T12:54:34.630Z"
 }
