@@ -175,7 +175,7 @@
     const q = tagQuery.trim().toLowerCase();
     if (!q || !current) return [];
     return (dict?.tags ?? [])
-      .filter((t) => !current.tags.includes(t.id) && `${t.name} ${t.id}`.toLowerCase().includes(q))
+      .filter((t) => !current.tags.includes(t.id) && t.name.toLowerCase().includes(q))
       .slice(0, 12);
   });
 

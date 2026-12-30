@@ -56,7 +56,7 @@
     const q = tagQuery.trim().toLowerCase();
     if (!q) return [];
     return tags
-      .filter((t) => !draft.tags.includes(t.file.id) && `${tagName(t)} ${t.file.id}`.toLowerCase().includes(q))
+      .filter((t) => !draft.tags.includes(t.file.id) && tagName(t).toLowerCase().includes(q))
       .slice(0, 12);
   });
   const facetName = (id: string) => facets.find((f) => f.id === id)?.name.en ?? id;

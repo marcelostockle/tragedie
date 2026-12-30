@@ -27,7 +27,7 @@
         facet: f,
         tags: data.tags
           .filter((t) => t.file.facet === f.id)
-          .filter((t) => !q || `${tagName(t)} ${t.file.id}`.toLowerCase().includes(q))
+          .filter((t) => !q || tagName(t).toLowerCase().includes(q))
           .filter((t) => {
             if (show === "missing-translation") return otherLocales.some((l) => !t.prose[l]);
             if (show === "unused") return !used.has(t.file.id);
