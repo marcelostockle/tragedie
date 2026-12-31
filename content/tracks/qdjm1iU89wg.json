@@ -7,8 +7,34 @@
   ],
   "album": "Swamp Dream #3",
   "link": "https://www.youtube.com/watch?v=qdjm1iU89wg",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "synth-fx.synth",
+    "distorted-bass.bass",
+    "female-vocals.vocals",
+    "reverb-heavy.production",
+    "dreamy.mood",
+    "morose.mood",
+    "muted-brass.winds",
+    "trumpet.winds",
+    "sampling.production",
+    "piano.keys",
+    "wide-stereo.production",
+    "vocal-samples.vocals",
+    "cello.strings",
+    "electric-piano.keys",
+    "fade-out.form",
+    "pizzicato.strings",
+    "electronic.genre",
+    "fm-synth.synth",
+    "loop-based.form"
+  ],
+  "ratings": {
+    "cadence": 2,
+    "richness": 2,
+    "bass": 3,
+    "mix": 3,
+    "feeling": 2
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-27T19:53:48.203Z"
+  "lastUpdated": "2026-12-31T14:05:37.849Z"
 }

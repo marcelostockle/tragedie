@@ -6,8 +6,33 @@
   ],
   "album": "When the Magic Fades",
   "link": "https://www.youtube.com/watch?v=gN7-u9bmWw4",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "distorted-guitar.strings",
+    "echo.production",
+    "electric-guitar.strings",
+    "steelpan.keys",
+    "male-vocals.vocals",
+    "reverb-heavy.production",
+    "wide-stereo.production",
+    "synth-fx.synth",
+    "rock-band.instrumentation",
+    "prog.genre",
+    "sliding.performance",
+    "lo-fi.production",
+    "cowbell.percussion",
+    "dreamy.mood",
+    "acoustic-guitar.strings",
+    "fade-out.form",
+    "morose.mood",
+    "cheerful.mood"
+  ],
+  "ratings": {
+    "cadence": 3,
+    "richness": 3,
+    "bass": 3,
+    "mix": 5,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-12-27T19:52:56.154Z"
+  "lastUpdated": "2026-12-31T14:17:48.274Z"
 }

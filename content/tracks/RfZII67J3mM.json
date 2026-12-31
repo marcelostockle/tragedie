@@ -7,7 +7,17 @@
   ],
   "album": "High-Pressure AR",
   "link": "https://www.youtube.com/watch?v=RfZII67J3mM",
-  "tags": [],
+  "tags": [
+    "distorted-guitar.strings",
+    "vibraphone.keys",
+    "synthesized-voice.vocals",
+    "rock-band.instrumentation",
+    "rock.genre",
+    "cross-stick.percussion",
+    "slap-bass.bass",
+    "wide-stereo.production",
+    "energetic.mood"
+  ],
   "ratings": {
     "bass": 3,
     "mix": 3,
@@ -16,5 +26,5 @@
     "cadence": 1
   },
   "pinned": false,
-  "lastUpdated": "2026-08-20T14:30:36.560Z"
+  "lastUpdated": "2026-12-31T11:04:34.819Z"
 }

@@ -6,8 +6,30 @@
   ],
   "album": "A Hat in Time (Seal the Deal + Nyakuza Metro)",
   "link": "https://www.youtube.com/watch?v=fBn1yz03ypw",
-  "tags": [],
-  "ratings": {},
+  "tags": [
+    "soundfont.synth",
+    "cross-stick.percussion",
+    "mandolin.strings",
+    "acoustic-guitar.strings",
+    "string-section.strings",
+    "accordion.keys",
+    "compound-meter.rhythm",
+    "wonder.mood",
+    "piano.keys",
+    "tambourine.percussion",
+    "waltz.rhythm",
+    "swaying.mood",
+    "cheerful.mood",
+    "pizzicato.strings",
+    "fingerpicking.strings"
+  ],
+  "ratings": {
+    "cadence": 4,
+    "richness": 3,
+    "bass": 1,
+    "mix": 2,
+    "feeling": 3
+  },
   "pinned": false,
-  "lastUpdated": "2026-09-09T20:39:30.313Z"
+  "lastUpdated": "2026-12-31T14:32:33.634Z"
 }

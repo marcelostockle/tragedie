@@ -4,8 +4,21 @@
   "artists": [
     "Blu-Swing"
   ],
+  "album": "Spectre",
   "link": "https://www.youtube.com/watch?v=tpzGZaKr3pc",
-  "tags": [],
+  "tags": [
+    "piano.keys",
+    "synth-strings.synth",
+    "electric-guitar.strings",
+    "upright-bass.bass",
+    "pop.genre",
+    "trumpet.winds",
+    "ghost-notes.percussion",
+    "introspective.mood",
+    "female-vocals.vocals",
+    "tender.mood",
+    "wide-stereo.production"
+  ],
   "ratings": {
     "richness": 3,
     "cadence": 5,
@@ -14,5 +27,5 @@
     "feeling": 3
   },
   "pinned": true,
-  "lastUpdated": "2026-08-20T20:24:02.532Z"
+  "lastUpdated": "2026-12-31T10:56:04.183Z"
 }
