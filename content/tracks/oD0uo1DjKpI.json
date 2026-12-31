@@ -28,10 +28,10 @@
     "harp.strings",
     "flute.winds",
     "vinyl-crackle.production",
-    "cheerful.mood",
     "oom-pah.rhythm",
     "sensual.mood",
-    "whimsy.mood"
+    "whimsy.mood",
+    "swaying.mood"
   ],
   "ratings": {
     "cadence": 5,
@@ -41,5 +41,5 @@
     "feeling": 5
   },
   "pinned": true,
-  "lastUpdated": "2026-12-04T21:48:22.550Z"
+  "lastUpdated": "2026-12-31T15:14:47.500Z"
 }

@@ -15,7 +15,8 @@
     "world-strings.strings",
     "clarinet.winds",
     "string-section.strings",
-    "orchestra.instrumentation"
+    "orchestra.instrumentation",
+    "swaying.mood"
   ],
   "ratings": {
     "cadence": 5,
@@ -25,5 +26,5 @@
     "richness": 4
   },
   "pinned": false,
-  "lastUpdated": "2026-12-20T21:37:51.883Z"
+  "lastUpdated": "2026-12-31T15:57:24.929Z"
 }

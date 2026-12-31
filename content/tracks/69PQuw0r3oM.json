@@ -18,7 +18,8 @@
     "singer-songwriter.genre",
     "tender.mood",
     "gradual-build.form",
-    "stirring.mood"
+    "stirring.mood",
+    "swaying.mood"
   ],
   "ratings": {
     "cadence": 5,
@@ -28,5 +29,5 @@
     "feeling": 5
   },
   "pinned": false,
-  "lastUpdated": "2026-12-20T22:26:48.182Z"
+  "lastUpdated": "2026-12-31T15:31:10.452Z"
 }

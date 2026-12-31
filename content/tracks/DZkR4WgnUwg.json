@@ -16,7 +16,8 @@
     "graceful.mood",
     "dance.mood",
     "tango.genre",
-    "melancholic.mood"
+    "melancholic.mood",
+    "swaying.mood"
   ],
   "ratings": {
     "feeling": 4,
@@ -26,5 +27,5 @@
     "cadence": 4
   },
   "pinned": true,
-  "lastUpdated": "2026-12-21T17:58:23.819Z"
+  "lastUpdated": "2026-12-31T15:42:38.001Z"
 }
